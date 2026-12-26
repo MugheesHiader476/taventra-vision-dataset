@@ -1,0 +1,2 @@
+1. Is there a separate, correctly boxed chair at [890, 695, 995, 720]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed counter at [0, 333, 535, 395]?  (1) reject | (2) keep as counter
