@@ -1,0 +1,25 @@
+1. Which box fits the visible object better?  (1) [697, 471, 755, 560] | (2) [673, 472, 754, 560]
+2. Which box fits the visible object better?  (1) [1151, 582, 1280, 652] | (2) [1151, 582, 1279, 628]
+3. Which box fits the visible object better?  (1) [0, 530, 72, 550] | (2) [0, 533, 78, 551]
+4. Is there a separate, correctly boxed dining_table at [1045, 476, 1096, 502]?  (1) keep as dining_table | (2) reject
+5. Is there a separate, correctly boxed dining_table at [500, 492, 680, 510]?  (1) reject | (2) keep as dining_table
+6. Is there a separate, correctly boxed chair at [210, 672, 372, 810]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [1265, 568, 1280, 588]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed chair at [234, 528, 268, 580]?  (1) reject | (2) keep as chair
+9. Is there a separate, correctly boxed chair at [115, 536, 145, 550]?  (1) reject | (2) keep as chair
+10. Is there a separate, correctly boxed chair at [12, 527, 45, 542]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [78, 502, 112, 545]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed chair at [165, 512, 190, 545]?  (1) reject | (2) keep as chair
+13. Is there a separate, correctly boxed chair at [200, 512, 222, 570]?  (1) keep as chair | (2) reject
+14. Is there a separate, correctly boxed chair at [980, 516, 1040, 532]?  (1) reject | (2) keep as chair
+15. Is there a separate, correctly boxed chair at [825, 490, 862, 508]?  (1) keep as chair | (2) reject
+16. Is there a separate, correctly boxed chair at [775, 490, 820, 530]?  (1) keep as chair | (2) reject
+17. Is there a separate, correctly boxed chair at [800, 523, 840, 540]?  (1) reject | (2) keep as chair
+18. Is there a separate, correctly boxed chair at [600, 502, 640, 518]?  (1) keep as chair | (2) reject
+19. Is there a separate, correctly boxed chair at [650, 503, 695, 518]?  (1) keep as chair | (2) reject
+20. Is there a separate, correctly boxed chair at [490, 508, 520, 555]?  (1) reject | (2) keep as chair
+21. Is there a separate, correctly boxed bottle at [650, 518, 664, 553]?  (1) reject | (2) keep as bottle
+22. Is there a separate, correctly boxed chair at [232, 527, 300, 625]?  (1) reject | (2) keep as chair
+23. Is there a separate, correctly boxed chair at [293, 674, 371, 785]?  (1) keep as chair | (2) reject
+24. Is there a separate, correctly boxed bottle at [654, 515, 668, 550]?  (1) reject | (2) keep as bottle
+25. State and seated people of the table at [800, 498, 866, 526]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

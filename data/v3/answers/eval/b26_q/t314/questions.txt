@@ -1,0 +1,11 @@
+1. Is there a separate, correctly boxed chair at [220, 1000, 287, 1042]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed chair at [280, 1008, 347, 1052]?  (1) keep as chair | (2) reject
+3. Is there a separate, correctly boxed chair at [418, 1018, 462, 1058]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [228, 1000, 340, 1048]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [287, 946, 335, 962]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed chair at [362, 947, 420, 965]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed chair at [358, 922, 402, 942]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed chair at [453, 930, 492, 962]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed chair at [556, 927, 618, 975]?  (1) keep as chair | (2) reject
+10. State and seated people of the table at [502, 846, 665, 946]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+11. View field 'occlusion'?  (1) low | (2) medium
