@@ -1,0 +1,24 @@
+1. Which box fits the visible object better?  (1) [742, 594, 902, 930] | (2) [742, 594, 902, 836]
+2. Which box fits the visible object better?  (1) [130, 708, 412, 948] | (2) [117, 708, 322, 948]
+3. Which box fits the visible object better?  (1) [736, 722, 893, 950] | (2) [734, 720, 889, 772]
+4. Is there a separate, correctly boxed dining_table at [735, 605, 783, 628]?  (1) keep as dining_table | (2) reject
+5. Which box fits the visible object better?  (1) [225, 670, 318, 712] | (2) [190, 669, 318, 710]
+6. Which box fits the visible object better?  (1) [63, 625, 158, 700] | (2) [63, 625, 153, 658]
+7. Which box fits the visible object better?  (1) [65, 797, 490, 930] | (2) [83, 797, 535, 945]
+8. Is there a separate, correctly boxed dining_table at [1158, 594, 1253, 624]?  (1) reject | (2) keep as dining_table
+9. Which box fits the visible object better?  (1) [739, 647, 818, 695] | (2) [739, 647, 810, 710]
+10. Which box fits the visible object better?  (1) [343, 838, 462, 875] | (2) [385, 836, 462, 874]
+11. Which box fits the visible object better?  (1) [308, 790, 357, 824] | (2) [316, 786, 354, 823]
+12. Which box fits the visible object better?  (1) [757, 727, 800, 742] | (2) [750, 726, 798, 742]
+13. Is there a separate, correctly boxed person at [132, 541, 160, 577]?  (1) reject | (2) keep as person
+14. Is there a separate, correctly boxed person at [913, 532, 947, 590]?  (1) reject | (2) keep as person
+15. Is there a separate, correctly boxed person at [1232, 537, 1258, 582]?  (1) reject | (2) keep as person
+16. Is there a separate, correctly boxed dining_table at [960, 640, 1003, 682]?  (1) keep as dining_table | (2) reject
+17. Is there a separate, correctly boxed chair at [1190, 585, 1228, 620]?  (1) keep as chair | (2) reject
+18. Is there a separate, correctly boxed person at [122, 541, 152, 580]?  (1) reject | (2) keep as person
+19. Is there a separate, correctly boxed person at [912, 533, 965, 618]?  (1) keep as person | (2) reject
+20. Is there a separate, correctly boxed person at [1220, 537, 1256, 610]?  (1) keep as person | (2) reject
+21. Is there a separate, correctly boxed person at [763, 548, 783, 572]?  (1) keep as person | (2) reject
+22. State and seated people of the table at [190, 669, 318, 710]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+23. State and seated people of the table at [63, 625, 158, 700]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P13", "P14", "P24", "P26"]} | (2) {"state": "occupied", "people": ["P13", "P14", "P24", "P26", "P39"]}
+24. Posture of the person at [850, 520, 874, 556]?  (1) unknown | (2) seated
