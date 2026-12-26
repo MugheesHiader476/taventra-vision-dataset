@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed dining_table at [990, 440, 1172, 610]?  (1) keep as dining_table | (2) reject
+2. Which box fits the visible object better?  (1) [857, 387, 992, 849] | (2) [610, 381, 992, 849]
+3. Is there a separate, correctly boxed chair at [610, 381, 774, 797]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed booth at [0, 398, 330, 665]?  (1) keep as booth | (2) reject
+5. View field 'height'?  (1) eye | (2) low

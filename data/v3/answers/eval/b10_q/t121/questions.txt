@@ -1,0 +1,11 @@
+1. Which box fits the visible object better?  (1) [138, 532, 174, 613] | (2) [145, 555, 174, 608]
+2. Which box fits the visible object better?  (1) [1132, 600, 1171, 671] | (2) [1131, 592, 1172, 680]
+3. Is there a separate, correctly boxed cutlery at [1112, 633, 1131, 655]?  (1) reject | (2) keep as cutlery
+4. Is there a separate, correctly boxed person at [0, 415, 38, 730]?  (1) keep as person | (2) reject
+5. Is there a separate, correctly boxed bottle at [951, 468, 966, 505]?  (1) reject | (2) keep as bottle
+6. Is there a separate, correctly boxed person at [0, 417, 32, 548]?  (1) reject | (2) keep as person
+7. Is there a separate, correctly boxed person at [0, 558, 105, 850]?  (1) keep as person | (2) reject
+8. Is there a separate, correctly boxed chair at [905, 421, 938, 475]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed glass at [930, 458, 948, 480]?  (1) keep as glass | (2) reject
+10. State and seated people of the table at [16, 510, 262, 812]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P10", "P12", "P13", "P15", "P17", "P2", "P18", "P20", "P21"]} | (2) {"state": "occupied", "people": ["P1", "P10", "P12", "P13", "P15", "P17", "P2", "P18", "P19"]}
+11. View field 'light'?  (1) low | (2) mixed

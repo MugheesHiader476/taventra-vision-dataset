@@ -1,0 +1,9 @@
+1. Is there a separate, correctly boxed chair at [530, 150, 548, 185]?  (1) reject | (2) keep as chair
+2. Is there a separate, correctly boxed chair at [142, 148, 162, 175]?  (1) reject | (2) keep as chair
+3. Is there a separate, correctly boxed chair at [152, 155, 174, 185]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [236, 155, 255, 182]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [266, 160, 285, 185]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed person at [295, 114, 313, 180]?  (1) reject | (2) keep as person
+7. Is there a separate, correctly boxed chair at [141, 148, 172, 185]?  (1) reject | (2) keep as chair
+8. Posture of the person at [457, 184, 487, 248]?  (1) unknown | (2) seated
+9. Posture of the person at [436, 194, 457, 246]?  (1) unknown | (2) seated
