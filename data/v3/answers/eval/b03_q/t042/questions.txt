@@ -1,0 +1,16 @@
+1. Which box fits the visible object better?  (1) [739, 434, 826, 601] | (2) [739, 437, 826, 560]
+2. Is there a separate, correctly boxed cutlery at [551, 840, 628, 866]?  (1) keep as cutlery | (2) reject
+3. Is there a separate, correctly boxed person at [752, 378, 822, 440]?  (1) reject | (2) keep as person
+4. Is there a separate, correctly boxed person at [750, 488, 836, 602]?  (1) keep as person | (2) reject
+5. Is there a separate, correctly boxed dining_table at [478, 830, 546, 958]?  (1) reject | (2) keep as dining_table
+6. Is there a separate, correctly boxed chair at [84, 480, 163, 530]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [160, 484, 208, 512]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed cup at [630, 598, 657, 630]?  (1) keep as cup | (2) reject
+9. Is there a separate, correctly boxed glass at [678, 480, 694, 501]?  (1) keep as glass | (2) reject
+10. Is there a separate, correctly boxed glass at [700, 464, 719, 488]?  (1) reject | (2) keep as glass
+11. Is there a separate, correctly boxed person at [752, 380, 805, 420]?  (1) reject | (2) keep as person
+12. State and seated people of the table at [502, 477, 1278, 958]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P11", "P13", "P14", "P15", "P16", "P17", "P2", "P3", "P4", "P6", "P7", "P9", "P18", "P19", "P20", "P21", "P23"]} | (2) {"state": "occupied", "people": ["P1", "P10", "P11", "P13", "P14", "P15", "P16", "P17", "P2", "P3", "P4", "P5", "P6", "P7", "P9", "P19"]}
+13. Posture of the person at [564, 406, 592, 440]?  (1) seated | (2) unknown
+14. Posture of the person at [813, 416, 866, 466]?  (1) unknown | (2) seated
+15. Posture of the person at [780, 401, 822, 445]?  (1) unknown | (2) seated
+16. View field 'light'?  (1) mixed | (2) normal

@@ -1,0 +1,30 @@
+{
+ "table": "data/v3/tables/old_020.jsonl",
+ "seed": 2,
+ "steps": 1000,
+ "size": 640,
+ "batch": 8,
+ "seconds": 1695.7,
+ "peak_mb": 2336,
+ "base": [
+  "PekingU/rtdetr_r18vd",
+  "ac77a11ff0170a41b771c03264987f8ce2b0d753"
+ ],
+ "history": [
+  {
+   "step": 800,
+   "loss": 9.761,
+   "s": 1356.5
+  },
+  {
+   "step": 900,
+   "loss": 9.618,
+   "s": 1526.0
+  },
+  {
+   "step": 1000,
+   "loss": 10.77,
+   "s": 1695.6
+  }
+ ]
+}

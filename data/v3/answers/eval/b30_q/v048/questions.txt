@@ -1,0 +1,7 @@
+1. Which box fits the visible object better?  (1) [1, 598, 648, 707] | (2) [0, 600, 650, 735]
+2. Which box fits the visible object better?  (1) [712, 430, 850, 555] | (2) [628, 430, 832, 557]
+3. Which box fits the visible object better?  (1) [243, 661, 662, 870] | (2) [243, 661, 662, 957]
+4. Is there a separate, correctly boxed chair at [0, 832, 655, 960]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed dining_table at [622, 430, 715, 560]?  (1) keep as dining_table | (2) reject
+6. Is there a separate, correctly boxed counter at [942, 418, 1095, 560]?  (1) keep as counter | (2) reject
+7. State and seated people of the table at [376, 447, 440, 465]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

@@ -1,0 +1,2 @@
+1. Which box fits the visible object better?  (1) [650, 592, 785, 660] | (2) [656, 596, 779, 654]
+2. Which box fits the visible object better?  (1) [859, 727, 898, 850] | (2) [861, 767, 898, 850]

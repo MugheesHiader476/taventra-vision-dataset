@@ -1,0 +1,13 @@
+1. Is there a separate, correctly boxed person at [98, 503, 129, 564]?  (1) reject | (2) keep as person
+2. Which box fits the visible object better?  (1) [0, 514, 30, 655] | (2) [0, 516, 28, 603]
+3. Which box fits the visible object better?  (1) [0, 650, 65, 689] | (2) [0, 650, 65, 720]
+4. Which box fits the visible object better?  (1) [56, 727, 335, 955] | (2) [56, 727, 278, 941]
+5. Which box fits the visible object better?  (1) [536, 590, 581, 670] | (2) [510, 590, 582, 672]
+6. Is there a separate, correctly boxed chair at [383, 663, 636, 958]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [462, 663, 658, 835]?  (1) reject | (2) keep as chair
+8. Is there a separate, correctly boxed cup at [341, 614, 357, 629]?  (1) keep as cup | (2) reject
+9. Is there a separate, correctly boxed tray at [250, 622, 322, 639]?  (1) reject | (2) keep as tray
+10. Is there a separate, correctly boxed dining_table at [484, 603, 556, 620]?  (1) reject | (2) keep as dining_table
+11. Is there a separate, correctly boxed chair at [388, 830, 470, 955]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed chair at [238, 802, 336, 955]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed tray at [252, 625, 338, 646]?  (1) reject | (2) keep as tray

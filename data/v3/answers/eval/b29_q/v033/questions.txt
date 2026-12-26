@@ -1,0 +1,33 @@
+1. Which box fits the visible object better?  (1) [240, 820, 557, 959] | (2) [0, 815, 557, 960]
+2. Which box fits the visible object better?  (1) [0, 480, 191, 750] | (2) [0, 480, 191, 860]
+3. Is there a separate, correctly boxed cup at [773, 733, 799, 763]?  (1) reject | (2) keep as cup
+4. Class of the object at [495, 819, 519, 848]?  (1) cup | (2) bowl
+5. Is there a separate, correctly boxed counter at [78, 55, 1280, 440]?  (1) reject | (2) keep as counter
+6. Is there a separate, correctly boxed cup at [326, 671, 346, 698]?  (1) keep as cup | (2) reject
+7. Is there a separate, correctly boxed cup at [349, 656, 372, 685]?  (1) reject | (2) keep as cup
+8. Is there a separate, correctly boxed cup at [328, 685, 351, 720]?  (1) keep as cup | (2) reject
+9. Is there a separate, correctly boxed cup at [375, 666, 395, 682]?  (1) reject | (2) keep as cup
+10. Is there a separate, correctly boxed food_item at [572, 404, 601, 420]?  (1) reject | (2) keep as food_item
+11. Is there a separate, correctly boxed food_item at [880, 197, 894, 214]?  (1) reject | (2) keep as food_item
+12. Is there a separate, correctly boxed counter at [985, 195, 1280, 350]?  (1) keep as counter | (2) reject
+13. Is there a separate, correctly boxed plate at [573, 404, 602, 420]?  (1) reject | (2) keep as plate
+14. Is there a separate, correctly boxed food_container at [250, 323, 305, 355]?  (1) keep as food_container | (2) reject
+15. Is there a separate, correctly boxed food_container at [226, 345, 285, 385]?  (1) reject | (2) keep as food_container
+16. Is there a separate, correctly boxed food_container at [62, 613, 97, 646]?  (1) reject | (2) keep as food_container
+17. Is there a separate, correctly boxed food_container at [40, 580, 78, 615]?  (1) reject | (2) keep as food_container
+18. Is there a separate, correctly boxed food_container at [35, 608, 68, 630]?  (1) reject | (2) keep as food_container
+19. Is there a separate, correctly boxed glass at [622, 333, 635, 353]?  (1) reject | (2) keep as glass
+20. Is there a separate, correctly boxed cup at [322, 843, 345, 873]?  (1) keep as cup | (2) reject
+21. Is there a separate, correctly boxed cup at [110, 194, 125, 209]?  (1) reject | (2) keep as cup
+22. Is there a separate, correctly boxed cup at [28, 204, 45, 220]?  (1) keep as cup | (2) reject
+23. Is there a separate, correctly boxed cup at [420, 250, 437, 268]?  (1) keep as cup | (2) reject
+24. Is there a separate, correctly boxed kitchen_equipment at [65, 390, 245, 545]?  (1) keep as kitchen_equipment | (2) reject
+25. Is there a separate, correctly boxed tray at [0, 848, 66, 918]?  (1) keep as tray | (2) reject
+26. Is there a separate, correctly boxed food_item at [876, 194, 899, 215]?  (1) keep as food_item | (2) reject
+27. Is there a separate, correctly boxed food_item at [1224, 380, 1243, 397]?  (1) reject | (2) keep as food_item
+28. Is there a separate, correctly boxed bottle at [102, 293, 113, 330]?  (1) reject | (2) keep as bottle
+29. Is there a separate, correctly boxed bottle at [195, 832, 212, 848]?  (1) keep as bottle | (2) reject
+30. Posture of the person at [0, 108, 56, 217]?  (1) seated | (2) standing
+31. State and seated people of the table at [18, 164, 178, 286]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P18", "P19", "P7", "P8"]} | (2) {"state": "occupied", "people": ["P19", "P7", "P8"]}
+32. View field 'crowding'?  (1) medium | (2) high
+33. View field 'occlusion'?  (1) medium | (2) high

@@ -1,0 +1,21 @@
+1. Which box fits the visible object better?  (1) [666, 481, 695, 506] | (2) [674, 481, 697, 506]
+2. Which box fits the visible object better?  (1) [696, 482, 714, 503] | (2) [695, 482, 714, 512]
+3. Which box fits the visible object better?  (1) [677, 580, 935, 958] | (2) [673, 579, 997, 958]
+4. Which box fits the visible object better?  (1) [1095, 560, 1280, 641] | (2) [1087, 563, 1280, 956]
+5. Is there a separate, correctly boxed chair at [495, 545, 536, 830]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed chair at [10, 553, 64, 750]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [128, 528, 226, 815]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed chair at [737, 535, 832, 650]?  (1) reject | (2) keep as chair
+9. Is there a separate, correctly boxed chair at [1146, 492, 1168, 575]?  (1) reject | (2) keep as chair
+10. Is there a separate, correctly boxed person at [804, 494, 880, 532]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed chair at [28, 560, 228, 815]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed chair at [322, 545, 535, 830]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed chair at [52, 528, 97, 545]?  (1) reject | (2) keep as chair
+14. Is there a separate, correctly boxed chair at [585, 508, 648, 596]?  (1) keep as chair | (2) reject
+15. Is there a separate, correctly boxed chair at [737, 533, 848, 777]?  (1) reject | (2) keep as chair
+16. Is there a separate, correctly boxed chair at [1095, 492, 1168, 580]?  (1) keep as chair | (2) reject
+17. Posture of the person at [982, 476, 998, 506]?  (1) seated | (2) unknown
+18. Posture of the person at [1105, 456, 1120, 484]?  (1) standing | (2) unknown
+19. State and seated people of the table at [0, 540, 93, 578]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P6"]}
+20. State and seated people of the table at [497, 517, 663, 614]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+21. State and seated people of the table at [894, 525, 1060, 600]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P3"]}

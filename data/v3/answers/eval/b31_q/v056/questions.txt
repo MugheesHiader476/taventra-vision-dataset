@@ -1,0 +1,17 @@
+1. Which box fits the visible object better?  (1) [0, 557, 154, 850] | (2) [0, 557, 287, 855]
+2. Which box fits the visible object better?  (1) [258, 590, 444, 619] | (2) [258, 588, 444, 625]
+3. Is there a separate, correctly boxed bottle at [308, 574, 326, 603]?  (1) keep as bottle | (2) reject
+4. Class of the object at [548, 607, 576, 649]?  (1) bottle | (2) glass
+5. Class of the object at [491, 618, 517, 671]?  (1) glass | (2) bottle
+6. Is there a separate, correctly boxed person at [474, 470, 496, 550]?  (1) keep as person | (2) reject
+7. Is there a separate, correctly boxed person at [540, 466, 565, 520]?  (1) reject | (2) keep as person
+8. Is there a separate, correctly boxed person at [728, 473, 752, 520]?  (1) reject | (2) keep as person
+9. Is there a separate, correctly boxed person at [1150, 386, 1182, 430]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed dining_table at [105, 565, 255, 590]?  (1) reject | (2) keep as dining_table
+11. Is there a separate, correctly boxed chair at [684, 625, 705, 655]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed glass at [298, 585, 308, 604]?  (1) reject | (2) keep as glass
+13. Is there a separate, correctly boxed person at [1018, 380, 1040, 420]?  (1) keep as person | (2) reject
+14. Is there a separate, correctly boxed bottle at [863, 738, 912, 787]?  (1) keep as bottle | (2) reject
+15. Posture of the person at [331, 452, 408, 594]?  (1) walking | (2) standing
+16. State and seated people of the table at [562, 559, 749, 620]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+17. State and seated people of the table at [704, 577, 918, 664]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

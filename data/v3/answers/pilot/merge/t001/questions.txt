@@ -1,0 +1,12 @@
+1. Which box fits the visible object better?  (1) [217, 536, 477, 849] | (2) [217, 536, 625, 852]
+2. Which box fits the visible object better?  (1) [80, 261, 170, 315] | (2) [80, 261, 170, 335]
+3. Is there a separate, correctly boxed dining_table at [385, 290, 482, 340]?  (1) reject | (2) keep as dining_table
+4. Is there a separate, correctly boxed cup at [284, 505, 320, 538]?  (1) reject | (2) keep as cup
+5. Is there a separate, correctly boxed cup at [878, 545, 925, 583]?  (1) keep as cup | (2) reject
+6. Is there a separate, correctly boxed plate at [988, 343, 1016, 361]?  (1) reject | (2) keep as plate
+7. Is there a separate, correctly boxed dining_table at [345, 305, 445, 385]?  (1) reject | (2) keep as dining_table
+8. Is there a separate, correctly boxed chair at [218, 235, 252, 275]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed bowl at [283, 500, 325, 534]?  (1) reject | (2) keep as bowl
+10. Is there a separate, correctly boxed bowl at [880, 548, 918, 583]?  (1) keep as bowl | (2) reject
+11. State and seated people of the table at [948, 225, 1094, 337]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P16", "P8", "P24", "P19", "P21"]} | (2) {"state": "occupied", "people": ["P16", "P8", "P24", "P21"]}
+12. View field 'occlusion'?  (1) high | (2) medium

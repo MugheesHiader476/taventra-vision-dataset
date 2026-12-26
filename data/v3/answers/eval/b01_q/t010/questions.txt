@@ -1,0 +1,1 @@
+1. Is there a separate, correctly boxed plate at [240, 912, 330, 945]?  (1) keep as plate | (2) reject

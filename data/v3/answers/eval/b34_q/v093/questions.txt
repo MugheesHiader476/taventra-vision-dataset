@@ -1,0 +1,22 @@
+1. Which box fits the visible object better?  (1) [1214, 528, 1280, 663] | (2) [1214, 528, 1280, 760]
+2. Which box fits the visible object better?  (1) [722, 385, 838, 452] | (2) [731, 393, 817, 446]
+3. Which box fits the visible object better?  (1) [318, 381, 439, 440] | (2) [315, 375, 440, 425]
+4. Is there a separate, correctly boxed person at [340, 290, 390, 375]?  (1) reject | (2) keep as person
+5. Is there a separate, correctly boxed person at [370, 412, 416, 460]?  (1) keep as person | (2) reject
+6. Is there a separate, correctly boxed chair at [868, 405, 905, 450]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed plate at [200, 548, 240, 570]?  (1) keep as plate | (2) reject
+8. Is there a separate, correctly boxed cutlery at [634, 748, 710, 758]?  (1) keep as cutlery | (2) reject
+9. Is there a separate, correctly boxed person at [68, 298, 105, 375]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed person at [1095, 282, 1130, 330]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed person at [460, 277, 510, 330]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed person at [0, 560, 35, 952]?  (1) reject | (2) keep as person
+13. Is there a separate, correctly boxed dining_table at [975, 380, 1015, 445]?  (1) keep as dining_table | (2) reject
+14. Is there a separate, correctly boxed chair at [683, 460, 740, 565]?  (1) keep as chair | (2) reject
+15. Is there a separate, correctly boxed plate at [960, 662, 1003, 682]?  (1) keep as plate | (2) reject
+16. Is there a separate, correctly boxed plate at [1222, 548, 1275, 580]?  (1) reject | (2) keep as plate
+17. Is there a separate, correctly boxed glass at [938, 625, 963, 655]?  (1) reject | (2) keep as glass
+18. Is there a separate, correctly boxed glass at [752, 640, 780, 695]?  (1) reject | (2) keep as glass
+19. Is there a separate, correctly boxed glass at [1015, 655, 1038, 700]?  (1) keep as glass | (2) reject
+20. Posture of the person at [10, 425, 75, 486]?  (1) seated | (2) unknown
+21. Posture of the person at [112, 360, 150, 410]?  (1) standing | (2) unknown
+22. Posture of the person at [35, 392, 76, 460]?  (1) unknown | (2) seated

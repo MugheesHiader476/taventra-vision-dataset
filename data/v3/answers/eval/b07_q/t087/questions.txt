@@ -1,0 +1,11 @@
+1. Which box fits the visible object better?  (1) [282, 380, 382, 560] | (2) [284, 380, 385, 500]
+2. Which box fits the visible object better?  (1) [120, 452, 170, 578] | (2) [120, 452, 182, 592]
+3. Which box fits the visible object better?  (1) [238, 480, 292, 636] | (2) [238, 480, 300, 665]
+4. Which box fits the visible object better?  (1) [160, 451, 240, 601] | (2) [178, 451, 240, 601]
+5. Is there a separate, correctly boxed plate at [412, 533, 474, 555]?  (1) reject | (2) keep as plate
+6. Is there a separate, correctly boxed person at [404, 368, 432, 386]?  (1) reject | (2) keep as person
+7. Is there a separate, correctly boxed person at [0, 488, 32, 575]?  (1) keep as person | (2) reject
+8. State and seated people of the table at [307, 530, 672, 764]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P3", "P7", "P9"]} | (2) {"state": "occupied", "people": ["P10", "P3", "P4", "P7", "P8", "P9"]}
+9. State and seated people of the table at [120, 452, 182, 592]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P15", "P17"]} | (2) {"state": "occupied", "people": ["P15"]}
+10. State and seated people of the table at [238, 480, 300, 665]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P11", "P12", "P13", "P14", "P16", "P18", "P19", "P22"]} | (2) {"state": "occupied", "people": ["P11", "P16", "P17", "P18", "P22"]}
+11. View field 'light'?  (1) mixed | (2) normal

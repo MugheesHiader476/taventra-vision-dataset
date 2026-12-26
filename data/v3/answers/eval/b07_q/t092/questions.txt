@@ -1,0 +1,19 @@
+1. Is there a separate, correctly boxed person at [915, 589, 944, 620]?  (1) reject | (2) keep as person
+2. Is there a separate, correctly boxed person at [912, 589, 944, 639]?  (1) keep as person | (2) reject
+3. Which box fits the visible object better?  (1) [721, 704, 735, 754] | (2) [716, 701, 735, 754]
+4. Is there a separate, correctly boxed bottle at [902, 894, 933, 942]?  (1) reject | (2) keep as bottle
+5. Is there a separate, correctly boxed bottle at [869, 891, 903, 941]?  (1) keep as bottle | (2) reject
+6. Is there a separate, correctly boxed bottle at [935, 901, 971, 954]?  (1) keep as bottle | (2) reject
+7. Is there a separate, correctly boxed bottle at [797, 876, 825, 924]?  (1) reject | (2) keep as bottle
+8. Is there a separate, correctly boxed bottle at [779, 872, 803, 917]?  (1) reject | (2) keep as bottle
+9. Is there a separate, correctly boxed bottle at [969, 907, 1001, 959]?  (1) keep as bottle | (2) reject
+10. Is there a separate, correctly boxed bottle at [838, 886, 867, 933]?  (1) reject | (2) keep as bottle
+11. Is there a separate, correctly boxed bottle at [760, 870, 782, 913]?  (1) reject | (2) keep as bottle
+12. Is there a separate, correctly boxed kitchen_equipment at [882, 688, 1030, 754]?  (1) keep as kitchen_equipment | (2) reject
+13. Is there a separate, correctly boxed bottle at [1003, 904, 1037, 959]?  (1) reject | (2) keep as bottle
+14. Is there a separate, correctly boxed bottle at [858, 873, 881, 911]?  (1) keep as bottle | (2) reject
+15. Is there a separate, correctly boxed person at [1205, 610, 1243, 672]?  (1) keep as person | (2) reject
+16. Is there a separate, correctly boxed person at [1045, 610, 1066, 642]?  (1) reject | (2) keep as person
+17. Is there a separate, correctly boxed person at [1094, 608, 1113, 641]?  (1) keep as person | (2) reject
+18. Is there a separate, correctly boxed person at [75, 920, 235, 960]?  (1) reject | (2) keep as person
+19. Posture of the person at [1062, 588, 1099, 641]?  (1) standing | (2) unknown

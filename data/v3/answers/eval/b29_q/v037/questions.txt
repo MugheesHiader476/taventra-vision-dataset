@@ -1,0 +1,4 @@
+1. Is there a separate, correctly boxed kitchen_equipment at [545, 348, 705, 575]?  (1) reject | (2) keep as kitchen_equipment
+2. Is there a separate, correctly boxed kitchen_equipment at [705, 335, 1000, 510]?  (1) keep as kitchen_equipment | (2) reject
+3. Posture of the person at [1, 352, 412, 847]?  (1) seated | (2) standing
+4. State and seated people of the table at [284, 767, 641, 852]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P4"]} | (2) {"state": "occupied", "people": ["P4"]}

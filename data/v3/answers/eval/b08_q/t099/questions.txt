@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed plate at [1118, 573, 1192, 592]?  (1) keep as plate | (2) reject
+2. Is there a separate, correctly boxed cutlery at [42, 612, 110, 625]?  (1) keep as cutlery | (2) reject
+3. Is there a separate, correctly boxed cutlery at [196, 608, 240, 624]?  (1) reject | (2) keep as cutlery
+4. Is there a separate, correctly boxed cutlery at [912, 627, 978, 635]?  (1) reject | (2) keep as cutlery
+5. Is there a separate, correctly boxed cutlery at [913, 636, 980, 642]?  (1) reject | (2) keep as cutlery
+6. Is there a separate, correctly boxed cutlery at [70, 610, 115, 622]?  (1) keep as cutlery | (2) reject
+7. View field 'occlusion'?  (1) high | (2) medium
+8. View field 'venue'?  (1) banquet | (2) restaurant

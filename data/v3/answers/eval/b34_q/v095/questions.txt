@@ -1,0 +1,19 @@
+1. Which box fits the visible object better?  (1) [31, 155, 177, 374] | (2) [31, 155, 177, 435]
+2. Which box fits the visible object better?  (1) [868, 405, 960, 440] | (2) [865, 395, 965, 440]
+3. Which box fits the visible object better?  (1) [775, 375, 838, 398] | (2) [765, 375, 850, 400]
+4. Which box fits the visible object better?  (1) [842, 352, 905, 418] | (2) [842, 348, 919, 416]
+5. Is there a separate, correctly boxed chair at [125, 368, 196, 450]?  (1) keep as chair | (2) reject
+6. Which box fits the visible object better?  (1) [670, 449, 726, 473] | (2) [679, 451, 726, 473]
+7. Is there a separate, correctly boxed person at [596, 290, 722, 455]?  (1) keep as person | (2) reject
+8. Is there a separate, correctly boxed dining_table at [1088, 355, 1195, 395]?  (1) keep as dining_table | (2) reject
+9. Is there a separate, correctly boxed chair at [870, 347, 919, 385]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed chair at [133, 367, 196, 440]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [1190, 343, 1235, 470]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed food_item at [768, 434, 803, 456]?  (1) keep as food_item | (2) reject
+13. Is there a separate, correctly boxed person at [596, 270, 826, 600]?  (1) keep as person | (2) reject
+14. Is there a separate, correctly boxed dining_table at [1085, 352, 1185, 375]?  (1) keep as dining_table | (2) reject
+15. Posture of the person at [349, 276, 375, 311]?  (1) seated | (2) unknown
+16. State and seated people of the table at [652, 446, 960, 710]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P14", "P9", "P24"]} | (2) {"state": "occupied", "people": ["P1", "P14", "P9", "P23"]}
+17. Posture of the person at [0, 258, 36, 335]?  (1) seated | (2) unknown
+18. Posture of the person at [0, 416, 62, 512]?  (1) seated | (2) unknown
+19. Posture of the person at [328, 280, 360, 335]?  (1) seated | (2) unknown

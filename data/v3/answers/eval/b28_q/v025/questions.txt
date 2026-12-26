@@ -1,0 +1,14 @@
+1. Which box fits the visible object better?  (1) [408, 276, 526, 431] | (2) [415, 272, 526, 375]
+2. Which box fits the visible object better?  (1) [697, 382, 803, 449] | (2) [697, 365, 812, 480]
+3. Which box fits the visible object better?  (1) [922, 497, 1006, 544] | (2) [922, 500, 1004, 535]
+4. Which box fits the visible object better?  (1) [353, 700, 389, 766] | (2) [353, 700, 389, 750]
+5. Which box fits the visible object better?  (1) [340, 770, 381, 850] | (2) [306, 755, 350, 805]
+6. Is there a separate, correctly boxed glass at [308, 757, 350, 802]?  (1) reject | (2) keep as glass
+7. Is there a separate, correctly boxed glass at [20, 434, 46, 466]?  (1) reject | (2) keep as glass
+8. Is there a separate, correctly boxed chair at [588, 390, 652, 456]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed chair at [744, 346, 783, 378]?  (1) reject | (2) keep as chair
+10. Is there a separate, correctly boxed chair at [204, 588, 236, 622]?  (1) keep as chair | (2) reject
+11. Is there a separate, correctly boxed chair at [628, 385, 652, 460]?  (1) keep as chair | (2) reject
+12. Is there a separate, correctly boxed glass at [490, 635, 535, 680]?  (1) keep as glass | (2) reject
+13. View field 'crowding'?  (1) medium | (2) high
+14. View field 'occlusion'?  (1) high | (2) medium

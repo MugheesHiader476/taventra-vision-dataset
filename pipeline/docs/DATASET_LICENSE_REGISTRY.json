@@ -1,0 +1,171 @@
+{
+  "version": "1.0.0",
+  "updated": "2026-12-25",
+  "coco_image_licences": {
+    "1": {
+      "name": "Attribution-NonCommercial-ShareAlike 2.0",
+      "use": "excluded (non-commercial)",
+      "pool": "excluded_noncommercial"
+    },
+    "2": {
+      "name": "Attribution-NonCommercial 2.0",
+      "use": "excluded (non-commercial)",
+      "pool": "excluded_noncommercial"
+    },
+    "3": {
+      "name": "Attribution-NonCommercial-NoDerivs 2.0",
+      "use": "excluded",
+      "pool": "excluded_noncommercial"
+    },
+    "4": {
+      "name": "Attribution 2.0",
+      "use": "commercial-candidate (attribution)",
+      "pool": "commercial_candidate"
+    },
+    "5": {
+      "name": "Attribution-ShareAlike 2.0",
+      "use": "sharealike_restricted: separate pool, not acquired; pending owner decision (share-alike obligations on derivatives)",
+      "pool": "sharealike_restricted"
+    },
+    "6": {
+      "name": "Attribution-NoDerivs 2.0",
+      "use": "excluded (no derivatives; annotation overlays and crops are derivatives)",
+      "pool": "excluded_noderivs"
+    },
+    "7": {
+      "name": "No known copyright restrictions",
+      "use": "commercial-candidate",
+      "pool": "commercial_candidate"
+    },
+    "8": {
+      "name": "United States Government Work",
+      "use": "commercial-candidate",
+      "pool": "commercial_candidate"
+    },
+    "_note": "Names are as recorded in the instances_*.json 'licenses' table; the code reads them from the file, not from this summary."
+  },
+  "quotes": {
+    "coco": "The annotations in this dataset along with this website belong to the COCO Consortium and are licensed under a Creative Commons Attribution 4.0 License. ... The COCO Consortium does not own the copyright of the images. Use of the images must abide by the Flickr Terms of Use.",
+    "openimages_v7": "The annotations are licensed by Google LLC under CC BY 4.0 license. The images are listed as having a CC BY 2.0 license. ... we make no representations or warranties regarding the license status of each image and you should verify the license for each image yourself.",
+    "rtdetr_r50vd": "Hugging Face model card PekingU/rtdetr_r50vd: License: apache-2.0 (code repository lyuwenyu/RT-DETR: Apache-2.0).",
+    "vitpose_base_simple": "Hugging Face model card usyd-community/vitpose-base-simple: License: apache-2.0 (checked 2026-12-18).",
+    "siglip_base_patch16_224": "Hugging Face model card google/siglip-base-patch16-224: License: apache-2.0 (checked 2026-12-18)."
+  },
+  "models": [
+    {
+      "id": "PekingU/rtdetr_r50vd",
+      "license": "apache-2.0",
+      "weights_licence_verified": "model card field only (2026-12-18)",
+      "training_data": "COCO 2017 train (and Objects365 pretraining per paper; unverified here)",
+      "contamination": "Trained on COCO train2017; measured agreement on COCO val2017 is optimistic for unseen restaurant footage and is not field accuracy",
+      "use": "candidate annotation only",
+      "revision": "df939e661d8c52e80608d1ec566561aabd25a4e7"
+    },
+    {
+      "id": "torchvision/fasterrcnn_resnet50_fpn_v2",
+      "revision": "COCO_V1 fasterrcnn_resnet50_fpn_v2_coco-dd69338a.pth (torchvision 0.22.1)",
+      "license": "torchvision code BSD-3-Clause; no separate weights licence stated by torchvision",
+      "weights_licence_verified": "code licence only; weights terms not separately stated (2026-12-18)",
+      "training_data": "COCO 2017 train",
+      "contamination": "Trained on COCO train2017",
+      "use": "candidate annotation only (second detector for disagreement)"
+    },
+    {
+      "id": "usyd-community/vitpose-base-simple",
+      "revision": "a93ac0c67e0b7e2c55287d21d4c460c8f3c54d45",
+      "license": "apache-2.0",
+      "weights_licence_verified": "model card field (2026-12-18)",
+      "training_data": "COCO keypoints (per ViTPose paper; unverified here)",
+      "contamination": "Trained on COCO train2017 keypoints",
+      "use": "candidate keypoints only"
+    },
+    {
+      "id": "google/siglip-base-patch16-224",
+      "revision": "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed",
+      "license": "apache-2.0",
+      "weights_licence_verified": "model card field (2026-12-18)",
+      "training_data": "WebLI (per paper; unverified here)",
+      "contamination": "unknown overlap with COCO/Flickr",
+      "use": "zero-shot scene tags (ai_candidate) and embeddings for semantic near-duplicate reporting only"
+    },
+    {
+      "id": "openai/clip-vit-base-patch32",
+      "license": "none declared on model card",
+      "use": "REJECTED (not used): no licence field on the model card (checked 2026-12-18)",
+      "revision": null
+    },
+    {
+      "id": "PekingU/rtdetr_r18vd",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card metadata only (2026-12-18); not legally reviewed",
+      "training_data": "COCO 2017 train (per card)",
+      "contamination": "COCO-trained; Open Images dev agreement is cross-dataset but not field accuracy",
+      "use": "benchmark candidate (P8A.2); starting weights of the ADR-046 comparison experiments",
+      "revision": "ac77a11ff0170a41b771c03264987f8ce2b0d753"
+    },
+    {
+      "id": "PekingU/rtdetr_r101vd",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card metadata only (2026-12-18); not legally reviewed",
+      "training_data": "COCO 2017 train (per card)",
+      "contamination": "as above",
+      "use": "benchmark candidate (P8A.2)",
+      "revision": "666b771116612e6e54adfdcb31a1b326f7595fbf"
+    },
+    {
+      "id": "google/owlv2-base-patch16-ensemble",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card metadata only (2026-12-18); card describes the model as a research output; not legally reviewed",
+      "training_data": "WebLI image-text pairs + detection datasets incl. Objects365/Visual Genome per paper (data licences not verified)",
+      "contamination": "unknown overlap with Open Images",
+      "use": "benchmark candidate (open-vocabulary: plate, tray, booth, cutlery)",
+      "revision": "cfd3195ba4ea9592eec887ded089f4c08eff231d"
+    },
+    {
+      "id": "IDEA-Research/grounding-dino-tiny",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card metadata only (2026-12-18); upstream GitHub README states no separate weight licence; not legally reviewed",
+      "training_data": "Objects365, GoldG, Cap4M per paper (data licences not verified; Objects365 licence unclear)",
+      "contamination": "unknown",
+      "use": "benchmark candidate only; not for release candidates pending review of training-data terms",
+      "revision": "a2bb814dd30d776dcf7e30523b00659f4f141c71"
+    },
+    {
+      "id": "PekingU/rtdetr_r50vd_coco_o365",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card metadata (2026-12-18)",
+      "training_data": "Objects365 + COCO",
+      "use": "NOT USED: Objects365 terms unclear (source registry license_unclear)",
+      "revision": null,
+      "status": "REJECTED"
+    },
+    {
+      "id": "iSEE-Laboratory/llmdet_large",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card licence field (checked 2026-12-25 through the Hub API); not legally reviewed",
+      "training_data": "Open-vocabulary detection data per paper (Objects365, GoldG, V3Det, captions); the dataset terms behind the weights are not verified",
+      "contamination": "may have seen COCO/Flickr30k images; proposals are reviewed, never used unreviewed as test labels",
+      "use": "box proposals (ai_candidate) for ssds-0.3.0 review",
+      "revision": "bec37f296f05b22f6c6b39bc05a6c611239f4e31"
+    },
+    {
+      "id": "facebook/sam2.1-hiera-base-plus",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card licence field (checked 2026-12-25 through the Hub API); not legally reviewed",
+      "training_data": "SA-1B, SA-V (per paper)",
+      "contamination": "none known",
+      "use": "box tightening and masks for ssds-0.3.0 review",
+      "revision": "b7320756a13354e7530a63935656d35b2f91a290"
+    },
+    {
+      "id": "ustc-community/dfine-xlarge-obj2coco",
+      "license": "apache-2.0",
+      "weights_licence_verified": "HF model card licence field (checked 2026-12-25 through the Hub API); not legally reviewed",
+      "training_data": "Objects365 pretraining then COCO 2017 train; Objects365 terms unclear",
+      "contamination": "COCO train2017 seen",
+      "use": "box proposals (ai_candidate) for the COCO-compatible classes in ssds-0.3.0 review",
+      "revision": "15f18d917eaddcedf9e3ffb082adcfb97a0b2d4d"
+    }
+  ],
+  "release_rule": "A commercial-candidate release may contain only samples whose source classification is approved or approved_with_restrictions AND whose per-sample media licence is in the commercial-candidate set. Research-only, unclear, restricted and rejected sources are excluded by code (ssds.licenses.gate)."
+}

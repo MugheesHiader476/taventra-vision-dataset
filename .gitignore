@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.download/
+.venv/
+*.tar
+*.safetensors
+*.pt
+# unpacked from the release, see get_data.sh
+data/releases/
+data/models/
+data/tmp/
+data/v3/review_eval/**/*.jpg
+data/v3/review_blind/**/*.jpg
+data/v3/answers/**/*.jpg
+.env*

@@ -1,0 +1,2 @@
+1. Which box fits the visible object better?  (1) [35, 646, 130, 965] | (2) [31, 646, 225, 965]
+2. View field 'light'?  (1) low | (2) normal

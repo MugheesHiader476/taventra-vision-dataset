@@ -1,0 +1,14 @@
+1. Which box fits the visible object better?  (1) [340, 443, 412, 555] | (2) [330, 442, 412, 575]
+2. Which box fits the visible object better?  (1) [615, 580, 715, 812] | (2) [697, 598, 778, 755]
+3. Is there a separate, correctly boxed chair at [848, 580, 1045, 785]?  (1) keep as chair | (2) reject
+4. Is there a separate, correctly boxed dining_table at [1108, 535, 1212, 600]?  (1) reject | (2) keep as dining_table
+5. Is there a separate, correctly boxed chair at [698, 590, 778, 750]?  (1) keep as chair | (2) reject
+6. Is there a separate, correctly boxed chair at [255, 500, 322, 575]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed chair at [545, 565, 600, 590]?  (1) reject | (2) keep as chair
+8. Is there a separate, correctly boxed chair at [648, 515, 698, 560]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed dining_table at [1100, 538, 1205, 565]?  (1) reject | (2) keep as dining_table
+10. Is there a separate, correctly boxed chair at [615, 580, 705, 810]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [848, 592, 1045, 780]?  (1) keep as chair | (2) reject
+12. Is there a separate, correctly boxed chair at [258, 500, 325, 660]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed chair at [415, 568, 498, 600]?  (1) keep as chair | (2) reject
+14. View field 'occlusion'?  (1) high | (2) medium

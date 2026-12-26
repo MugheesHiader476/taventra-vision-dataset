@@ -1,0 +1,1 @@
+1. Is there a separate, correctly boxed chair at [318, 605, 543, 714]?  (1) keep as chair | (2) reject

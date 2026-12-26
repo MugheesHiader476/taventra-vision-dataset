@@ -1,0 +1,2 @@
+1. Which box fits the visible object better?  (1) [761, 685, 837, 785] | (2) [761, 685, 835, 882]
+2. State and seated people of the table at [520, 71, 574, 90]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

@@ -1,0 +1,20 @@
+1. Which box fits the visible object better?  (1) [555, 425, 603, 479] | (2) [548, 418, 602, 478]
+2. Which box fits the visible object better?  (1) [0, 445, 70, 564] | (2) [0, 372, 70, 566]
+3. Which box fits the visible object better?  (1) [572, 473, 634, 533] | (2) [566, 470, 648, 536]
+4. Which box fits the visible object better?  (1) [1078, 484, 1259, 537] | (2) [1075, 485, 1205, 537]
+5. Which box fits the visible object better?  (1) [40, 492, 112, 514] | (2) [37, 486, 93, 508]
+6. Class of the object at [171, 488, 226, 558]?  (1) cup | (2) glass
+7. Which box fits the visible object better?  (1) [847, 640, 966, 706] | (2) [847, 625, 966, 704]
+8. Is there a separate, correctly boxed person at [549, 419, 570, 453]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [8, 403, 27, 426]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed dining_table at [1125, 502, 1260, 540]?  (1) reject | (2) keep as dining_table
+11. Is there a separate, correctly boxed bowl at [447, 455, 477, 475]?  (1) keep as bowl | (2) reject
+12. Is there a separate, correctly boxed cutlery at [453, 433, 480, 456]?  (1) reject | (2) keep as cutlery
+13. Is there a separate, correctly boxed person at [0, 372, 22, 446]?  (1) reject | (2) keep as person
+14. Is there a separate, correctly boxed person at [566, 424, 586, 456]?  (1) reject | (2) keep as person
+15. Is there a separate, correctly boxed counter at [398, 404, 607, 428]?  (1) keep as counter | (2) reject
+16. State and seated people of the table at [0, 516, 312, 649]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P18", "P4"]} | (2) {"state": "occupied", "people": ["P1", "P18", "P19", "P4"]}
+17. State and seated people of the table at [566, 470, 648, 536]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P11", "P13", "P14", "P2", "P6", "P25"]} | (2) {"state": "occupied", "people": ["P13", "P14", "P6", "P22"]}
+18. State and seated people of the table at [36, 456, 144, 478]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P15"]}
+19. View field 'height'?  (1) low | (2) eye
+20. View field 'occlusion'?  (1) high | (2) medium

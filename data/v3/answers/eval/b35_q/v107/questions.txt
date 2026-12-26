@@ -1,0 +1,5 @@
+1. Which box fits the visible object better?  (1) [851, 602, 935, 812] | (2) [825, 602, 935, 892]
+2. Is there a separate, correctly boxed booth at [770, 618, 892, 892]?  (1) keep as booth | (2) reject
+3. Posture of the person at [524, 525, 678, 643]?  (1) unknown | (2) other
+4. View field 'light'?  (1) mixed | (2) low
+5. View field 'occlusion'?  (1) medium | (2) high

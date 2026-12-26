@@ -1,0 +1,18 @@
+1. Which box fits the visible object better?  (1) [783, 383, 829, 505] | (2) [769, 383, 829, 504]
+2. Which box fits the visible object better?  (1) [600, 570, 1020, 745] | (2) [603, 570, 1020, 690]
+3. Which box fits the visible object better?  (1) [536, 493, 711, 562] | (2) [570, 492, 712, 562]
+4. Which box fits the visible object better?  (1) [1117, 550, 1182, 680] | (2) [1115, 565, 1200, 700]
+5. Which box fits the visible object better?  (1) [965, 560, 995, 620] | (2) [965, 555, 1000, 622]
+6. Is there a separate, correctly boxed person at [580, 384, 620, 446]?  (1) keep as person | (2) reject
+7. Is there a separate, correctly boxed person at [997, 372, 1024, 445]?  (1) keep as person | (2) reject
+8. Is there a separate, correctly boxed person at [1015, 381, 1056, 455]?  (1) reject | (2) keep as person
+9. Is there a separate, correctly boxed chair at [761, 456, 784, 498]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed chair at [738, 548, 764, 571]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed person at [588, 383, 640, 450]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed person at [998, 370, 1045, 460]?  (1) keep as person | (2) reject
+13. Is there a separate, correctly boxed person at [1085, 425, 1140, 587]?  (1) keep as person | (2) reject
+14. Posture of the person at [0, 600, 301, 957]?  (1) standing | (2) other
+15. State and seated people of the table at [540, 440, 623, 467]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P33"]} | (2) {"state": "occupied", "people": ["P30"]}
+16. State and seated people of the table at [954, 444, 1036, 510]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P11", "P26", "P34"]} | (2) {"state": "occupied", "people": ["P11", "P26", "P31", "P32"]}
+17. State and seated people of the table at [1117, 550, 1182, 680]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P5", "P8", "P35"]} | (2) {"state": "occupied", "people": ["P5", "P8"]}
+18. Posture of the person at [1062, 402, 1100, 432]?  (1) seated | (2) unknown

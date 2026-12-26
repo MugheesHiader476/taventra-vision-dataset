@@ -1,0 +1,4 @@
+1. Is there a separate, correctly boxed dining_table at [440, 672, 625, 696]?  (1) reject | (2) keep as dining_table
+2. Is there a separate, correctly boxed cup at [568, 662, 591, 679]?  (1) reject | (2) keep as cup
+3. State and seated people of the table at [6, 672, 675, 744]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2", "P3", "P4", "P6"]} | (2) {"state": "occupied", "people": ["P4", "P6"]}
+4. View field 'height'?  (1) eye | (2) low

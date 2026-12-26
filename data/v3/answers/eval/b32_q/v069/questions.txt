@@ -1,0 +1,47 @@
+1. Is there a separate, correctly boxed dining_table at [975, 310, 1105, 775]?  (1) reject | (2) keep as dining_table
+2. Which box fits the visible object better?  (1) [315, 425, 570, 665] | (2) [318, 400, 620, 690]
+3. Which box fits the visible object better?  (1) [5, 455, 330, 650] | (2) [22, 505, 215, 632]
+4. Is there a separate, correctly boxed counter at [281, 377, 355, 423]?  (1) keep as counter | (2) reject
+5. Is there a separate, correctly boxed dining_table at [978, 335, 1103, 768]?  (1) keep as dining_table | (2) reject
+6. Which box fits the visible object better?  (1) [729, 537, 800, 673] | (2) [730, 535, 812, 640]
+7. Is there a separate, correctly boxed person at [274, 531, 293, 569]?  (1) reject | (2) keep as person
+8. Is there a separate, correctly boxed person at [217, 485, 262, 550]?  (1) reject | (2) keep as person
+9. Is there a separate, correctly boxed person at [0, 730, 18, 850]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed person at [1240, 505, 1280, 600]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed person at [1230, 465, 1280, 530]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed person at [1220, 430, 1265, 495]?  (1) reject | (2) keep as person
+13. Is there a separate, correctly boxed person at [1158, 357, 1184, 418]?  (1) keep as person | (2) reject
+14. Is there a separate, correctly boxed person at [1178, 380, 1206, 428]?  (1) keep as person | (2) reject
+15. Is there a separate, correctly boxed person at [860, 365, 886, 418]?  (1) reject | (2) keep as person
+16. Is there a separate, correctly boxed person at [1076, 255, 1096, 335]?  (1) keep as person | (2) reject
+17. Is there a separate, correctly boxed person at [1128, 252, 1150, 300]?  (1) reject | (2) keep as person
+18. Is there a separate, correctly boxed person at [1234, 250, 1254, 300]?  (1) keep as person | (2) reject
+19. Is there a separate, correctly boxed person at [670, 258, 692, 308]?  (1) reject | (2) keep as person
+20. Is there a separate, correctly boxed person at [685, 260, 710, 310]?  (1) keep as person | (2) reject
+21. Is there a separate, correctly boxed person at [707, 255, 731, 290]?  (1) keep as person | (2) reject
+22. Is there a separate, correctly boxed person at [554, 373, 587, 414]?  (1) keep as person | (2) reject
+23. Is there a separate, correctly boxed person at [738, 303, 762, 345]?  (1) reject | (2) keep as person
+24. Is there a separate, correctly boxed chair at [72, 612, 98, 655]?  (1) reject | (2) keep as chair
+25. Is there a separate, correctly boxed chair at [488, 535, 513, 571]?  (1) keep as chair | (2) reject
+26. Is there a separate, correctly boxed chair at [508, 520, 535, 555]?  (1) reject | (2) keep as chair
+27. Is there a separate, correctly boxed chair at [530, 505, 552, 535]?  (1) keep as chair | (2) reject
+28. Is there a separate, correctly boxed chair at [219, 587, 243, 645]?  (1) reject | (2) keep as chair
+29. Is there a separate, correctly boxed chair at [435, 577, 463, 630]?  (1) keep as chair | (2) reject
+30. Is there a separate, correctly boxed plate at [1048, 609, 1087, 626]?  (1) keep as plate | (2) reject
+31. Is there a separate, correctly boxed plate at [313, 626, 336, 640]?  (1) reject | (2) keep as plate
+32. Is there a separate, correctly boxed food_item at [988, 672, 1025, 690]?  (1) reject | (2) keep as food_item
+33. Is there a separate, correctly boxed person at [950, 428, 992, 490]?  (1) keep as person | (2) reject
+34. Is there a separate, correctly boxed person at [207, 483, 266, 605]?  (1) reject | (2) keep as person
+35. Is there a separate, correctly boxed person at [386, 370, 424, 408]?  (1) reject | (2) keep as person
+36. Is there a separate, correctly boxed person at [112, 383, 170, 510]?  (1) reject | (2) keep as person
+37. Is there a separate, correctly boxed chair at [410, 490, 438, 522]?  (1) keep as chair | (2) reject
+38. Is there a separate, correctly boxed bottle at [1027, 628, 1041, 653]?  (1) reject | (2) keep as bottle
+39. Posture of the person at [810, 509, 883, 719]?  (1) walking | (2) standing
+40. Posture of the person at [1154, 427, 1238, 638]?  (1) walking | (2) standing
+41. Posture of the person at [222, 538, 318, 776]?  (1) standing | (2) walking
+42. State and seated people of the table at [348, 374, 479, 460]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P35", "P41"]} | (2) {"state": "occupied", "people": ["P35", "P41", "P66"]}
+43. State and seated people of the table at [553, 324, 869, 740]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P14", "P2", "P6", "P34", "P42", "P22", "P55"]} | (2) {"state": "occupied", "people": ["P14", "P2", "P6", "P34", "P42", "P22"]}
+44. State and seated people of the table at [1172, 329, 1280, 471]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P52", "P53", "P54"]}
+45. State and seated people of the table at [318, 400, 620, 690]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P17", "P19", "P28", "P30", "P32", "P33", "P37", "P46", "P24", "P27"]} | (2) {"state": "occupied", "people": ["P17", "P19", "P28", "P30", "P32", "P33", "P37", "P46", "P24", "P27", "P62", "P47"]}
+46. State and seated people of the table at [22, 505, 215, 632]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P29", "P39", "P21", "P26", "P65"]} | (2) {"state": "occupied", "people": ["P29", "P39", "P21", "P26"]}
+47. View field 'light'?  (1) normal | (2) low

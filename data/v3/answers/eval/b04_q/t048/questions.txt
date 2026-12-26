@@ -1,0 +1,1 @@
+1. Which box fits the visible object better?  (1) [219, 619, 509, 925] | (2) [219, 626, 555, 952]

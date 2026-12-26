@@ -1,0 +1,7 @@
+1. Which box fits the visible object better?  (1) [765, 467, 905, 710] | (2) [766, 466, 906, 605]
+2. Which box fits the visible object better?  (1) [575, 570, 845, 690] | (2) [575, 570, 663, 690]
+3. Class of the object at [202, 524, 224, 546]?  (1) cup | (2) glass
+4. Which box fits the visible object better?  (1) [202, 524, 224, 546] | (2) [200, 522, 223, 555]
+5. Is there a separate, correctly boxed cutlery at [963, 776, 1000, 790]?  (1) keep as cutlery | (2) reject
+6. Is there a separate, correctly boxed glass at [126, 535, 141, 562]?  (1) keep as glass | (2) reject
+7. Posture of the person at [0, 788, 38, 851]?  (1) unknown | (2) seated

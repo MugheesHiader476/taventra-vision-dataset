@@ -1,0 +1,11 @@
+1. Which box fits the visible object better?  (1) [198, 856, 390, 890] | (2) [198, 858, 390, 950]
+2. Which box fits the visible object better?  (1) [495, 893, 561, 925] | (2) [440, 852, 561, 925]
+3. Is there a separate, correctly boxed glass at [948, 839, 969, 873]?  (1) reject | (2) keep as glass
+4. Is there a separate, correctly boxed person at [572, 777, 606, 838]?  (1) keep as person | (2) reject
+5. Is there a separate, correctly boxed chair at [122, 848, 182, 960]?  (1) keep as chair | (2) reject
+6. Is there a separate, correctly boxed chair at [430, 850, 500, 932]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed bottle at [985, 828, 1001, 866]?  (1) keep as bottle | (2) reject
+8. Is there a separate, correctly boxed bottle at [193, 810, 208, 846]?  (1) reject | (2) keep as bottle
+9. Is there a separate, correctly boxed person at [1163, 785, 1184, 832]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed person at [570, 772, 593, 800]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed bottle at [196, 812, 214, 852]?  (1) reject | (2) keep as bottle

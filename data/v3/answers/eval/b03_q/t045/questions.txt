@@ -1,0 +1,29 @@
+1. Which box fits the visible object better?  (1) [628, 419, 647, 448] | (2) [628, 419, 652, 452]
+2. Which box fits the visible object better?  (1) [916, 400, 941, 470] | (2) [918, 400, 937, 470]
+3. Which box fits the visible object better?  (1) [260, 544, 489, 596] | (2) [235, 535, 500, 600]
+4. Which box fits the visible object better?  (1) [0, 566, 121, 619] | (2) [0, 560, 130, 670]
+5. Which box fits the visible object better?  (1) [238, 508, 420, 550] | (2) [330, 509, 418, 541]
+6. Is there a separate, correctly boxed plate at [459, 657, 502, 671]?  (1) reject | (2) keep as plate
+7. Is there a separate, correctly boxed plate at [589, 648, 630, 661]?  (1) keep as plate | (2) reject
+8. Which box fits the visible object better?  (1) [513, 652, 543, 668] | (2) [518, 650, 546, 665]
+9. Is there a separate, correctly boxed person at [645, 424, 664, 446]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed person at [748, 421, 772, 450]?  (1) keep as person | (2) reject
+11. Is there a separate, correctly boxed person at [693, 408, 712, 426]?  (1) reject | (2) keep as person
+12. Is there a separate, correctly boxed chair at [150, 523, 170, 582]?  (1) reject | (2) keep as chair
+13. Is there a separate, correctly boxed chair at [190, 515, 215, 562]?  (1) keep as chair | (2) reject
+14. Is there a separate, correctly boxed chair at [795, 512, 827, 536]?  (1) reject | (2) keep as chair
+15. Is there a separate, correctly boxed plate at [436, 638, 479, 653]?  (1) keep as plate | (2) reject
+16. Is there a separate, correctly boxed cup at [467, 628, 496, 659]?  (1) keep as cup | (2) reject
+17. Is there a separate, correctly boxed cup at [600, 632, 629, 656]?  (1) reject | (2) keep as cup
+18. Is there a separate, correctly boxed glass at [430, 574, 447, 612]?  (1) keep as glass | (2) reject
+19. Is there a separate, correctly boxed glass at [572, 578, 588, 607]?  (1) keep as glass | (2) reject
+20. Is there a separate, correctly boxed person at [650, 425, 668, 460]?  (1) reject | (2) keep as person
+21. Is there a separate, correctly boxed person at [857, 405, 873, 430]?  (1) keep as person | (2) reject
+22. Is there a separate, correctly boxed person at [804, 320, 818, 338]?  (1) keep as person | (2) reject
+23. Is there a separate, correctly boxed cup at [470, 638, 501, 664]?  (1) keep as cup | (2) reject
+24. Is there a separate, correctly boxed plate at [648, 618, 698, 632]?  (1) keep as plate | (2) reject
+25. Posture of the person at [1084, 433, 1101, 464]?  (1) standing | (2) unknown
+26. Posture of the person at [1068, 438, 1086, 464]?  (1) unknown | (2) standing
+27. Posture of the person at [896, 416, 923, 470]?  (1) seated | (2) standing
+28. View field 'height'?  (1) high | (2) eye
+29. View field 'crowding'?  (1) low | (2) high

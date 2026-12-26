@@ -1,0 +1,8 @@
+1. Which box fits the visible object better?  (1) [1063, 747, 1279, 859] | (2) [1063, 750, 1280, 960]
+2. Which box fits the visible object better?  (1) [932, 523, 982, 589] | (2) [912, 512, 982, 589]
+3. Which box fits the visible object better?  (1) [648, 532, 665, 582] | (2) [635, 536, 651, 581]
+4. Is there a separate, correctly boxed chair at [1115, 908, 1280, 960]?  (1) keep as chair | (2) reject
+5. Is there a separate, correctly boxed bottle at [620, 536, 636, 580]?  (1) keep as bottle | (2) reject
+6. Is there a separate, correctly boxed bottle at [636, 536, 650, 582]?  (1) reject | (2) keep as bottle
+7. View field 'light'?  (1) low | (2) mixed
+8. View field 'venue'?  (1) restaurant | (2) cafeteria

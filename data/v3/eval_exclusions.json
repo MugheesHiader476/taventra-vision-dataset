@@ -1,0 +1,571 @@
+{
+ "decided_at": "2026-12-25T13:38:40Z",
+ "by": "Claude Code (visual check of contact sheets)",
+ "viewed": 576,
+ "excluded": [
+  {
+   "id": "commoncatalog_cc_by:1389763590",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:1781980384",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:513688015",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:63154763",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1900351396",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1438541539",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:640707378",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2466484285",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2271956435",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2425569275",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:331824609",
+   "reason": "near duplicate of another candidate"
+  },
+  {
+   "id": "commoncatalog_cc_by:291828087",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:63210459",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:451239053",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:1356140483",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:125354192",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:767425955",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:316281698",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:538935416",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:27953192",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:40088966",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:448020949",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:948187275",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:41860795",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2294933350",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2384788410",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:90776773",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:543105476",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:304204538",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:233935719",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2264861140",
+   "reason": "near duplicate of another candidate"
+  },
+  {
+   "id": "commoncatalog_cc_by:113487995",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:250373252",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2171253301",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:18461886",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2061746632",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1777043855",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:184531591",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:232910118",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2378715972",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:821493575",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:21729884",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:266234553",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2429531310",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1216995312",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:440852662",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:461404269",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:258408698",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:648954043",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2385845181",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:115165229",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:21991409",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1149482099",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2106440061",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:448077002",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2049954343",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:827131811",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:459738594",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:44141252",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:282157471",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2336195423",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2428990293",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:37066921",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:1363232479",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1295636831",
+   "reason": "near duplicate of another candidate"
+  },
+  {
+   "id": "commoncatalog_cc_by:178562499",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:675655918",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2320863561",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2264427722",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:423230060",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:1387187769",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:428100859",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:226925841",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2071368399",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:191805674",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1747631259",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2483049810",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:173180863",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2308270542",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2319438363",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2207983028",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1423360652",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:27919207",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2465508979",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:705444735",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:1269497794",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:7159216",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:524197238",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:300316432",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:138431644",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:23494559",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:481529346",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1710765327",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:454982050",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:26523364",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1858574557",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2133154163",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:1344421114",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2164153686",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2231491327",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1518229067",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:2174232238",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1117779974",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:511218284",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:1555655429",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:2240218549",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:426062759",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:512399129",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:263311255",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:1479038137",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2083906567",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2355861468",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:183940851",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:734105014",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:212457715",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:525264265",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:257941803",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2186477472",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2307178951",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:356420066",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:480501615",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2080712348",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:467058409",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:2056598080",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:1071754738",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:623688369",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:76128228",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:204378110",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:2477597879",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:2464356643",
+   "reason": "near duplicate of another candidate"
+  },
+  {
+   "id": "commoncatalog_cc_by:2322581737",
+   "reason": "not a dining view or people/tables too far away"
+  },
+  {
+   "id": "commoncatalog_cc_by:2019759140",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2155073039",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:406226888",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:481983213",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:87546309",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2398558302",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:1799457885",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:263169014",
+   "reason": "too dark, blurred or altered to label reliably"
+  },
+  {
+   "id": "commoncatalog_cc_by:2133924424",
+   "reason": "portrait or close-up without a usable room view"
+  },
+  {
+   "id": "commoncatalog_cc_by:34703283",
+   "reason": "portrait or close-up without a usable room view"
+  }
+ ]
+}

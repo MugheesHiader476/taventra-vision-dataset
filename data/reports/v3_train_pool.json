@@ -1,0 +1,17 @@
+{
+ "new": {
+  "kept": 3496,
+  "evaluation": 429,
+  "evaluation_photographer": 779,
+  "evaluation_group": 194,
+  "not_dining": 264,
+  "near_duplicate_of_kept": 25
+ },
+ "old_real": {
+  "kept": 4575,
+  "audit_drop": 1309,
+  "evaluation_photographer": 6,
+  "synthetic": 2080
+ },
+ "rows": 8251
+}

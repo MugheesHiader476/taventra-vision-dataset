@@ -1,0 +1,23 @@
+1. Which box fits the visible object better?  (1) [286, 428, 335, 511] | (2) [286, 434, 332, 520]
+2. Which box fits the visible object better?  (1) [1208, 553, 1280, 780] | (2) [1190, 553, 1280, 813]
+3. Which box fits the visible object better?  (1) [874, 567, 1054, 614] | (2) [874, 565, 1054, 700]
+4. Which box fits the visible object better?  (1) [118, 464, 197, 494] | (2) [118, 464, 197, 526]
+5. Which box fits the visible object better?  (1) [741, 655, 802, 717] | (2) [718, 654, 802, 717]
+6. Which box fits the visible object better?  (1) [892, 580, 985, 690] | (2) [892, 577, 959, 679]
+7. Which box fits the visible object better?  (1) [300, 509, 357, 600] | (2) [285, 508, 357, 605]
+8. Which box fits the visible object better?  (1) [518, 562, 538, 578] | (2) [522, 560, 540, 578]
+9. Is there a separate, correctly boxed chair at [262, 491, 301, 508]?  (1) reject | (2) keep as chair
+10. Is there a separate, correctly boxed chair at [720, 677, 744, 703]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [1106, 778, 1166, 814]?  (1) keep as chair | (2) reject
+12. Is there a separate, correctly boxed booth at [722, 487, 1242, 622]?  (1) keep as booth | (2) reject
+13. Is there a separate, correctly boxed booth at [118, 440, 357, 502]?  (1) reject | (2) keep as booth
+14. Is there a separate, correctly boxed chair at [260, 495, 303, 520]?  (1) keep as chair | (2) reject
+15. Is there a separate, correctly boxed booth at [720, 487, 848, 562]?  (1) reject | (2) keep as booth
+16. Is there a separate, correctly boxed booth at [846, 500, 1126, 612]?  (1) keep as booth | (2) reject
+17. Is there a separate, correctly boxed booth at [1120, 548, 1235, 628]?  (1) keep as booth | (2) reject
+18. Is there a separate, correctly boxed booth at [155, 440, 262, 490]?  (1) reject | (2) keep as booth
+19. Is there a separate, correctly boxed booth at [257, 443, 357, 490]?  (1) reject | (2) keep as booth
+20. Is there a separate, correctly boxed plate at [499, 569, 536, 586]?  (1) keep as plate | (2) reject
+21. State and seated people of the table at [118, 464, 197, 526]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+22. View field 'light'?  (1) normal | (2) mixed
+23. View field 'occlusion'?  (1) high | (2) medium

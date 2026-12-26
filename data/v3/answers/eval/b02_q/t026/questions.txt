@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed bench at [1214, 330, 1280, 415]?  (1) reject | (2) keep as bench
+2. Which box fits the visible object better?  (1) [18, 179, 213, 519] | (2) [18, 179, 165, 480]
+3. Is there a separate, correctly boxed chair at [465, 135, 500, 195]?  (1) keep as chair | (2) reject
+4. Is there a separate, correctly boxed cutlery at [583, 186, 626, 198]?  (1) reject | (2) keep as cutlery
+5. Is there a separate, correctly boxed cutlery at [245, 160, 292, 176]?  (1) reject | (2) keep as cutlery
+6. Posture of the person at [0, 140, 56, 272]?  (1) seated | (2) unknown
+7. View field 'height'?  (1) eye | (2) high
+8. View field 'occlusion'?  (1) medium | (2) high

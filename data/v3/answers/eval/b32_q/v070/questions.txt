@@ -1,0 +1,8 @@
+1. Which box fits the visible object better?  (1) [468, 415, 525, 538] | (2) [494, 414, 523, 540]
+2. Which box fits the visible object better?  (1) [431, 413, 496, 550] | (2) [463, 416, 497, 550]
+3. Is there a separate, correctly boxed dining_table at [380, 410, 520, 440]?  (1) reject | (2) keep as dining_table
+4. Is there a separate, correctly boxed chair at [715, 408, 745, 446]?  (1) reject | (2) keep as chair
+5. State and seated people of the table at [765, 422, 938, 444]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+6. State and seated people of the table at [816, 398, 947, 428]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+7. State and seated people of the table at [585, 396, 687, 449]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+8. State and seated people of the table at [377, 395, 471, 416]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

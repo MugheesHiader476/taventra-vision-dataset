@@ -1,0 +1,22 @@
+1. Which box fits the visible object better?  (1) [838, 59, 931, 225] | (2) [810, 59, 931, 225]
+2. Is there a separate, correctly boxed dining_table at [922, 186, 985, 285]?  (1) keep as dining_table | (2) reject
+3. Which box fits the visible object better?  (1) [322, 263, 349, 311] | (2) [315, 263, 349, 311]
+4. Which box fits the visible object better?  (1) [676, 765, 709, 815] | (2) [678, 765, 705, 813]
+5. Which box fits the visible object better?  (1) [397, 657, 442, 717] | (2) [405, 663, 442, 717]
+6. Is there a separate, correctly boxed person at [672, 70, 722, 125]?  (1) reject | (2) keep as person
+7. Is there a separate, correctly boxed person at [600, 64, 635, 110]?  (1) keep as person | (2) reject
+8. Is there a separate, correctly boxed person at [812, 90, 848, 130]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [1200, 52, 1242, 150]?  (1) keep as person | (2) reject
+10. Is there a separate, correctly boxed person at [1088, 155, 1140, 190]?  (1) keep as person | (2) reject
+11. Is there a separate, correctly boxed dining_table at [925, 190, 990, 285]?  (1) reject | (2) keep as dining_table
+12. Is there a separate, correctly boxed chair at [688, 500, 742, 575]?  (1) reject | (2) keep as chair
+13. Is there a separate, correctly boxed chair at [1065, 235, 1125, 345]?  (1) keep as chair | (2) reject
+14. Is there a separate, correctly boxed cutlery at [360, 668, 392, 695]?  (1) keep as cutlery | (2) reject
+15. Is there a separate, correctly boxed glass at [303, 440, 322, 470]?  (1) keep as glass | (2) reject
+16. Is there a separate, correctly boxed bowl at [265, 740, 292, 790]?  (1) keep as bowl | (2) reject
+17. Posture of the person at [0, 290, 71, 466]?  (1) seated | (2) unknown
+18. State and seated people of the table at [671, 120, 821, 177]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P29"]} | (2) {"state": "unknown", "people": []}
+19. Posture of the person at [735, 205, 871, 571]?  (1) seated | (2) unknown
+20. Posture of the person at [1205, 215, 1280, 340]?  (1) unknown | (2) seated
+21. View field 'light'?  (1) mixed | (2) normal
+22. View field 'venue'?  (1) restaurant | (2) banquet

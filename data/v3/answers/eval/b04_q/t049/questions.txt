@@ -1,0 +1,7 @@
+1. Which box fits the visible object better?  (1) [418, 804, 475, 818] | (2) [425, 803, 473, 817]
+2. Is there a separate, correctly boxed plate at [560, 820, 619, 838]?  (1) keep as plate | (2) reject
+3. Which box fits the visible object better?  (1) [1168, 775, 1192, 826] | (2) [1162, 775, 1191, 829]
+4. Which box fits the visible object better?  (1) [662, 722, 681, 758] | (2) [662, 728, 681, 768]
+5. Is there a separate, correctly boxed food_item at [985, 742, 1015, 757]?  (1) keep as food_item | (2) reject
+6. Is there a separate, correctly boxed plate at [556, 819, 617, 833]?  (1) reject | (2) keep as plate
+7. View field 'crowding'?  (1) low | (2) medium

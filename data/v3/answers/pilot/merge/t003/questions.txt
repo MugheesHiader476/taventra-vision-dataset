@@ -1,0 +1,3 @@
+1. Which box fits the visible object better?  (1) [778, 0, 970, 155] | (2) [776, 0, 1024, 156]
+2. Is there a separate, correctly boxed chair at [870, 0, 1020, 50]?  (1) keep as chair | (2) reject
+3. View field 'occlusion'?  (1) low | (2) medium

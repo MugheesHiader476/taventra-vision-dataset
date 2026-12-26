@@ -1,0 +1,2 @@
+1. View field 'light'?  (1) normal | (2) mixed
+2. View field 'venue'?  (1) cafeteria | (2) other

@@ -1,0 +1,4 @@
+1. Is there a separate, correctly boxed booth at [700, 425, 1280, 690]?  (1) reject | (2) keep as booth
+2. Is there a separate, correctly boxed booth at [925, 482, 1280, 720]?  (1) keep as booth | (2) reject
+3. Is there a separate, correctly boxed booth at [695, 425, 762, 585]?  (1) reject | (2) keep as booth
+4. View field 'light'?  (1) backlit | (2) mixed

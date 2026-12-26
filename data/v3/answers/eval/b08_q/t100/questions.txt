@@ -1,0 +1,18 @@
+1. Which box fits the visible object better?  (1) [541, 646, 630, 762] | (2) [540, 646, 633, 740]
+2. Which box fits the visible object better?  (1) [572, 644, 752, 849] | (2) [590, 644, 752, 780]
+3. Which box fits the visible object better?  (1) [319, 594, 353, 645] | (2) [318, 592, 352, 660]
+4. Which box fits the visible object better?  (1) [298, 590, 323, 641] | (2) [300, 588, 328, 642]
+5. Which box fits the visible object better?  (1) [40, 830, 100, 885] | (2) [43, 825, 110, 885]
+6. Which box fits the visible object better?  (1) [378, 692, 660, 882] | (2) [380, 695, 590, 882]
+7. Which box fits the visible object better?  (1) [292, 660, 545, 804] | (2) [292, 658, 385, 804]
+8. Is there a separate, correctly boxed booth at [500, 661, 544, 694]?  (1) keep as booth | (2) reject
+9. Class of the object at [590, 712, 618, 755]?  (1) cup | (2) glass
+10. Is there a separate, correctly boxed person at [445, 606, 466, 640]?  (1) keep as person | (2) reject
+11. Is there a separate, correctly boxed glass at [446, 676, 463, 698]?  (1) reject | (2) keep as glass
+12. Is there a separate, correctly boxed person at [318, 630, 342, 668]?  (1) reject | (2) keep as person
+13. Is there a separate, correctly boxed person at [448, 607, 478, 660]?  (1) keep as person | (2) reject
+14. Is there a separate, correctly boxed person at [470, 612, 512, 650]?  (1) keep as person | (2) reject
+15. Is there a separate, correctly boxed person at [0, 520, 20, 560]?  (1) keep as person | (2) reject
+16. Posture of the person at [14, 556, 59, 628]?  (1) unknown | (2) seated
+17. View field 'light'?  (1) mixed | (2) backlit
+18. View field 'crowding'?  (1) medium | (2) high

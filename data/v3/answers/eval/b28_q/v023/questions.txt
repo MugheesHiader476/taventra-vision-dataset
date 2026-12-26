@@ -1,0 +1,2 @@
+1. Is there a separate, correctly boxed person at [960, 430, 1280, 851]?  (1) reject | (2) keep as person
+2. State and seated people of the table at [405, 752, 961, 850]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P1"]}

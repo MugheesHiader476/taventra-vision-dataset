@@ -1,0 +1,7 @@
+1. Is there a separate, correctly boxed counter at [503, 440, 602, 494]?  (1) reject | (2) keep as counter
+2. Class of the object at [687, 442, 748, 487]?  (1) dining_table | (2) counter
+3. Which box fits the visible object better?  (1) [731, 481, 759, 558] | (2) [732, 468, 756, 557]
+4. Is there a separate, correctly boxed dining_table at [727, 446, 756, 500]?  (1) keep as dining_table | (2) reject
+5. Is there a separate, correctly boxed chair at [527, 447, 550, 502]?  (1) keep as chair | (2) reject
+6. Is there a separate, correctly boxed chair at [505, 452, 538, 522]?  (1) keep as chair | (2) reject
+7. State and seated people of the table at [265, 490, 447, 599]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

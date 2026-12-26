@@ -1,0 +1,7 @@
+1. Which box fits the visible object better?  (1) [269, 197, 387, 419] | (2) [271, 197, 370, 395]
+2. Which box fits the visible object better?  (1) [367, 301, 454, 324] | (2) [367, 303, 455, 330]
+3. Which box fits the visible object better?  (1) [70, 311, 198, 385] | (2) [114, 311, 198, 385]
+4. Is there a separate, correctly boxed chair at [562, 370, 668, 492]?  (1) keep as chair | (2) reject
+5. Is there a separate, correctly boxed chair at [659, 688, 691, 732]?  (1) keep as chair | (2) reject
+6. View field 'light'?  (1) low | (2) normal
+7. View field 'occlusion'?  (1) high | (2) medium

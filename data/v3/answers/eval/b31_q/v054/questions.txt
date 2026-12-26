@@ -1,0 +1,10 @@
+1. Which box fits the visible object better?  (1) [784, 340, 886, 598] | (2) [786, 340, 886, 705]
+2. Is there a separate, correctly boxed glass at [262, 861, 311, 921]?  (1) reject | (2) keep as glass
+3. Which box fits the visible object better?  (1) [750, 910, 866, 928] | (2) [751, 910, 852, 927]
+4. Is there a separate, correctly boxed cup at [400, 597, 431, 625]?  (1) reject | (2) keep as cup
+5. Is there a separate, correctly boxed cutlery at [107, 885, 172, 907]?  (1) keep as cutlery | (2) reject
+6. Is there a separate, correctly boxed cutlery at [173, 866, 270, 905]?  (1) reject | (2) keep as cutlery
+7. Is there a separate, correctly boxed glass at [400, 595, 432, 626]?  (1) keep as glass | (2) reject
+8. Is there a separate, correctly boxed cup at [370, 799, 398, 816]?  (1) keep as cup | (2) reject
+9. Is there a separate, correctly boxed cutlery at [150, 890, 202, 908]?  (1) reject | (2) keep as cutlery
+10. Is there a separate, correctly boxed cutlery at [107, 882, 150, 898]?  (1) keep as cutlery | (2) reject

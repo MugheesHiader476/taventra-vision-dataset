@@ -1,0 +1,4 @@
+1. Which box fits the visible object better?  (1) [165, 259, 320, 540] | (2) [167, 259, 339, 472]
+2. Is there a separate, correctly boxed person at [605, 195, 621, 240]?  (1) keep as person | (2) reject
+3. Is there a separate, correctly boxed dining_table at [150, 352, 212, 400]?  (1) reject | (2) keep as dining_table
+4. Is there a separate, correctly boxed dining_table at [140, 345, 215, 445]?  (1) reject | (2) keep as dining_table

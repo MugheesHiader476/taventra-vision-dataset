@@ -1,0 +1,9 @@
+1. Which box fits the visible object better?  (1) [773, 684, 1201, 745] | (2) [770, 686, 1192, 780]
+2. Is there a separate, correctly boxed dining_table at [938, 612, 1206, 665]?  (1) keep as dining_table | (2) reject
+3. Is there a separate, correctly boxed chair at [1108, 700, 1218, 785]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [1145, 635, 1202, 662]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [208, 820, 245, 850]?  (1) keep as chair | (2) reject
+6. Is there a separate, correctly boxed dining_table at [1112, 630, 1206, 672]?  (1) reject | (2) keep as dining_table
+7. Is there a separate, correctly boxed dining_table at [940, 612, 1058, 628]?  (1) reject | (2) keep as dining_table
+8. Is there a separate, correctly boxed chair at [1176, 702, 1219, 735]?  (1) keep as chair | (2) reject
+9. View field 'crowding'?  (1) medium | (2) low

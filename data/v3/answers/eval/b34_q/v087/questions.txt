@@ -1,0 +1,10 @@
+1. Which box fits the visible object better?  (1) [734, 566, 920, 680] | (2) [734, 566, 916, 650]
+2. Which box fits the visible object better?  (1) [454, 514, 512, 668] | (2) [454, 510, 514, 542]
+3. Which box fits the visible object better?  (1) [531, 733, 811, 958] | (2) [590, 733, 811, 915]
+4. Which box fits the visible object better?  (1) [1090, 542, 1213, 626] | (2) [1090, 542, 1213, 700]
+5. Is there a separate, correctly boxed dining_table at [855, 528, 960, 550]?  (1) keep as dining_table | (2) reject
+6. Is there a separate, correctly boxed chair at [865, 552, 980, 640]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed chair at [758, 536, 782, 566]?  (1) reject | (2) keep as chair
+8. Is there a separate, correctly boxed chair at [735, 558, 790, 650]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed dining_table at [855, 527, 975, 570]?  (1) keep as dining_table | (2) reject
+10. Is there a separate, correctly boxed dining_table at [1262, 668, 1280, 900]?  (1) keep as dining_table | (2) reject

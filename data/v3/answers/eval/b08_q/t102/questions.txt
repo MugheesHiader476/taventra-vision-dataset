@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed chair at [311, 595, 421, 609]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed cutlery at [606, 644, 629, 662]?  (1) keep as cutlery | (2) reject
+3. Is there a separate, correctly boxed chair at [1036, 568, 1110, 618]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed cutlery at [374, 600, 412, 612]?  (1) reject | (2) keep as cutlery
+5. Is there a separate, correctly boxed plate at [136, 405, 188, 450]?  (1) keep as plate | (2) reject
+6. Is there a separate, correctly boxed plate at [185, 440, 235, 460]?  (1) keep as plate | (2) reject
+7. State and seated people of the table at [699, 601, 988, 662]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+8. View field 'occlusion'?  (1) high | (2) medium

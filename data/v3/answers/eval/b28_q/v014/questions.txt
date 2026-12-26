@@ -1,0 +1,24 @@
+1. Which box fits the visible object better?  (1) [870, 372, 957, 514] | (2) [870, 372, 957, 469]
+2. Which box fits the visible object better?  (1) [438, 360, 529, 498] | (2) [438, 360, 529, 545]
+3. Which box fits the visible object better?  (1) [738, 348, 886, 483] | (2) [738, 348, 886, 528]
+4. Which box fits the visible object better?  (1) [1005, 522, 1172, 795] | (2) [1005, 522, 1172, 622]
+5. Which box fits the visible object better?  (1) [62, 448, 116, 485] | (2) [62, 459, 114, 481]
+6. Which box fits the visible object better?  (1) [411, 541, 553, 596] | (2) [411, 541, 560, 630]
+7. Class of the object at [609, 675, 706, 716]?  (1) bowl | (2) plate
+8. Class of the object at [1091, 480, 1120, 533]?  (1) glass | (2) bottle
+9. Which box fits the visible object better?  (1) [1091, 480, 1120, 533] | (2) [1090, 434, 1120, 522]
+10. Is there a separate, correctly boxed cutlery at [584, 632, 609, 665]?  (1) reject | (2) keep as cutlery
+11. Is there a separate, correctly boxed food_container at [569, 638, 647, 682]?  (1) reject | (2) keep as food_container
+12. Is there a separate, correctly boxed dining_table at [143, 678, 165, 715]?  (1) keep as dining_table | (2) reject
+13. Is there a separate, correctly boxed chair at [442, 441, 531, 546]?  (1) reject | (2) keep as chair
+14. Is there a separate, correctly boxed chair at [529, 453, 622, 570]?  (1) keep as chair | (2) reject
+15. Is there a separate, correctly boxed chair at [226, 517, 268, 560]?  (1) reject | (2) keep as chair
+16. Is there a separate, correctly boxed food_container at [1005, 555, 1080, 580]?  (1) reject | (2) keep as food_container
+17. Is there a separate, correctly boxed person at [36, 289, 56, 348]?  (1) reject | (2) keep as person
+18. Is there a separate, correctly boxed person at [0, 293, 18, 346]?  (1) keep as person | (2) reject
+19. Is there a separate, correctly boxed person at [94, 289, 111, 330]?  (1) keep as person | (2) reject
+20. Is there a separate, correctly boxed chair at [440, 440, 515, 462]?  (1) reject | (2) keep as chair
+21. Is there a separate, correctly boxed chair at [525, 450, 560, 480]?  (1) reject | (2) keep as chair
+22. Is there a separate, correctly boxed chair at [222, 518, 278, 632]?  (1) keep as chair | (2) reject
+23. Is there a separate, correctly boxed glass at [1015, 506, 1037, 548]?  (1) keep as glass | (2) reject
+24. State and seated people of the table at [240, 457, 415, 626]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P11", "P12"]} | (2) {"state": "occupied", "people": ["P11", "P12", "P21"]}

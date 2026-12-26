@@ -1,0 +1,7 @@
+1. Which box fits the visible object better?  (1) [647, 249, 778, 334] | (2) [688, 250, 777, 332]
+2. Which box fits the visible object better?  (1) [90, 405, 290, 530] | (2) [130, 420, 290, 530]
+3. Which box fits the visible object better?  (1) [654, 518, 702, 569] | (2) [654, 530, 693, 569]
+4. Is there a separate, correctly boxed cup at [752, 414, 772, 442]?  (1) reject | (2) keep as cup
+5. State and seated people of the table at [676, 453, 753, 542]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P9"]} | (2) {"state": "occupied", "people": ["P9", "P16"]}
+6. Posture of the person at [738, 410, 802, 532]?  (1) unknown | (2) seated
+7. View field 'crowding'?  (1) medium | (2) high

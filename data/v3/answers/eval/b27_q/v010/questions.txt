@@ -1,0 +1,2 @@
+1. Is there a separate, correctly boxed chair at [1248, 808, 1280, 960]?  (1) reject | (2) keep as chair
+2. State and seated people of the table at [184, 619, 405, 655]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

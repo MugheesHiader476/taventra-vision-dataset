@@ -1,0 +1,4 @@
+1. Which box fits the visible object better?  (1) [45, 359, 148, 477] | (2) [45, 358, 148, 592]
+2. Which box fits the visible object better?  (1) [48, 476, 226, 504] | (2) [45, 470, 170, 520]
+3. Is there a separate, correctly boxed chair at [100, 845, 175, 915]?  (1) reject | (2) keep as chair
+4. View field 'crowding'?  (1) medium | (2) low

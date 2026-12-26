@@ -1,0 +1,18 @@
+1. Which box fits the visible object better?  (1) [106, 292, 356, 442] | (2) [106, 298, 362, 495]
+2. Which box fits the visible object better?  (1) [295, 412, 392, 495] | (2) [345, 412, 392, 492]
+3. Which box fits the visible object better?  (1) [178, 298, 286, 320] | (2) [179, 300, 276, 320]
+4. Is there a separate, correctly boxed person at [443, 45, 470, 88]?  (1) reject | (2) keep as person
+5. Is there a separate, correctly boxed chair at [0, 172, 36, 222]?  (1) keep as chair | (2) reject
+6. Is there a separate, correctly boxed chair at [1238, 234, 1280, 262]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed plate at [180, 256, 282, 288]?  (1) reject | (2) keep as plate
+8. Is there a separate, correctly boxed person at [395, 92, 430, 118]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [997, 97, 1013, 117]?  (1) keep as person | (2) reject
+10. Is there a separate, correctly boxed person at [905, 90, 925, 110]?  (1) keep as person | (2) reject
+11. Is there a separate, correctly boxed person at [1064, 476, 1280, 678]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed plate at [178, 272, 284, 298]?  (1) keep as plate | (2) reject
+13. Is there a separate, correctly boxed bowl at [1230, 278, 1275, 305]?  (1) keep as bowl | (2) reject
+14. Posture of the person at [958, 88, 978, 110]?  (1) unknown | (2) seated
+15. Posture of the person at [1230, 64, 1279, 144]?  (1) walking | (2) standing
+16. Posture of the person at [894, 106, 917, 139]?  (1) unknown | (2) seated
+17. Posture of the person at [958, 106, 994, 148]?  (1) seated | (2) unknown
+18. Posture of the person at [979, 92, 999, 115]?  (1) unknown | (2) seated

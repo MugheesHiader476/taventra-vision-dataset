@@ -1,0 +1,23 @@
+1. Which box fits the visible object better?  (1) [794, 436, 845, 582] | (2) [794, 436, 833, 493]
+2. Is there a separate, correctly boxed dining_table at [598, 476, 692, 500]?  (1) keep as dining_table | (2) reject
+3. Which box fits the visible object better?  (1) [893, 520, 952, 561] | (2) [865, 520, 952, 578]
+4. Is there a separate, correctly boxed chair at [169, 494, 226, 526]?  (1) keep as chair | (2) reject
+5. Is there a separate, correctly boxed dining_table at [560, 474, 692, 500]?  (1) keep as dining_table | (2) reject
+6. Is there a separate, correctly boxed chair at [1004, 641, 1070, 845]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed food_container at [422, 478, 447, 492]?  (1) reject | (2) keep as food_container
+8. Is there a separate, correctly boxed food_container at [455, 478, 486, 494]?  (1) keep as food_container | (2) reject
+9. Is there a separate, correctly boxed food_container at [491, 482, 521, 496]?  (1) keep as food_container | (2) reject
+10. Is there a separate, correctly boxed bowl at [407, 396, 428, 411]?  (1) reject | (2) keep as bowl
+11. Is there a separate, correctly boxed bowl at [495, 395, 514, 411]?  (1) reject | (2) keep as bowl
+12. Is there a separate, correctly boxed chair at [169, 495, 220, 525]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed chair at [170, 560, 235, 600]?  (1) reject | (2) keep as chair
+14. Is there a separate, correctly boxed chair at [232, 562, 285, 610]?  (1) keep as chair | (2) reject
+15. Is there a separate, correctly boxed chair at [630, 560, 690, 578]?  (1) reject | (2) keep as chair
+16. Is there a separate, correctly boxed chair at [709, 474, 726, 520]?  (1) reject | (2) keep as chair
+17. Is there a separate, correctly boxed chair at [642, 468, 668, 492]?  (1) keep as chair | (2) reject
+18. Is there a separate, correctly boxed chair at [905, 641, 1070, 845]?  (1) keep as chair | (2) reject
+19. Is there a separate, correctly boxed bottle at [776, 608, 805, 625]?  (1) reject | (2) keep as bottle
+20. Is there a separate, correctly boxed kitchen_equipment at [241, 371, 272, 418]?  (1) keep as kitchen_equipment | (2) reject
+21. Is there a separate, correctly boxed food_container at [417, 478, 437, 493]?  (1) reject | (2) keep as food_container
+22. Is there a separate, correctly boxed food_container at [450, 478, 472, 495]?  (1) keep as food_container | (2) reject
+23. Is there a separate, correctly boxed food_container at [487, 483, 510, 497]?  (1) keep as food_container | (2) reject

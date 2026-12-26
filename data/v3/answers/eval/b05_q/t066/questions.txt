@@ -1,0 +1,13 @@
+1. Is there a separate, correctly boxed person at [105, 385, 136, 483]?  (1) keep as person | (2) reject
+2. Which box fits the visible object better?  (1) [685, 432, 722, 492] | (2) [688, 430, 730, 478]
+3. Which box fits the visible object better?  (1) [0, 625, 92, 767] | (2) [0, 605, 90, 800]
+4. Which box fits the visible object better?  (1) [495, 480, 736, 612] | (2) [503, 502, 736, 611]
+5. Which box fits the visible object better?  (1) [285, 458, 385, 505] | (2) [245, 475, 383, 505]
+6. Is there a separate, correctly boxed glass at [855, 622, 884, 684]?  (1) reject | (2) keep as glass
+7. Is there a separate, correctly boxed counter at [488, 433, 612, 470]?  (1) reject | (2) keep as counter
+8. Is there a separate, correctly boxed chair at [782, 560, 842, 600]?  (1) reject | (2) keep as chair
+9. Is there a separate, correctly boxed chair at [990, 490, 1017, 535]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed plate at [873, 680, 990, 716]?  (1) reject | (2) keep as plate
+11. Is there a separate, correctly boxed plate at [970, 665, 1040, 685]?  (1) reject | (2) keep as plate
+12. Is there a separate, correctly boxed plate at [352, 565, 412, 580]?  (1) keep as plate | (2) reject
+13. State and seated people of the table at [498, 615, 1046, 954]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

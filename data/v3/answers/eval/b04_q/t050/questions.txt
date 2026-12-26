@@ -1,0 +1,4 @@
+1. Is there a separate, correctly boxed bowl at [190, 658, 215, 674]?  (1) reject | (2) keep as bowl
+2. Which box fits the visible object better?  (1) [898, 686, 925, 715] | (2) [902, 686, 929, 716]
+3. Class of the object at [28, 1182, 437, 1279]?  (1) glass | (2) dining_table
+4. View field 'occlusion'?  (1) high | (2) medium

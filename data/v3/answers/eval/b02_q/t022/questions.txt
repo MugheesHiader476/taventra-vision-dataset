@@ -1,0 +1,2 @@
+1. Is there a separate, correctly boxed chair at [1216, 597, 1247, 626]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed chair at [612, 541, 640, 560]?  (1) reject | (2) keep as chair

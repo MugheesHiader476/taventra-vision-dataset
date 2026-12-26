@@ -1,0 +1,17 @@
+1. Which box fits the visible object better?  (1) [773, 458, 924, 597] | (2) [773, 458, 924, 650]
+2. Which box fits the visible object better?  (1) [660, 480, 712, 570] | (2) [660, 482, 695, 530]
+3. Which box fits the visible object better?  (1) [387, 590, 608, 790] | (2) [387, 590, 608, 655]
+4. Which box fits the visible object better?  (1) [822, 594, 958, 616] | (2) [822, 594, 958, 640]
+5. Which box fits the visible object better?  (1) [265, 693, 387, 918] | (2) [276, 693, 385, 835]
+6. Is there a separate, correctly boxed bottle at [155, 567, 174, 615]?  (1) keep as bottle | (2) reject
+7. Which box fits the visible object better?  (1) [476, 605, 514, 636] | (2) [480, 603, 515, 632]
+8. Is there a separate, correctly boxed tray at [398, 612, 478, 637]?  (1) keep as tray | (2) reject
+9. Is there a separate, correctly boxed person at [1220, 518, 1280, 565]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed chair at [862, 688, 958, 768]?  (1) keep as chair | (2) reject
+11. Is there a separate, correctly boxed chair at [122, 624, 192, 672]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed chair at [0, 632, 42, 700]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed glass at [399, 606, 422, 632]?  (1) keep as glass | (2) reject
+14. Is there a separate, correctly boxed tray at [395, 595, 512, 636]?  (1) keep as tray | (2) reject
+15. Is there a separate, correctly boxed kitchen_equipment at [430, 392, 500, 478]?  (1) reject | (2) keep as kitchen_equipment
+16. Posture of the person at [1125, 396, 1167, 429]?  (1) standing | (2) unknown
+17. View field 'occlusion'?  (1) high | (2) medium

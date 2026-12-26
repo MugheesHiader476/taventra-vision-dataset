@@ -1,0 +1,18 @@
+1. Which box fits the visible object better?  (1) [331, 475, 465, 718] | (2) [330, 475, 440, 722]
+2. Which box fits the visible object better?  (1) [439, 483, 578, 738] | (2) [439, 483, 618, 738]
+3. Which box fits the visible object better?  (1) [898, 616, 938, 655] | (2) [898, 597, 937, 660]
+4. Which box fits the visible object better?  (1) [36, 537, 70, 578] | (2) [34, 535, 72, 591]
+5. Which box fits the visible object better?  (1) [652, 676, 739, 693] | (2) [652, 680, 740, 693]
+6. Is there a separate, correctly boxed glass at [3, 537, 36, 576]?  (1) keep as glass | (2) reject
+7. Is there a separate, correctly boxed glass at [849, 603, 871, 636]?  (1) keep as glass | (2) reject
+8. Is there a separate, correctly boxed glass at [870, 607, 900, 645]?  (1) keep as glass | (2) reject
+9. Is there a separate, correctly boxed cutlery at [658, 676, 712, 683]?  (1) keep as cutlery | (2) reject
+10. Is there a separate, correctly boxed cutlery at [712, 634, 748, 640]?  (1) keep as cutlery | (2) reject
+11. Is there a separate, correctly boxed cutlery at [1047, 649, 1106, 655]?  (1) reject | (2) keep as cutlery
+12. Is there a separate, correctly boxed cutlery at [1047, 740, 1147, 752]?  (1) reject | (2) keep as cutlery
+13. Is there a separate, correctly boxed cutlery at [1029, 669, 1065, 685]?  (1) keep as cutlery | (2) reject
+14. Is there a separate, correctly boxed cutlery at [761, 565, 823, 574]?  (1) keep as cutlery | (2) reject
+15. Is there a separate, correctly boxed cutlery at [936, 714, 950, 757]?  (1) keep as cutlery | (2) reject
+16. Is there a separate, correctly boxed cutlery at [1045, 744, 1142, 760]?  (1) reject | (2) keep as cutlery
+17. Is there a separate, correctly boxed cutlery at [1045, 650, 1097, 661]?  (1) keep as cutlery | (2) reject
+18. State and seated people of the table at [621, 536, 1187, 848]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

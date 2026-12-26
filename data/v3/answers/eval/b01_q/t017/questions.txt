@@ -1,0 +1,7 @@
+1. Is there a separate, correctly boxed chair at [740, 379, 815, 461]?  (1) keep as chair | (2) reject
+2. Class of the object at [664, 810, 910, 938]?  (1) food_container | (2) bowl
+3. Class of the object at [1201, 722, 1280, 796]?  (1) food_container | (2) bowl
+4. Is there a separate, correctly boxed chair at [694, 750, 754, 792]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [694, 690, 1204, 792]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed cutlery at [757, 885, 842, 935]?  (1) reject | (2) keep as cutlery
+7. Posture of the person at [318, 325, 399, 480]?  (1) standing | (2) unknown

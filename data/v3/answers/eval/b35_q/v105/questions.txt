@@ -1,0 +1,22 @@
+1. Which box fits the visible object better?  (1) [965, 318, 1030, 362] | (2) [935, 300, 1030, 362]
+2. Which box fits the visible object better?  (1) [506, 346, 643, 381] | (2) [506, 335, 660, 382]
+3. Which box fits the visible object better?  (1) [1071, 576, 1101, 630] | (2) [1071, 576, 1101, 644]
+4. Which box fits the visible object better?  (1) [908, 441, 929, 483] | (2) [910, 441, 929, 489]
+5. Is there a separate, correctly boxed person at [150, 243, 192, 318]?  (1) keep as person | (2) reject
+6. Is there a separate, correctly boxed chair at [980, 405, 1020, 460]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [1100, 505, 1175, 600]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed cup at [865, 466, 885, 483]?  (1) keep as cup | (2) reject
+9. Is there a separate, correctly boxed plate at [1115, 398, 1165, 413]?  (1) reject | (2) keep as plate
+10. Is there a separate, correctly boxed cutlery at [758, 690, 815, 702]?  (1) reject | (2) keep as cutlery
+11. Is there a separate, correctly boxed chair at [1100, 507, 1135, 600]?  (1) keep as chair | (2) reject
+12. Is there a separate, correctly boxed chair at [508, 378, 530, 430]?  (1) reject | (2) keep as chair
+13. Is there a separate, correctly boxed cup at [365, 185, 380, 205]?  (1) reject | (2) keep as cup
+14. Is there a separate, correctly boxed cup at [492, 185, 510, 205]?  (1) keep as cup | (2) reject
+15. Is there a separate, correctly boxed plate at [5, 618, 88, 655]?  (1) keep as plate | (2) reject
+16. Is there a separate, correctly boxed food_item at [10, 618, 82, 648]?  (1) reject | (2) keep as food_item
+17. Is there a separate, correctly boxed cutlery at [785, 689, 815, 698]?  (1) keep as cutlery | (2) reject
+18. State and seated people of the table at [846, 427, 984, 511]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P13", "P15", "P6"]} | (2) {"state": "occupied", "people": ["P13", "P14", "P15", "P6"]}
+19. State and seated people of the table at [965, 318, 1030, 362]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P37", "P43", "P46", "P23"]} | (2) {"state": "occupied", "people": ["P37", "P43", "P23"]}
+20. State and seated people of the table at [140, 300, 274, 469]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P30", "P31", "P35", "P48"]} | (2) {"state": "occupied", "people": ["P30", "P31"]}
+21. Posture of the person at [1229, 307, 1280, 450]?  (1) seated | (2) unknown
+22. View field 'light'?  (1) mixed | (2) normal

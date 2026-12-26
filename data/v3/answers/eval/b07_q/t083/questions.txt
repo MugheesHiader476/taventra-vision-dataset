@@ -1,0 +1,6 @@
+1. Which box fits the visible object better?  (1) [277, 641, 352, 745] | (2) [277, 641, 352, 721]
+2. Is there a separate, correctly boxed bowl at [485, 807, 521, 844]?  (1) reject | (2) keep as bowl
+3. Is there a separate, correctly boxed bowl at [416, 688, 437, 714]?  (1) reject | (2) keep as bowl
+4. State and seated people of the table at [352, 810, 572, 873]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+5. State and seated people of the table at [437, 672, 500, 701]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+6. View field 'height'?  (1) eye | (2) high

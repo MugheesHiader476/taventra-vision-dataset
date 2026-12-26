@@ -1,0 +1,15 @@
+1. Which box fits the visible object better?  (1) [1034, 527, 1095, 633] | (2) [1034, 527, 1096, 697]
+2. Is there a separate, correctly boxed person at [714, 485, 751, 556]?  (1) keep as person | (2) reject
+3. Which box fits the visible object better?  (1) [992, 540, 1028, 578] | (2) [992, 524, 1028, 578]
+4. Is there a separate, correctly boxed person at [704, 485, 752, 583]?  (1) keep as person | (2) reject
+5. Which box fits the visible object better?  (1) [275, 557, 464, 585] | (2) [275, 557, 464, 605]
+6. Which box fits the visible object better?  (1) [0, 576, 101, 661] | (2) [0, 576, 101, 705]
+7. Is there a separate, correctly boxed bench at [1190, 568, 1280, 588]?  (1) keep as bench | (2) reject
+8. Is there a separate, correctly boxed bench at [905, 635, 1003, 685]?  (1) keep as bench | (2) reject
+9. Is there a separate, correctly boxed person at [906, 503, 924, 555]?  (1) keep as person | (2) reject
+10. Is there a separate, correctly boxed chair at [1150, 515, 1200, 570]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [995, 575, 1020, 640]?  (1) keep as chair | (2) reject
+12. Is there a separate, correctly boxed bench at [1188, 618, 1280, 637]?  (1) keep as bench | (2) reject
+13. Is there a separate, correctly boxed bench at [605, 655, 690, 690]?  (1) reject | (2) keep as bench
+14. Posture of the person at [1034, 527, 1095, 633]?  (1) walking | (2) standing
+15. View field 'occlusion'?  (1) high | (2) medium

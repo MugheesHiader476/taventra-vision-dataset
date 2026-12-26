@@ -1,0 +1,6 @@
+1. Is there a separate, correctly boxed chair at [690, 458, 730, 502]?  (1) reject | (2) keep as chair
+2. Is there a separate, correctly boxed chair at [602, 440, 636, 482]?  (1) reject | (2) keep as chair
+3. Is there a separate, correctly boxed chair at [248, 426, 266, 458]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [565, 437, 640, 480]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [640, 440, 730, 510]?  (1) keep as chair | (2) reject
+6. View field 'venue'?  (1) bar | (2) cafe

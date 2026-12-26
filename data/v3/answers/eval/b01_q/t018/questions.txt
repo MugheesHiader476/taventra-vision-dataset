@@ -1,0 +1,3 @@
+1. Which box fits the visible object better?  (1) [482, 411, 545, 490] | (2) [481, 412, 548, 470]
+2. State and seated people of the table at [3, 451, 253, 508]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+3. View field 'occlusion'?  (1) low | (2) medium

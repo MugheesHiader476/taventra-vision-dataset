@@ -1,0 +1,5 @@
+1. Class of the object at [510, 498, 541, 550]?  (1) bottle | (2) glass
+2. Is there a separate, correctly boxed person at [702, 455, 745, 545]?  (1) keep as person | (2) reject
+3. Is there a separate, correctly boxed chair at [1130, 445, 1215, 490]?  (1) reject | (2) keep as chair
+4. State and seated people of the table at [326, 543, 573, 648]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P5", "P7", "P9", "P10"]} | (2) {"state": "occupied", "people": ["P5", "P7", "P9"]}
+5. State and seated people of the table at [1124, 483, 1272, 520]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

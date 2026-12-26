@@ -1,0 +1,23 @@
+1. Which box fits the visible object better?  (1) [1018, 350, 1128, 555] | (2) [1005, 350, 1130, 606]
+2. Is there a separate, correctly boxed tray at [164, 595, 368, 652]?  (1) reject | (2) keep as tray
+3. Which box fits the visible object better?  (1) [128, 470, 262, 570] | (2) [126, 457, 285, 570]
+4. Which box fits the visible object better?  (1) [930, 495, 1062, 600] | (2) [930, 498, 1060, 565]
+5. Is there a separate, correctly boxed cup at [509, 473, 531, 496]?  (1) keep as cup | (2) reject
+6. Is there a separate, correctly boxed person at [880, 415, 940, 482]?  (1) reject | (2) keep as person
+7. Is there a separate, correctly boxed dining_table at [490, 480, 700, 560]?  (1) keep as dining_table | (2) reject
+8. Is there a separate, correctly boxed tray at [165, 588, 354, 636]?  (1) keep as tray | (2) reject
+9. Is there a separate, correctly boxed chair at [1085, 480, 1130, 610]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed glass at [578, 445, 602, 470]?  (1) keep as glass | (2) reject
+11. Is there a separate, correctly boxed plate at [530, 543, 635, 560]?  (1) keep as plate | (2) reject
+12. Is there a separate, correctly boxed plate at [880, 568, 970, 584]?  (1) reject | (2) keep as plate
+13. Is there a separate, correctly boxed cutlery at [966, 530, 1006, 550]?  (1) keep as cutlery | (2) reject
+14. Is there a separate, correctly boxed glass at [608, 473, 632, 492]?  (1) reject | (2) keep as glass
+15. Is there a separate, correctly boxed glass at [632, 470, 656, 490]?  (1) keep as glass | (2) reject
+16. Is there a separate, correctly boxed dining_table at [498, 478, 668, 522]?  (1) reject | (2) keep as dining_table
+17. Is there a separate, correctly boxed plate at [555, 548, 620, 576]?  (1) keep as plate | (2) reject
+18. Is there a separate, correctly boxed plate at [912, 564, 992, 582]?  (1) keep as plate | (2) reject
+19. Is there a separate, correctly boxed glass at [135, 446, 162, 480]?  (1) reject | (2) keep as glass
+20. Is there a separate, correctly boxed cup at [533, 481, 562, 497]?  (1) keep as cup | (2) reject
+21. State and seated people of the table at [512, 515, 1014, 847]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P11", "P3", "P9"]} | (2) {"state": "occupied", "people": ["P11", "P3", "P6", "P9"]}
+22. State and seated people of the table at [930, 495, 1062, 600]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P12", "P15"]} | (2) {"state": "occupied", "people": ["P12"]}
+23. Posture of the person at [1252, 438, 1280, 640]?  (1) seated | (2) unknown

@@ -1,0 +1,10 @@
+1. Is there a separate, correctly boxed plate at [659, 400, 714, 458]?  (1) reject | (2) keep as plate
+2. Is there a separate, correctly boxed plate at [654, 263, 715, 328]?  (1) reject | (2) keep as plate
+3. Is there a separate, correctly boxed plate at [667, 469, 708, 512]?  (1) reject | (2) keep as plate
+4. Is there a separate, correctly boxed plate at [659, 332, 710, 385]?  (1) reject | (2) keep as plate
+5. Is there a separate, correctly boxed plate at [0, 154, 79, 251]?  (1) reject | (2) keep as plate
+6. Is there a separate, correctly boxed plate at [674, 539, 701, 566]?  (1) reject | (2) keep as plate
+7. Which box fits the visible object better?  (1) [225, 692, 262, 772] | (2) [225, 693, 274, 767]
+8. Is there a separate, correctly boxed plate at [50, 748, 206, 782]?  (1) reject | (2) keep as plate
+9. Is there a separate, correctly boxed plate at [0, 326, 22, 398]?  (1) keep as plate | (2) reject
+10. Is there a separate, correctly boxed plate at [50, 766, 130, 786]?  (1) reject | (2) keep as plate

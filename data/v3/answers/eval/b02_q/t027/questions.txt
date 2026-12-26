@@ -1,0 +1,12 @@
+1. Is there a separate, correctly boxed cutlery at [1056, 614, 1108, 632]?  (1) reject | (2) keep as cutlery
+2. Is there a separate, correctly boxed bowl at [1040, 567, 1073, 590]?  (1) keep as bowl | (2) reject
+3. Is there a separate, correctly boxed plate at [46, 514, 96, 533]?  (1) reject | (2) keep as plate
+4. Is there a separate, correctly boxed plate at [415, 511, 466, 527]?  (1) keep as plate | (2) reject
+5. Is there a separate, correctly boxed glass at [155, 487, 173, 515]?  (1) keep as glass | (2) reject
+6. Is there a separate, correctly boxed glass at [1096, 535, 1117, 572]?  (1) reject | (2) keep as glass
+7. Is there a separate, correctly boxed glass at [372, 487, 390, 515]?  (1) reject | (2) keep as glass
+8. Is there a separate, correctly boxed glass at [388, 490, 406, 516]?  (1) reject | (2) keep as glass
+9. Is there a separate, correctly boxed glass at [214, 480, 236, 501]?  (1) keep as glass | (2) reject
+10. Is there a separate, correctly boxed cutlery at [978, 577, 1045, 587]?  (1) reject | (2) keep as cutlery
+11. Is there a separate, correctly boxed bowl at [1042, 574, 1066, 592]?  (1) reject | (2) keep as bowl
+12. Is there a separate, correctly boxed glass at [160, 478, 175, 512]?  (1) keep as glass | (2) reject

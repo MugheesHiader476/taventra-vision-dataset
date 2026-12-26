@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed chair at [795, 793, 850, 835]?  (1) reject | (2) keep as chair
+2. Is there a separate, correctly boxed plate at [1232, 945, 1279, 959]?  (1) keep as plate | (2) reject
+3. Is there a separate, correctly boxed chair at [792, 794, 840, 870]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [1093, 790, 1146, 835]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [1152, 824, 1202, 866]?  (1) keep as chair | (2) reject

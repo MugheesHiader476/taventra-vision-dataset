@@ -1,0 +1,2 @@
+1. Which box fits the visible object better?  (1) [895, 725, 1040, 950] | (2) [865, 675, 1060, 960]
+2. Is there a separate, correctly boxed food_item at [905, 365, 932, 388]?  (1) reject | (2) keep as food_item

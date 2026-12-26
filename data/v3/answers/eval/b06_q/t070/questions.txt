@@ -1,0 +1,17 @@
+1. Which box fits the visible object better?  (1) [113, 638, 163, 735] | (2) [113, 631, 163, 696]
+2. Is there a separate, correctly boxed plate at [303, 853, 368, 871]?  (1) keep as plate | (2) reject
+3. Is there a separate, correctly boxed plate at [726, 836, 784, 852]?  (1) reject | (2) keep as plate
+4. Which box fits the visible object better?  (1) [459, 785, 490, 810] | (2) [467, 786, 489, 812]
+5. Is there a separate, correctly boxed bowl at [324, 834, 361, 856]?  (1) keep as bowl | (2) reject
+6. Is there a separate, correctly boxed bowl at [535, 780, 560, 803]?  (1) reject | (2) keep as bowl
+7. Is there a separate, correctly boxed cutlery at [376, 865, 433, 884]?  (1) keep as cutlery | (2) reject
+8. Is there a separate, correctly boxed bottle at [506, 657, 520, 706]?  (1) reject | (2) keep as bottle
+9. Is there a separate, correctly boxed chair at [650, 696, 685, 742]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed chair at [258, 696, 332, 812]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [415, 680, 495, 714]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed chair at [1050, 643, 1122, 700]?  (1) reject | (2) keep as chair
+13. Is there a separate, correctly boxed chair at [650, 695, 685, 800]?  (1) keep as chair | (2) reject
+14. Is there a separate, correctly boxed plate at [547, 881, 616, 903]?  (1) reject | (2) keep as plate
+15. Is there a separate, correctly boxed plate at [616, 879, 685, 902]?  (1) reject | (2) keep as plate
+16. Posture of the person at [914, 557, 937, 593]?  (1) unknown | (2) standing
+17. State and seated people of the table at [262, 792, 802, 1020]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

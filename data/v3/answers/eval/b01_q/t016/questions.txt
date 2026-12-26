@@ -1,0 +1,10 @@
+1. Which box fits the visible object better?  (1) [110, 452, 385, 550] | (2) [20, 455, 378, 560]
+2. Which box fits the visible object better?  (1) [875, 541, 899, 581] | (2) [876, 541, 900, 590]
+3. Which box fits the visible object better?  (1) [228, 446, 241, 478] | (2) [221, 446, 241, 491]
+4. Which box fits the visible object better?  (1) [833, 513, 854, 544] | (2) [839, 513, 853, 534]
+5. Is there a separate, correctly boxed bowl at [694, 568, 722, 594]?  (1) keep as bowl | (2) reject
+6. Is there a separate, correctly boxed glass at [259, 444, 277, 480]?  (1) keep as glass | (2) reject
+7. Is there a separate, correctly boxed glass at [361, 438, 376, 463]?  (1) reject | (2) keep as glass
+8. Is there a separate, correctly boxed glass at [436, 617, 463, 648]?  (1) reject | (2) keep as glass
+9. Is there a separate, correctly boxed glass at [247, 447, 263, 476]?  (1) reject | (2) keep as glass
+10. Is there a separate, correctly boxed bowl at [690, 580, 709, 594]?  (1) keep as bowl | (2) reject

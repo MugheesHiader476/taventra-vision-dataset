@@ -1,0 +1,8 @@
+1. Which box fits the visible object better?  (1) [1180, 618, 1240, 736] | (2) [1178, 600, 1255, 745]
+2. Class of the object at [348, 640, 421, 714]?  (1) chair | (2) bench
+3. Which box fits the visible object better?  (1) [348, 640, 421, 714] | (2) [332, 625, 350, 690]
+4. Class of the object at [742, 651, 811, 728]?  (1) chair | (2) bench
+5. Is there a separate, correctly boxed bench at [350, 640, 418, 715]?  (1) keep as bench | (2) reject
+6. Is there a separate, correctly boxed bottle at [1160, 560, 1174, 600]?  (1) reject | (2) keep as bottle
+7. Posture of the person at [716, 422, 756, 510]?  (1) standing | (2) unknown
+8. View field 'occlusion'?  (1) high | (2) medium

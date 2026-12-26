@@ -1,0 +1,19 @@
+1. Which box fits the visible object better?  (1) [733, 667, 768, 698] | (2) [728, 668, 769, 709]
+2. Which box fits the visible object better?  (1) [706, 661, 735, 791] | (2) [697, 661, 736, 791]
+3. Which box fits the visible object better?  (1) [218, 658, 296, 680] | (2) [218, 656, 296, 674]
+4. Which box fits the visible object better?  (1) [1186, 727, 1279, 754] | (2) [1165, 727, 1279, 765]
+5. Is there a separate, correctly boxed person at [682, 664, 713, 705]?  (1) keep as person | (2) reject
+6. Is there a separate, correctly boxed person at [263, 686, 295, 705]?  (1) keep as person | (2) reject
+7. Is there a separate, correctly boxed chair at [145, 700, 185, 870]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed person at [263, 686, 293, 725]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [674, 669, 697, 716]?  (1) keep as person | (2) reject
+10. Is there a separate, correctly boxed person at [693, 665, 714, 725]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed person at [779, 658, 796, 690]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed chair at [1122, 715, 1163, 810]?  (1) reject | (2) keep as chair
+13. Is there a separate, correctly boxed chair at [245, 675, 308, 710]?  (1) reject | (2) keep as chair
+14. Is there a separate, correctly boxed chair at [356, 676, 392, 735]?  (1) reject | (2) keep as chair
+15. Is there a separate, correctly boxed chair at [395, 678, 436, 710]?  (1) reject | (2) keep as chair
+16. Is there a separate, correctly boxed chair at [410, 682, 455, 770]?  (1) reject | (2) keep as chair
+17. Is there a separate, correctly boxed chair at [575, 681, 615, 715]?  (1) keep as chair | (2) reject
+18. Is there a separate, correctly boxed chair at [622, 690, 672, 722]?  (1) keep as chair | (2) reject
+19. Posture of the person at [667, 644, 697, 690]?  (1) standing | (2) seated

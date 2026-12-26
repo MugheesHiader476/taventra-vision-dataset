@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed dining_table at [494, 752, 686, 789]?  (1) keep as dining_table | (2) reject
+2. Is there a separate, correctly boxed dining_table at [494, 751, 686, 885]?  (1) keep as dining_table | (2) reject
+3. Is there a separate, correctly boxed counter at [568, 630, 672, 668]?  (1) reject | (2) keep as counter
+4. View field 'light'?  (1) low | (2) normal
+5. View field 'venue'?  (1) restaurant | (2) cafeteria

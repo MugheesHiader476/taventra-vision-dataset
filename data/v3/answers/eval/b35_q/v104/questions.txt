@@ -1,0 +1,15 @@
+1. Which box fits the visible object better?  (1) [1230, 482, 1280, 560] | (2) [1230, 480, 1279, 496]
+2. Which box fits the visible object better?  (1) [243, 490, 343, 585] | (2) [243, 489, 343, 503]
+3. Which box fits the visible object better?  (1) [458, 498, 572, 605] | (2) [464, 498, 564, 622]
+4. Is there a separate, correctly boxed chair at [1182, 484, 1222, 607]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [1153, 484, 1221, 608]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed cup at [1102, 457, 1117, 486]?  (1) keep as cup | (2) reject
+7. Which box fits the visible object better?  (1) [1260, 461, 1273, 480] | (2) [1258, 460, 1274, 480]
+8. Is there a separate, correctly boxed person at [795, 418, 820, 500]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [245, 450, 280, 490]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed person at [107, 448, 130, 470]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed person at [293, 420, 312, 455]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed person at [200, 428, 222, 470]?  (1) keep as person | (2) reject
+13. Is there a separate, correctly boxed chair at [950, 490, 995, 590]?  (1) keep as chair | (2) reject
+14. View field 'light'?  (1) mixed | (2) normal
+15. View field 'crowding'?  (1) medium | (2) high

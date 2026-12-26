@@ -1,0 +1,24 @@
+1. Which box fits the visible object better?  (1) [440, 540, 528, 692] | (2) [440, 540, 528, 653]
+2. Which box fits the visible object better?  (1) [786, 557, 838, 576] | (2) [787, 549, 838, 575]
+3. Which box fits the visible object better?  (1) [636, 558, 680, 580] | (2) [636, 561, 680, 585]
+4. Is there a separate, correctly boxed dining_table at [722, 568, 818, 640]?  (1) reject | (2) keep as dining_table
+5. Which box fits the visible object better?  (1) [166, 821, 358, 959] | (2) [120, 823, 358, 959]
+6. Which box fits the visible object better?  (1) [1024, 705, 1120, 858] | (2) [989, 703, 1125, 854]
+7. Is there a separate, correctly boxed chair at [584, 691, 650, 750]?  (1) keep as chair | (2) reject
+8. Which box fits the visible object better?  (1) [452, 650, 481, 707] | (2) [448, 645, 485, 710]
+9. Class of the object at [380, 815, 430, 837]?  (1) bowl | (2) plate
+10. Which box fits the visible object better?  (1) [411, 804, 470, 826] | (2) [418, 805, 468, 824]
+11. Is there a separate, correctly boxed person at [666, 483, 698, 530]?  (1) reject | (2) keep as person
+12. Is there a separate, correctly boxed person at [1113, 492, 1136, 522]?  (1) keep as person | (2) reject
+13. Is there a separate, correctly boxed dining_table at [778, 571, 817, 628]?  (1) keep as dining_table | (2) reject
+14. Is there a separate, correctly boxed plate at [479, 890, 571, 929]?  (1) reject | (2) keep as plate
+15. Is there a separate, correctly boxed food_item at [512, 806, 640, 858]?  (1) reject | (2) keep as food_item
+16. Is there a separate, correctly boxed food_item at [642, 850, 674, 873]?  (1) keep as food_item | (2) reject
+17. Is there a separate, correctly boxed person at [668, 484, 703, 560]?  (1) keep as person | (2) reject
+18. Is there a separate, correctly boxed food_item at [460, 787, 640, 862]?  (1) reject | (2) keep as food_item
+19. Is there a separate, correctly boxed bowl at [800, 662, 826, 678]?  (1) keep as bowl | (2) reject
+20. Is there a separate, correctly boxed bowl at [837, 659, 865, 675]?  (1) keep as bowl | (2) reject
+21. Is there a separate, correctly boxed bowl at [887, 664, 914, 680]?  (1) reject | (2) keep as bowl
+22. Is there a separate, correctly boxed bowl at [924, 662, 950, 677]?  (1) keep as bowl | (2) reject
+23. Posture of the person at [1182, 486, 1214, 558]?  (1) standing | (2) unknown
+24. State and seated people of the table at [514, 574, 548, 609]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P10"]}

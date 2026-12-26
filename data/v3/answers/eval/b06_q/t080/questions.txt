@@ -1,0 +1,17 @@
+1. Which box fits the visible object better?  (1) [953, 470, 1181, 724] | (2) [953, 470, 1181, 798]
+2. Which box fits the visible object better?  (1) [493, 505, 622, 575] | (2) [493, 508, 526, 560]
+3. Which box fits the visible object better?  (1) [745, 475, 801, 579] | (2) [765, 478, 801, 579]
+4. Is there a separate, correctly boxed glass at [80, 562, 98, 581]?  (1) keep as glass | (2) reject
+5. Is there a separate, correctly boxed cup at [915, 567, 936, 592]?  (1) keep as cup | (2) reject
+6. Is there a separate, correctly boxed cup at [284, 565, 305, 583]?  (1) reject | (2) keep as cup
+7. Is there a separate, correctly boxed person at [400, 437, 434, 510]?  (1) keep as person | (2) reject
+8. Is there a separate, correctly boxed person at [496, 425, 536, 482]?  (1) reject | (2) keep as person
+9. Is there a separate, correctly boxed person at [545, 424, 582, 460]?  (1) keep as person | (2) reject
+10. Is there a separate, correctly boxed person at [690, 420, 726, 470]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed person at [995, 446, 1062, 505]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed person at [1120, 430, 1155, 460]?  (1) keep as person | (2) reject
+13. Is there a separate, correctly boxed person at [1245, 440, 1270, 490]?  (1) reject | (2) keep as person
+14. Is there a separate, correctly boxed chair at [298, 497, 326, 555]?  (1) reject | (2) keep as chair
+15. Is there a separate, correctly boxed cup at [920, 580, 938, 599]?  (1) keep as cup | (2) reject
+16. Is there a separate, correctly boxed cup at [1165, 590, 1185, 612]?  (1) keep as cup | (2) reject
+17. Is there a separate, correctly boxed cutlery at [1195, 634, 1242, 646]?  (1) keep as cutlery | (2) reject

@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed person at [395, 652, 442, 745]?  (1) reject | (2) keep as person
+2. Is there a separate, correctly boxed chair at [648, 775, 682, 905]?  (1) keep as chair | (2) reject
+3. Is there a separate, correctly boxed chair at [706, 775, 776, 1000]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [648, 775, 735, 900]?  (1) reject | (2) keep as chair
+5. View field 'occlusion'?  (1) high | (2) medium

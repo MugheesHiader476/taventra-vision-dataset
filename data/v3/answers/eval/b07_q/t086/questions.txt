@@ -1,0 +1,11 @@
+1. Which box fits the visible object better?  (1) [742, 574, 798, 645] | (2) [742, 573, 798, 682]
+2. Which box fits the visible object better?  (1) [183, 660, 232, 815] | (2) [181, 658, 250, 826]
+3. Is there a separate, correctly boxed counter at [1177, 569, 1280, 786]?  (1) keep as counter | (2) reject
+4. Is there a separate, correctly boxed chair at [426, 342, 464, 395]?  (1) keep as chair | (2) reject
+5. Is there a separate, correctly boxed plate at [760, 686, 808, 699]?  (1) keep as plate | (2) reject
+6. Is there a separate, correctly boxed plate at [662, 678, 706, 689]?  (1) keep as plate | (2) reject
+7. Is there a separate, correctly boxed glass at [711, 679, 728, 706]?  (1) keep as glass | (2) reject
+8. Posture of the person at [1073, 35, 1126, 250]?  (1) standing | (2) walking
+9. State and seated people of the table at [132, 343, 237, 406]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+10. State and seated people of the table at [352, 343, 436, 408]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+11. Posture of the person at [651, 580, 671, 624]?  (1) unknown | (2) seated

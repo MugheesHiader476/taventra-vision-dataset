@@ -1,0 +1,22 @@
+1. Which box fits the visible object better?  (1) [759, 26, 908, 306] | (2) [785, 28, 915, 305]
+2. Is there a separate, correctly boxed plate at [236, 14, 280, 35]?  (1) keep as plate | (2) reject
+3. Which box fits the visible object better?  (1) [740, 386, 828, 440] | (2) [740, 398, 826, 439]
+4. Class of the object at [207, 49, 248, 83]?  (1) bowl | (2) cup
+5. Is there a separate, correctly boxed chair at [557, 400, 592, 502]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed chair at [930, 10, 1055, 208]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [772, 0, 835, 100]?  (1) reject | (2) keep as chair
+8. Is there a separate, correctly boxed chair at [0, 95, 42, 255]?  (1) reject | (2) keep as chair
+9. Is there a separate, correctly boxed plate at [642, 53, 672, 73]?  (1) keep as plate | (2) reject
+10. Is there a separate, correctly boxed plate at [174, 21, 200, 37]?  (1) reject | (2) keep as plate
+11. Is there a separate, correctly boxed cup at [194, 31, 216, 49]?  (1) reject | (2) keep as cup
+12. Is there a separate, correctly boxed food_item at [803, 445, 840, 465]?  (1) keep as food_item | (2) reject
+13. Is there a separate, correctly boxed food_item at [798, 387, 838, 406]?  (1) reject | (2) keep as food_item
+14. Is there a separate, correctly boxed food_item at [725, 385, 765, 408]?  (1) reject | (2) keep as food_item
+15. Is there a separate, correctly boxed food_item at [592, 113, 622, 129]?  (1) keep as food_item | (2) reject
+16. Is there a separate, correctly boxed food_item at [642, 104, 678, 121]?  (1) keep as food_item | (2) reject
+17. Is there a separate, correctly boxed food_item at [1027, 668, 1062, 705]?  (1) reject | (2) keep as food_item
+18. Is there a separate, correctly boxed food_item at [1111, 624, 1160, 652]?  (1) keep as food_item | (2) reject
+19. Is there a separate, correctly boxed food_item at [345, 27, 375, 42]?  (1) keep as food_item | (2) reject
+20. Is there a separate, correctly boxed food_item at [574, 59, 606, 77]?  (1) reject | (2) keep as food_item
+21. Posture of the person at [1, 681, 211, 959]?  (1) unknown | (2) standing
+22. View field 'crowding'?  (1) medium | (2) high

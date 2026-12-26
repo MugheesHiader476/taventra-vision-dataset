@@ -1,0 +1,15 @@
+1. Which box fits the visible object better?  (1) [682, 442, 845, 619] | (2) [682, 442, 845, 690]
+2. Which box fits the visible object better?  (1) [1006, 569, 1134, 613] | (2) [1005, 565, 1135, 690]
+3. Is there a separate, correctly boxed chair at [164, 500, 196, 616]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed bottle at [530, 525, 545, 566]?  (1) keep as bottle | (2) reject
+5. Is there a separate, correctly boxed dining_table at [1235, 622, 1280, 722]?  (1) reject | (2) keep as dining_table
+6. Is there a separate, correctly boxed person at [317, 440, 385, 590]?  (1) reject | (2) keep as person
+7. Is there a separate, correctly boxed person at [596, 398, 632, 455]?  (1) reject | (2) keep as person
+8. Is there a separate, correctly boxed dining_table at [0, 668, 72, 800]?  (1) reject | (2) keep as dining_table
+9. Is there a separate, correctly boxed chair at [163, 500, 235, 680]?  (1) reject | (2) keep as chair
+10. Is there a separate, correctly boxed bottle at [1027, 530, 1047, 565]?  (1) reject | (2) keep as bottle
+11. Is there a separate, correctly boxed kitchen_equipment at [618, 318, 705, 460]?  (1) keep as kitchen_equipment | (2) reject
+12. State and seated people of the table at [1006, 569, 1134, 613]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P6"]} | (2) {"state": "occupied", "people": ["P10", "P11", "P6"]}
+13. State and seated people of the table at [200, 512, 319, 730]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P15", "P20"]} | (2) {"state": "occupied", "people": ["P15"]}
+14. Posture of the person at [10, 366, 82, 451]?  (1) unknown | (2) standing
+15. View field 'crowding'?  (1) medium | (2) high

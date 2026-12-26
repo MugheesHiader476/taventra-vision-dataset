@@ -1,0 +1,20 @@
+1. Which box fits the visible object better?  (1) [674, 306, 828, 440] | (2) [674, 306, 828, 389]
+2. Which box fits the visible object better?  (1) [596, 349, 764, 491] | (2) [596, 349, 764, 446]
+3. Which box fits the visible object better?  (1) [418, 265, 558, 386] | (2) [418, 265, 558, 338]
+4. Which box fits the visible object better?  (1) [508, 399, 685, 512] | (2) [508, 399, 685, 555]
+5. Is there a separate, correctly boxed glass at [988, 692, 1010, 737]?  (1) reject | (2) keep as glass
+6. Which box fits the visible object better?  (1) [949, 615, 994, 641] | (2) [956, 614, 993, 638]
+7. Is there a separate, correctly boxed bench at [1190, 515, 1280, 612]?  (1) reject | (2) keep as bench
+8. Is there a separate, correctly boxed plate at [655, 349, 685, 365]?  (1) keep as plate | (2) reject
+9. Is there a separate, correctly boxed cutlery at [578, 483, 613, 497]?  (1) keep as cutlery | (2) reject
+10. Is there a separate, correctly boxed cutlery at [743, 364, 777, 378]?  (1) keep as cutlery | (2) reject
+11. Is there a separate, correctly boxed glass at [992, 692, 1008, 713]?  (1) keep as glass | (2) reject
+12. Is there a separate, correctly boxed glass at [987, 711, 1003, 737]?  (1) reject | (2) keep as glass
+13. Is there a separate, correctly boxed food_container at [272, 531, 301, 564]?  (1) keep as food_container | (2) reject
+14. Is there a separate, correctly boxed chair at [1008, 432, 1042, 490]?  (1) reject | (2) keep as chair
+15. Is there a separate, correctly boxed bench at [1040, 432, 1278, 628]?  (1) keep as bench | (2) reject
+16. Is there a separate, correctly boxed cutlery at [574, 478, 610, 494]?  (1) keep as cutlery | (2) reject
+17. Is there a separate, correctly boxed cutlery at [575, 404, 607, 419]?  (1) reject | (2) keep as cutlery
+18. Is there a separate, correctly boxed cutlery at [740, 358, 776, 374]?  (1) keep as cutlery | (2) reject
+19. View field 'light'?  (1) mixed | (2) low
+20. View field 'crowding'?  (1) low | (2) medium

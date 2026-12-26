@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed chair at [160, 430, 452, 612]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed cup at [747, 424, 762, 442]?  (1) keep as cup | (2) reject
+3. Is there a separate, correctly boxed cup at [772, 424, 788, 442]?  (1) reject | (2) keep as cup
+4. Is there a separate, correctly boxed chair at [325, 462, 492, 768]?  (1) reject | (2) keep as chair
+5. View field 'light'?  (1) normal | (2) mixed

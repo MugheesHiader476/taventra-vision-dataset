@@ -1,0 +1,9 @@
+1. Is there a separate, correctly boxed person at [1074, 387, 1123, 509]?  (1) reject | (2) keep as person
+2. Is there a separate, correctly boxed person at [1077, 387, 1117, 456]?  (1) keep as person | (2) reject
+3. Is there a separate, correctly boxed glass at [953, 474, 978, 517]?  (1) keep as glass | (2) reject
+4. Is there a separate, correctly boxed glass at [998, 466, 1018, 503]?  (1) reject | (2) keep as glass
+5. Is there a separate, correctly boxed glass at [978, 472, 1002, 509]?  (1) reject | (2) keep as glass
+6. Is there a separate, correctly boxed cutlery at [888, 952, 1002, 960]?  (1) keep as cutlery | (2) reject
+7. Is there a separate, correctly boxed plate at [318, 740, 395, 797]?  (1) reject | (2) keep as plate
+8. Posture of the person at [1208, 395, 1276, 478]?  (1) seated | (2) unknown
+9. State and seated people of the table at [946, 465, 1034, 568]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P11", "P3", "P5", "P7"]} | (2) {"state": "occupied", "people": ["P9", "P11", "P3", "P5", "P7"]}

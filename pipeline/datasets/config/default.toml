@@ -1,0 +1,130 @@
+# Phase 8A pipeline configuration. Paths are relative to this repository's parent workspace unless absolute.
+[paths]
+root = "../../data"         # hoteldataset/data (outside git; resolved relative to datasets/)
+
+[budget]
+max_total_bytes = 60_000_000_000      # hard cap under data/ (raised for ssds-0.3.0; 98 GB free measured 2026-12-25)
+min_free_bytes = 15_000_000_000       # never let the disk drop below this (P8A.2 instruction: >= 15 GB reserve)
+max_source_bytes = 6_000_000_000      # per source
+concurrency = 8
+timeout_seconds = 30
+retries = 3
+
+[coco]
+release = "2017"
+annotations_url = "http://images.cocodataset.org/annotations/annotations_trainval2017.zip"
+annotations_sha256 = "113a836d90195ee1f884e704da6304dfaaecff1f023f49b6ca93c4aaae470268"  # pinned from the verified 2026-12-18 download
+splits = ["val2017", "train2017"]
+# Licence pools are decided by licence NAME read from the annotation file (ssds.licenses), never by id alone.
+max_images = 6000
+seed = 8
+
+[annotate]
+model = "PekingU/rtdetr_r50vd"
+model_revision = "df939e661d8c52e80608d1ec566561aabd25a4e7"   # pinned commit; "main" would resolve at run time
+pose_model = "usyd-community/vitpose-base-simple"
+pose_revision = "a93ac0c67e0b7e2c55287d21d4c460c8f3c54d45"
+scene_model = "google/siglip-base-patch16-224"
+scene_revision = "7fd15f0689c79d79e38b1c2e2e2370a7bf2761ed"
+batch_size = 4
+fasterrcnn_batch_size = 1   # 4 GB Quadro P2000: batch 4 OOMs at 800-1333 px inputs (measured)
+min_score = 0.15
+
+[split]
+train = 0.70
+val = 0.15
+test = 0.15
+seed = 8
+
+[synthetic]
+images = 3000
+image_seed0 = 100000
+sessions = 10000
+ops_seed = 8
+tracking_sequences = 40
+tracking_seed0 = 300000
+tracking_frames = 40
+tracking_v2_sequences = 220
+tracking_v2_seed0 = 400000
+tracking_v2_frames = 48
+sessions_v2 = 4000
+ops_v2_seed = 9
+sessions_v3 = 4000         # ops v3 (partial payments, transfers, retries, rejected commands)
+ops_v3_seed = 11
+images_v3 = 3000           # hard-case synthetic profile (synthetic_floor_v3); separate files
+image_v3_seed0 = 500000
+
+[release]
+version = "ssds-0.1.0"
+
+[openimages]
+max_general = 7000
+seed = 8
+
+[openimages.sha256]   # recorded on first official download 2026-12-18 (trust-on-first-use), enforced thereafter
+train_labels_full = "0237e1e4080291b959ceb99484a8f2d723aeeb7d15b2adf60337f2c027174116"   # full 2,735,816,020-byte stream
+train_images_full = "05f3d68dbbb03728d1a37e51479f4f35c062b871e1a6cae8c4cefbe0e0c80ed0"   # 638,407,721 bytes
+train_bbox_full = "dfc9637907a6b105f87e435bac91a5ee9b29af3ff8391168f86c1d63879786b6"   # 2,258,447,590 bytes
+classes_boxable = "1839e0e7e84130ae281f7f67413768601b031581c0c42e7fc17527b8e2a99aa9"
+classes_all = "84a4373a0efb7fd6d93fe19b0e7ceb6c1b855c233d13b9b78a9a33655c9fdce3"
+validation_bbox = "d8bbd59410af14835d7733165a7bb8a3f0213981b22dd5077b0b9f7878991ff2"
+test_bbox = "fe22e579b9453875601576859d14ef3304058165de139c66b725e599202bd7b1"
+validation_labels = "92ddbdfceb3626e044df5e89100b24f6c22a79c1888a4bddd00a6f231d86d56a"
+test_labels = "917d3ca8c0a2e09d652fb3148e9264df6117bfcaccf425a60a29b23269487953"
+validation_images = "ed93a0e121fe345effdfc7359b848dbc64a1ff6778c8c73563157cb500b33a17"
+test_images = "de55c6b8cbda32a79f4a20f28572d54e9c49d527a4006725675764074a51a36d"
+bbox_hierarchy_600 = "a28f06e83c8378c4285d92d768ceda7568a48cac3c02994b6c346df804e7d612"   # 86,291 bytes, 2018_04 (linked from V7 page), first fetch 2026-12-19
+
+[benchmark]   # P8A.2 bounded benchmark; every id must have a licence-registry entry with this revision
+limit = 300
+threshold = 0.05
+
+# Ensembles declared a priori (20 Dec 2026, before any ensemble score was seen); all are reported.
+[benchmark.ensembles.closed2]
+members = ["rtdetr_r50", "fasterrcnn_v2"]
+[benchmark.ensembles.closed3]
+members = ["rtdetr_r50", "rtdetr_r101", "fasterrcnn_v2"]
+[benchmark.ensembles.closed4]
+members = ["rtdetr_r18", "rtdetr_r50", "rtdetr_r101", "fasterrcnn_v2"]
+[benchmark.ensembles.closed_open]
+members = ["rtdetr_r50", "fasterrcnn_v2", "owlv2"]
+
+[benchmark.models.rtdetr_r18]
+kind = "rtdetr"
+id = "PekingU/rtdetr_r18vd"
+revision = "ac77a11ff0170a41b771c03264987f8ce2b0d753"
+
+[benchmark.models.rtdetr_r50]
+kind = "rtdetr"
+id = "PekingU/rtdetr_r50vd"
+revision = "df939e661d8c52e80608d1ec566561aabd25a4e7"
+
+[benchmark.models.rtdetr_r101]
+kind = "rtdetr"
+id = "PekingU/rtdetr_r101vd"
+revision = "666b771116612e6e54adfdcb31a1b326f7595fbf"
+
+[benchmark.models.fasterrcnn_v2]
+kind = "fasterrcnn"
+id = "torchvision/fasterrcnn_resnet50_fpn_v2"
+revision = "COCO_V1"
+
+[benchmark.models.owlv2]
+kind = "owlv2"
+id = "google/owlv2-base-patch16-ensemble"
+revision = "cfd3195ba4ea9592eec887ded089f4c08eff231d"
+
+[benchmark.models.gdino_tiny]
+kind = "gdino"
+id = "IDEA-Research/grounding-dino-tiny"
+revision = "a2bb814dd30d776dcf7e30523b00659f4f141c71"
+
+# ssds-0.3.0 comparison experiments (ADR-046). Frozen on 2026-12-25 before any result was seen; identical for every arm.
+[train3]
+steps = 1000               # optimiser steps, not epochs: every arm sees the same number of images (steps * batch * accum = 8000)
+size = 640
+batch = 4
+accum = 2
+lr = 1e-4
+lr_backbone = 1e-5
+seeds = [1, 2, 3]

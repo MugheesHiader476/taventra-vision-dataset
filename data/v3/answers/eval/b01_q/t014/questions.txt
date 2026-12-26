@@ -1,0 +1,6 @@
+1. Which box fits the visible object better?  (1) [1133, 271, 1160, 335] | (2) [1133, 271, 1160, 323]
+2. Is there a separate, correctly boxed cutlery at [510, 410, 584, 447]?  (1) reject | (2) keep as cutlery
+3. Is there a separate, correctly boxed cutlery at [254, 463, 362, 507]?  (1) reject | (2) keep as cutlery
+4. Is there a separate, correctly boxed cutlery at [508, 408, 586, 448]?  (1) reject | (2) keep as cutlery
+5. Is there a separate, correctly boxed cutlery at [255, 466, 360, 507]?  (1) keep as cutlery | (2) reject
+6. Is there a separate, correctly boxed cutlery at [1133, 322, 1172, 338]?  (1) keep as cutlery | (2) reject

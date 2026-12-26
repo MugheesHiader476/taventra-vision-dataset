@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed dining_table at [0, 775, 135, 854]?  (1) keep as dining_table | (2) reject
+2. Is there a separate, correctly boxed dining_table at [0, 775, 135, 963]?  (1) reject | (2) keep as dining_table
+3. Which box fits the visible object better?  (1) [637, 600, 702, 692] | (2) [623, 586, 702, 692]
+4. Which box fits the visible object better?  (1) [460, 598, 642, 715] | (2) [512, 599, 637, 716]
+5. Is there a separate, correctly boxed chair at [870, 560, 900, 598]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed cup at [498, 640, 512, 655]?  (1) keep as cup | (2) reject
+7. State and seated people of the table at [313, 676, 549, 894]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2", "P3"]} | (2) {"state": "occupied", "people": ["P2"]}
+8. State and seated people of the table at [717, 591, 780, 608]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P5"]} | (2) {"state": "unknown", "people": []}

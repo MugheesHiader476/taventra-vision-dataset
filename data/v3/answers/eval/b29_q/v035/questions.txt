@@ -1,0 +1,11 @@
+1. Is there a separate, correctly boxed person at [930, 612, 968, 650]?  (1) reject | (2) keep as person
+2. Which box fits the visible object better?  (1) [945, 645, 1057, 770] | (2) [935, 643, 1056, 800]
+3. Which box fits the visible object better?  (1) [540, 845, 614, 900] | (2) [540, 818, 614, 892]
+4. Which box fits the visible object better?  (1) [1005, 724, 1093, 778] | (2) [985, 715, 1280, 800]
+5. Is there a separate, correctly boxed person at [930, 612, 968, 665]?  (1) reject | (2) keep as person
+6. Posture of the person at [321, 617, 553, 958]?  (1) standing | (2) unknown
+7. Posture of the person at [522, 642, 609, 813]?  (1) unknown | (2) seated
+8. Posture of the person at [174, 660, 418, 958]?  (1) standing | (2) unknown
+9. Posture of the person at [14, 686, 201, 959]?  (1) unknown | (2) seated
+10. Posture of the person at [561, 643, 628, 747]?  (1) unknown | (2) seated
+11. Posture of the person at [909, 627, 958, 720]?  (1) unknown | (2) standing

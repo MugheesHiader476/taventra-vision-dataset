@@ -1,0 +1,12 @@
+1. Which box fits the visible object better?  (1) [128, 462, 172, 509] | (2) [127, 452, 172, 510]
+2. Which box fits the visible object better?  (1) [927, 620, 1017, 700] | (2) [920, 620, 1020, 790]
+3. Class of the object at [700, 842, 746, 924]?  (1) cup | (2) glass
+4. Class of the object at [574, 904, 628, 960]?  (1) glass | (2) cup
+5. Is there a separate, correctly boxed cutlery at [813, 817, 826, 842]?  (1) reject | (2) keep as cutlery
+6. Is there a separate, correctly boxed person at [1035, 537, 1068, 606]?  (1) keep as person | (2) reject
+7. Is there a separate, correctly boxed plate at [318, 938, 350, 960]?  (1) keep as plate | (2) reject
+8. Is there a separate, correctly boxed person at [1031, 540, 1068, 705]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [1258, 540, 1280, 640]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed bottle at [80, 583, 100, 623]?  (1) keep as bottle | (2) reject
+11. Is there a separate, correctly boxed cutlery at [749, 782, 796, 845]?  (1) reject | (2) keep as cutlery
+12. State and seated people of the table at [108, 583, 290, 618]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

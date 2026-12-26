@@ -1,0 +1,6 @@
+1. Which box fits the visible object better?  (1) [411, 474, 748, 960] | (2) [582, 474, 748, 744]
+2. Which box fits the visible object better?  (1) [690, 448, 756, 503] | (2) [688, 424, 755, 503]
+3. Which box fits the visible object better?  (1) [916, 408, 974, 491] | (2) [916, 432, 974, 491]
+4. Class of the object at [1088, 581, 1123, 615]?  (1) cup | (2) bowl
+5. Is there a separate, correctly boxed tray at [788, 495, 878, 509]?  (1) reject | (2) keep as tray
+6. Is there a separate, correctly boxed chair at [1214, 520, 1280, 600]?  (1) keep as chair | (2) reject
