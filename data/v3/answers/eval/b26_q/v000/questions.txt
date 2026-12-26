@@ -1,0 +1,11 @@
+1. Which box fits the visible object better?  (1) [756, 509, 977, 597] | (2) [752, 505, 978, 642]
+2. Which box fits the visible object better?  (1) [636, 610, 767, 790] | (2) [583, 611, 767, 763]
+3. Is there a separate, correctly boxed chair at [476, 687, 572, 726]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [476, 605, 645, 805]?  (1) keep as chair | (2) reject
+5. Is there a separate, correctly boxed glass at [237, 563, 262, 608]?  (1) keep as glass | (2) reject
+6. Is there a separate, correctly boxed plate at [712, 622, 748, 638]?  (1) reject | (2) keep as plate
+7. Is there a separate, correctly boxed plate at [756, 613, 815, 629]?  (1) reject | (2) keep as plate
+8. Is there a separate, correctly boxed plate at [838, 617, 895, 632]?  (1) keep as plate | (2) reject
+9. Is there a separate, correctly boxed plate at [786, 592, 845, 608]?  (1) reject | (2) keep as plate
+10. Is there a separate, correctly boxed chair at [878, 545, 910, 592]?  (1) reject | (2) keep as chair
+11. Posture of the person at [1169, 456, 1280, 782]?  (1) standing | (2) walking

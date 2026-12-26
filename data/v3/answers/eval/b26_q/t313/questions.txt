@@ -1,0 +1,10 @@
+1. Which box fits the visible object better?  (1) [770, 742, 945, 895] | (2) [770, 742, 933, 808]
+2. Which box fits the visible object better?  (1) [293, 800, 600, 880] | (2) [292, 738, 700, 880]
+3. Which box fits the visible object better?  (1) [80, 615, 167, 880] | (2) [82, 615, 167, 732]
+4. Is there a separate, correctly boxed chair at [840, 588, 945, 800]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [82, 751, 123, 878]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed chair at [835, 885, 925, 955]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [835, 740, 948, 957]?  (1) keep as chair | (2) reject
+8. State and seated people of the table at [770, 742, 933, 808]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+9. State and seated people of the table at [754, 589, 797, 604]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P9", "P10", "P6"]}
+10. View field 'venue'?  (1) restaurant | (2) cafe

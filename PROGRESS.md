@@ -25,18 +25,19 @@ It must beat `ssds-0.2.0` on a locked test. **There are no accuracy results yet.
 ### Label review
 | Set | Settled | Open |
 |---|---|---|
-| Validation | 107 of 109 | v000 and v001 (batch b26) |
-| Test | 130 of 320 | b11 to b26 |
+| Validation | 109 of 109 | none: `data/v3/truth/val.jsonl` written (5,220 objects) |
+| Test | 140 of 320 | b11 to b25 |
 | CCTV | 1 of 39 | b36 to b39 |
 
-- Settled batches: pilot, b01 to b10, b27 to b35.
+- Settled batches: pilot, b01 to b10, b26 to b35.
 - b09 and b10: settled on 26 Dec 2026 by a third agent (b09R: 178 questions, b10R: 104 questions).
-- b11 to b26 and b36 to b39: not started.
+- b26 (t310 to t319, v000, v001): settled on 26 Dec 2026 (b26K, b26M, 157 questions, b26R); `tools/truth3.py` then wrote the validation file.
+- b11 to b25 and b36 to b39: in progress, see below.
 - Raw model proposals reached 80 % precision and 68 % recall against the settled labels of the pilot, so every evaluation image needs the review.
 - Exceptions to the procedure are listed in `data/v3/answers/eval/NOTES.md`.
 
 ## Left to do, in this order
-1. **b26**, then `tools/truth3.py` writes the validation file. This unblocks steps 5 to 7.
+1. ~~**b26**, then `tools/truth3.py` writes the validation file.~~ Done 26 Dec 2026; steps 5 to 7 are unblocked.
 2. Third agent for **b09 and b10**, then review b11 to b25 and b36 to b39.
 3. **Label quality**: review the 24 blind images in `data/v3/review_blind` (no proposals shown) the same way into `data/v3/answers/blind/`, then
    `tools/blind_eval3.py score`. Targets: precision 98 %, recall 95 %, 90 % of boxes at IoU 0.75 or better, occupancy 98 %. If they are missed,

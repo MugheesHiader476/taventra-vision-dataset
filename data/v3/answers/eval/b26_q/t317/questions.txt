@@ -1,0 +1,9 @@
+1. Is there a separate, correctly boxed person at [10, 113, 166, 285]?  (1) keep as person | (2) reject
+2. Class of the object at [121, 899, 265, 960]?  (1) plate | (2) bowl
+3. Class of the object at [813, 723, 901, 819]?  (1) glass | (2) cup
+4. Class of the object at [495, 643, 559, 704]?  (1) glass | (2) cup
+5. Is there a separate, correctly boxed food_item at [800, 595, 905, 640]?  (1) reject | (2) keep as food_item
+6. Is there a separate, correctly boxed food_item at [625, 718, 770, 790]?  (1) keep as food_item | (2) reject
+7. Is there a separate, correctly boxed cutlery at [518, 585, 562, 627]?  (1) keep as cutlery | (2) reject
+8. State and seated people of the table at [175, 295, 236, 404]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P3", "P5", "P7"]} | (2) {"state": "occupied", "people": ["P10", "P3", "P7"]}
+9. View field 'occlusion'?  (1) high | (2) medium

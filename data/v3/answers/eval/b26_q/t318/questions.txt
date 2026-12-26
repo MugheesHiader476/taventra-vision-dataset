@@ -1,0 +1,11 @@
+1. Is there a separate, correctly boxed counter at [400, 385, 905, 530]?  (1) reject | (2) keep as counter
+2. Is there a separate, correctly boxed counter at [905, 462, 1280, 522]?  (1) reject | (2) keep as counter
+3. Is there a separate, correctly boxed food_item at [400, 458, 565, 520]?  (1) keep as food_item | (2) reject
+4. Is there a separate, correctly boxed glass at [104, 552, 134, 608]?  (1) keep as glass | (2) reject
+5. Is there a separate, correctly boxed glass at [1185, 522, 1232, 578]?  (1) keep as glass | (2) reject
+6. Is there a separate, correctly boxed bottle at [578, 308, 597, 352]?  (1) reject | (2) keep as bottle
+7. Is there a separate, correctly boxed bottle at [676, 318, 694, 375]?  (1) reject | (2) keep as bottle
+8. Is there a separate, correctly boxed counter at [350, 385, 1280, 560]?  (1) keep as counter | (2) reject
+9. Is there a separate, correctly boxed kitchen_equipment at [410, 383, 905, 445]?  (1) keep as kitchen_equipment | (2) reject
+10. Posture of the person at [267, 320, 367, 533]?  (1) walking | (2) standing
+11. Posture of the person at [195, 401, 253, 520]?  (1) unknown | (2) standing

@@ -1,0 +1,9 @@
+1. Which box fits the visible object better?  (1) [758, 841, 890, 1197] | (2) [758, 841, 959, 1197]
+2. Is there a separate, correctly boxed glass at [447, 946, 492, 984]?  (1) reject | (2) keep as glass
+3. Class of the object at [495, 693, 518, 719]?  (1) glass | (2) cup
+4. Is there a separate, correctly boxed glass at [446, 946, 493, 1010]?  (1) reject | (2) keep as glass
+5. Is there a separate, correctly boxed chair at [698, 718, 772, 1020]?  (1) keep as chair | (2) reject
+6. Is there a separate, correctly boxed chair at [722, 715, 758, 800]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [226, 984, 478, 1110]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed chair at [468, 1025, 728, 1280]?  (1) keep as chair | (2) reject
+9. View field 'occlusion'?  (1) medium | (2) high
