@@ -8,3 +8,5 @@
   b28K was influenced on v014; that image is relabelled by a fresh reviewer (b28Kr).
 - b07R: classes marked incomplete by the coordinator from the third agent's report (real object, both offered boxes unusable): t082 glass, t084 plate and bowl, t085 chair, t088 chair, t093 person.
 - Reviewer model test: against the settled labels of batch 7, Claude Sonnet (b07M) reached precision 0.954 and recall 0.908, Claude Opus (b07K) 0.990 and 0.976. Opus is used for all later reviews.
+- 27 Dec: b12 t151 shows a dollhouse model of a café. b12K labelled it, b12M marked it unusable, and the third agent (b12R) ruled it unusable, so it has no truth labels.
+- 26 to 27 Dec: the first attempt at b11R, b12M, b13K and b13M was stopped by the owner before any of them wrote a file; all four were started again from scratch on 27 Dec.

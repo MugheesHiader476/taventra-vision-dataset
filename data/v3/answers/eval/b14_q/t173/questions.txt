@@ -1,0 +1,9 @@
+1. Which box fits the visible object better?  (1) [1033, 468, 1164, 815] | (2) [1001, 467, 1164, 818]
+2. Is there a separate, correctly boxed person at [208, 480, 250, 565]?  (1) reject | (2) keep as person
+3. Is there a separate, correctly boxed person at [805, 468, 870, 560]?  (1) reject | (2) keep as person
+4. Is there a separate, correctly boxed person at [803, 468, 855, 520]?  (1) reject | (2) keep as person
+5. Is there a separate, correctly boxed person at [298, 465, 335, 545]?  (1) reject | (2) keep as person
+6. State and seated people of the table at [749, 565, 882, 830]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2", "P3", "P9", "P22"]} | (2) {"state": "occupied", "people": ["P2", "P3", "P9", "P21"]}
+7. State and seated people of the table at [306, 536, 510, 631]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P15", "P8", "P16"]} | (2) {"state": "occupied", "people": ["P10", "P11", "P15", "P8", "P16"]}
+8. Posture of the person at [116, 476, 169, 540]?  (1) unknown | (2) seated
+9. View field 'light'?  (1) normal | (2) mixed

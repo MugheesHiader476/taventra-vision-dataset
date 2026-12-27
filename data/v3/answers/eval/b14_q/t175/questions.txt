@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed dining_table at [437, 682, 577, 748]?  (1) keep as dining_table | (2) reject
+2. Is there a separate, correctly boxed chair at [1079, 512, 1145, 599]?  (1) keep as chair | (2) reject
+3. State and seated people of the table at [286, 710, 642, 955]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2", "P3", "P5"]} | (2) {"state": "occupied", "people": ["P2", "P3", "P5", "P7"]}
+4. Posture of the person at [55, 369, 125, 462]?  (1) unknown | (2) standing
+5. View field 'occlusion'?  (1) medium | (2) high

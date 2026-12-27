@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed food_container at [66, 378, 142, 424]?  (1) reject | (2) keep as food_container
+2. Is there a separate, correctly boxed counter at [55, 448, 485, 740]?  (1) reject | (2) keep as counter
+3. Is there a separate, correctly boxed counter at [55, 450, 485, 590]?  (1) reject | (2) keep as counter
+4. Is there a separate, correctly boxed food_container at [70, 305, 140, 348]?  (1) reject | (2) keep as food_container
+5. Is there a separate, correctly boxed food_container at [75, 343, 140, 382]?  (1) reject | (2) keep as food_container
+6. State and seated people of the table at [895, 507, 1006, 546]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2", "P6"]} | (2) {"state": "empty", "people": []}
+7. State and seated people of the table at [806, 478, 841, 501]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P5"]}
+8. State and seated people of the table at [758, 460, 783, 476]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P3"]} | (2) {"state": "unknown", "people": []}

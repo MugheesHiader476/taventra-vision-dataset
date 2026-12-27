@@ -1,0 +1,14 @@
+1. Is there a separate, correctly boxed plate at [722, 604, 782, 623]?  (1) keep as plate | (2) reject
+2. Is there a separate, correctly boxed plate at [476, 610, 545, 629]?  (1) reject | (2) keep as plate
+3. Is there a separate, correctly boxed plate at [729, 578, 777, 592]?  (1) reject | (2) keep as plate
+4. Is there a separate, correctly boxed plate at [714, 522, 754, 534]?  (1) reject | (2) keep as plate
+5. Is there a separate, correctly boxed plate at [516, 548, 565, 564]?  (1) reject | (2) keep as plate
+6. Is there a separate, correctly boxed plate at [163, 455, 209, 468]?  (1) keep as plate | (2) reject
+7. Is there a separate, correctly boxed plate at [502, 574, 559, 593]?  (1) keep as plate | (2) reject
+8. Is there a separate, correctly boxed plate at [526, 520, 579, 536]?  (1) keep as plate | (2) reject
+9. Is there a separate, correctly boxed plate at [725, 544, 766, 562]?  (1) keep as plate | (2) reject
+10. Is there a separate, correctly boxed chair at [275, 615, 410, 830]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [345, 550, 460, 735]?  (1) keep as chair | (2) reject
+12. Is there a separate, correctly boxed dining_table at [470, 282, 860, 325]?  (1) keep as dining_table | (2) reject
+13. Posture of the person at [474, 287, 530, 424]?  (1) walking | (2) standing
+14. View field 'light'?  (1) mixed | (2) low

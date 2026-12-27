@@ -1,0 +1,14 @@
+1. Is there a separate, correctly boxed dining_table at [358, 186, 492, 207]?  (1) reject | (2) keep as dining_table
+2. Which box fits the visible object better?  (1) [689, 185, 925, 221] | (2) [758, 188, 925, 218]
+3. Which box fits the visible object better?  (1) [387, 212, 512, 320] | (2) [386, 214, 512, 297]
+4. Which box fits the visible object better?  (1) [521, 200, 635, 280] | (2) [482, 200, 632, 280]
+5. Is there a separate, correctly boxed cutlery at [354, 546, 430, 590]?  (1) keep as cutlery | (2) reject
+6. Is there a separate, correctly boxed bowl at [775, 598, 838, 642]?  (1) keep as bowl | (2) reject
+7. Is there a separate, correctly boxed cutlery at [290, 557, 385, 568]?  (1) keep as cutlery | (2) reject
+8. Is there a separate, correctly boxed dining_table at [688, 198, 762, 228]?  (1) keep as dining_table | (2) reject
+9. Is there a separate, correctly boxed bowl at [652, 272, 682, 290]?  (1) reject | (2) keep as bowl
+10. Is there a separate, correctly boxed dining_table at [245, 200, 322, 292]?  (1) reject | (2) keep as dining_table
+11. Is there a separate, correctly boxed bowl at [765, 604, 802, 646]?  (1) keep as bowl | (2) reject
+12. Posture of the person at [311, 145, 340, 188]?  (1) standing | (2) unknown
+13. State and seated people of the table at [330, 271, 765, 433]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+14. View field 'light'?  (1) low | (2) normal
