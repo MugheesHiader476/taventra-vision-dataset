@@ -1,0 +1,7 @@
+1. Which box fits the visible object better?  (1) [450, 432, 512, 519] | (2) [462, 432, 510, 520]
+2. Which box fits the visible object better?  (1) [260, 620, 431, 655] | (2) [260, 622, 422, 684]
+3. Which box fits the visible object better?  (1) [229, 576, 318, 599] | (2) [229, 580, 288, 602]
+4. Which box fits the visible object better?  (1) [1195, 639, 1280, 798] | (2) [1138, 639, 1280, 798]
+5. State and seated people of the table at [260, 620, 431, 655]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+6. State and seated people of the table at [1010, 597, 1207, 631]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+7. View field 'light'?  (1) normal | (2) low

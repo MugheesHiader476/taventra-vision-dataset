@@ -1,0 +1,16 @@
+1. Is there a separate, correctly boxed person at [0, 466, 36, 556]?  (1) keep as person | (2) reject
+2. Is there a separate, correctly boxed person at [12, 467, 36, 489]?  (1) reject | (2) keep as person
+3. Which box fits the visible object better?  (1) [27, 486, 78, 560] | (2) [0, 482, 78, 560]
+4. Is there a separate, correctly boxed chair at [388, 585, 486, 750]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [240, 560, 315, 690]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed chair at [486, 615, 604, 800]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [675, 622, 773, 808]?  (1) reject | (2) keep as chair
+8. Is there a separate, correctly boxed chair at [815, 565, 878, 700]?  (1) reject | (2) keep as chair
+9. Posture of the person at [668, 469, 717, 502]?  (1) standing | (2) unknown
+10. Posture of the person at [711, 468, 739, 501]?  (1) unknown | (2) standing
+11. State and seated people of the table at [1024, 590, 1254, 664]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+12. State and seated people of the table at [188, 534, 304, 640]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+13. State and seated people of the table at [551, 552, 665, 598]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+14. State and seated people of the table at [480, 542, 592, 600]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+15. State and seated people of the table at [66, 522, 214, 600]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P14", "P8"]} | (2) {"state": "occupied", "people": ["P14", "P8"]}
+16. Posture of the person at [1148, 481, 1179, 515]?  (1) standing | (2) unknown

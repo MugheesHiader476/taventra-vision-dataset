@@ -1,0 +1,10 @@
+1. Which box fits the visible object better?  (1) [679, 18, 779, 189] | (2) [685, 22, 760, 130]
+2. Which box fits the visible object better?  (1) [930, 83, 992, 200] | (2) [859, 83, 1006, 281]
+3. Is there a separate, correctly boxed dining_table at [0, 850, 225, 959]?  (1) reject | (2) keep as dining_table
+4. Which box fits the visible object better?  (1) [0, 103, 130, 175] | (2) [0, 100, 135, 420]
+5. Is there a separate, correctly boxed glass at [40, 83, 66, 118]?  (1) keep as glass | (2) reject
+6. Is there a separate, correctly boxed cutlery at [1018, 820, 1046, 870]?  (1) keep as cutlery | (2) reject
+7. State and seated people of the table at [185, 753, 1277, 955]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P4", "P13"]} | (2) {"state": "occupied", "people": ["P1", "P4"]}
+8. State and seated people of the table at [774, 138, 865, 240]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P6", "P7"]}
+9. Posture of the person at [0, 828, 62, 898]?  (1) unknown | (2) seated
+10. View field 'occlusion'?  (1) high | (2) medium

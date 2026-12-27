@@ -1,0 +1,6 @@
+1. Is there a separate, correctly boxed person at [284, 557, 362, 700]?  (1) reject | (2) keep as person
+2. Is there a separate, correctly boxed person at [285, 559, 362, 690]?  (1) keep as person | (2) reject
+3. Is there a separate, correctly boxed dining_table at [1000, 735, 1110, 805]?  (1) reject | (2) keep as dining_table
+4. Is there a separate, correctly boxed dining_table at [1018, 762, 1110, 822]?  (1) reject | (2) keep as dining_table
+5. State and seated people of the table at [339, 756, 698, 828]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P9"]} | (2) {"state": "unknown", "people": []}
+6. View field 'height'?  (1) eye | (2) low

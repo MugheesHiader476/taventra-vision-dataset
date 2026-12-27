@@ -1,0 +1,6 @@
+1. Is there a separate, correctly boxed person at [190, 460, 225, 494]?  (1) keep as person | (2) reject
+2. Is there a separate, correctly boxed person at [189, 460, 236, 514]?  (1) keep as person | (2) reject
+3. Which box fits the visible object better?  (1) [20, 540, 125, 685] | (2) [22, 540, 168, 684]
+4. Posture of the person at [315, 431, 365, 483]?  (1) standing | (2) seated
+5. State and seated people of the table at [932, 566, 1066, 596]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+6. State and seated people of the table at [239, 564, 435, 657]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

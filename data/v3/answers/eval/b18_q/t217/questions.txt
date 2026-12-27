@@ -1,0 +1,19 @@
+1. Which box fits the visible object better?  (1) [400, 765, 465, 840] | (2) [401, 763, 487, 851]
+2. Which box fits the visible object better?  (1) [222, 558, 265, 680] | (2) [203, 602, 260, 683]
+3. Which box fits the visible object better?  (1) [234, 475, 270, 518] | (2) [234, 475, 270, 502]
+4. Is there a separate, correctly boxed chair at [759, 684, 801, 731]?  (1) keep as chair | (2) reject
+5. Class of the object at [934, 455, 968, 535]?  (1) chair | (2) person
+6. Which box fits the visible object better?  (1) [934, 455, 968, 535] | (2) [935, 485, 974, 534]
+7. Is there a separate, correctly boxed chair at [758, 668, 811, 720]?  (1) reject | (2) keep as chair
+8. Is there a separate, correctly boxed person at [1178, 685, 1252, 782]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [938, 458, 966, 532]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed dining_table at [568, 391, 608, 416]?  (1) keep as dining_table | (2) reject
+11. Is there a separate, correctly boxed dining_table at [593, 360, 630, 381]?  (1) reject | (2) keep as dining_table
+12. Is there a separate, correctly boxed dining_table at [808, 350, 843, 371]?  (1) keep as dining_table | (2) reject
+13. Is there a separate, correctly boxed dining_table at [200, 800, 282, 854]?  (1) keep as dining_table | (2) reject
+14. Is there a separate, correctly boxed counter at [1125, 410, 1253, 528]?  (1) keep as counter | (2) reject
+15. Posture of the person at [399, 705, 456, 790]?  (1) walking | (2) standing
+16. Posture of the person at [401, 763, 487, 851]?  (1) other | (2) standing
+17. Posture of the person at [264, 547, 316, 634]?  (1) standing | (2) walking
+18. Posture of the person at [452, 739, 514, 849]?  (1) standing | (2) walking
+19. View field 'occlusion'?  (1) high | (2) medium
