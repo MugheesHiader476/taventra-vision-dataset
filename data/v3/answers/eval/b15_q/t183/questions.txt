@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed chair at [589, 846, 700, 912]?  (1) reject | (2) keep as chair
+2. Is there a separate, correctly boxed chair at [589, 846, 716, 966]?  (1) reject | (2) keep as chair
+3. Is there a separate, correctly boxed chair at [254, 840, 328, 862]?  (1) keep as chair | (2) reject
+4. Which box fits the visible object better?  (1) [146, 947, 179, 1022] | (2) [138, 978, 167, 1012]
+5. Is there a separate, correctly boxed plate at [576, 902, 652, 921]?  (1) reject | (2) keep as plate
+6. Is there a separate, correctly boxed chair at [224, 978, 290, 1012]?  (1) keep as chair | (2) reject
+7. Is there a separate, correctly boxed chair at [318, 996, 472, 1018]?  (1) reject | (2) keep as chair
+8. State and seated people of the table at [186, 1007, 794, 1276]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

@@ -1,0 +1,21 @@
+1. Which box fits the visible object better?  (1) [1222, 400, 1250, 473] | (2) [1220, 400, 1256, 498]
+2. Which box fits the visible object better?  (1) [744, 552, 960, 576] | (2) [740, 533, 970, 578]
+3. Is there a separate, correctly boxed cleaning_equipment at [1024, 560, 1178, 914]?  (1) keep as cleaning_equipment | (2) reject
+4. Is there a separate, correctly boxed kitchen_equipment at [505, 410, 586, 515]?  (1) reject | (2) keep as kitchen_equipment
+5. Is there a separate, correctly boxed kitchen_equipment at [270, 535, 526, 660]?  (1) keep as kitchen_equipment | (2) reject
+6. Is there a separate, correctly boxed counter at [524, 512, 722, 595]?  (1) keep as counter | (2) reject
+7. Is there a separate, correctly boxed bottle at [441, 568, 473, 606]?  (1) reject | (2) keep as bottle
+8. Is there a separate, correctly boxed food_item at [442, 728, 480, 760]?  (1) reject | (2) keep as food_item
+9. Is there a separate, correctly boxed glass at [864, 534, 881, 558]?  (1) keep as glass | (2) reject
+10. Is there a separate, correctly boxed person at [940, 452, 982, 500]?  (1) keep as person | (2) reject
+11. Is there a separate, correctly boxed person at [1004, 414, 1032, 462]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed person at [1104, 430, 1136, 465]?  (1) keep as person | (2) reject
+13. Is there a separate, correctly boxed dining_table at [838, 532, 986, 555]?  (1) keep as dining_table | (2) reject
+14. Is there a separate, correctly boxed bench at [512, 615, 688, 642]?  (1) reject | (2) keep as bench
+15. Is there a separate, correctly boxed bench at [0, 938, 130, 960]?  (1) keep as bench | (2) reject
+16. Is there a separate, correctly boxed cleaning_equipment at [1025, 800, 1176, 912]?  (1) reject | (2) keep as cleaning_equipment
+17. State and seated people of the table at [740, 533, 970, 578]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P13", "P14", "P8", "P9", "P19"]} | (2) {"state": "occupied", "people": ["P13", "P14", "P8", "P9"]}
+18. State and seated people of the table at [595, 584, 896, 628]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+19. State and seated people of the table at [505, 626, 810, 750]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}
+20. View field 'crowding'?  (1) medium | (2) high
+21. View field 'occlusion'?  (1) medium | (2) high
