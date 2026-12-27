@@ -1,0 +1,4 @@
+1. Is there a separate, correctly boxed dining_table at [872, 569, 967, 602]?  (1) keep as dining_table | (2) reject
+2. Which box fits the visible object better?  (1) [874, 598, 946, 705] | (2) [878, 567, 945, 650]
+3. Is there a separate, correctly boxed chair at [1108, 553, 1162, 600]?  (1) reject | (2) keep as chair
+4. View field 'venue'?  (1) restaurant | (2) other

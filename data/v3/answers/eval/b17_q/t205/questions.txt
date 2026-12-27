@@ -1,0 +1,5 @@
+1. Which box fits the visible object better?  (1) [342, 466, 418, 525] | (2) [341, 442, 452, 517]
+2. Is there a separate, correctly boxed glass at [702, 862, 762, 918]?  (1) reject | (2) keep as glass
+3. Is there a separate, correctly boxed food_item at [579, 764, 622, 801]?  (1) keep as food_item | (2) reject
+4. Is there a separate, correctly boxed plate at [505, 697, 600, 727]?  (1) reject | (2) keep as plate
+5. Is there a separate, correctly boxed chair at [414, 443, 452, 478]?  (1) reject | (2) keep as chair

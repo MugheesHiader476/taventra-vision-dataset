@@ -1,0 +1,15 @@
+1. Which box fits the visible object better?  (1) [219, 636, 250, 706] | (2) [220, 655, 250, 706]
+2. Which box fits the visible object better?  (1) [378, 811, 492, 858] | (2) [388, 822, 424, 854]
+3. Which box fits the visible object better?  (1) [647, 755, 692, 782] | (2) [627, 756, 690, 784]
+4. Is there a separate, correctly boxed plate at [838, 834, 877, 863]?  (1) keep as plate | (2) reject
+5. Is there a separate, correctly boxed plate at [450, 920, 560, 964]?  (1) reject | (2) keep as plate
+6. Is there a separate, correctly boxed food_item at [455, 921, 535, 964]?  (1) keep as food_item | (2) reject
+7. Is there a separate, correctly boxed food_item at [285, 655, 446, 706]?  (1) keep as food_item | (2) reject
+8. Is there a separate, correctly boxed plate at [246, 674, 288, 694]?  (1) reject | (2) keep as plate
+9. Is there a separate, correctly boxed plate at [514, 676, 550, 698]?  (1) reject | (2) keep as plate
+10. Is there a separate, correctly boxed plate at [500, 637, 540, 655]?  (1) keep as plate | (2) reject
+11. Is there a separate, correctly boxed food_item at [545, 758, 598, 790]?  (1) reject | (2) keep as food_item
+12. Is there a separate, correctly boxed bowl at [688, 782, 735, 820]?  (1) keep as bowl | (2) reject
+13. Is there a separate, correctly boxed plate at [690, 762, 756, 782]?  (1) keep as plate | (2) reject
+14. Is there a separate, correctly boxed bowl at [837, 833, 880, 868]?  (1) reject | (2) keep as bowl
+15. Is there a separate, correctly boxed cutlery at [831, 800, 925, 826]?  (1) reject | (2) keep as cutlery

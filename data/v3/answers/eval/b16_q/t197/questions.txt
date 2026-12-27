@@ -1,0 +1,25 @@
+1. Which box fits the visible object better?  (1) [576, 455, 612, 604] | (2) [576, 487, 610, 604]
+2. Is there a separate, correctly boxed glass at [590, 453, 621, 598]?  (1) reject | (2) keep as glass
+3. Which box fits the visible object better?  (1) [551, 527, 580, 550] | (2) [534, 527, 581, 551]
+4. Which box fits the visible object better?  (1) [978, 526, 1063, 592] | (2) [978, 542, 1018, 593]
+5. Is there a separate, correctly boxed person at [912, 168, 955, 258]?  (1) reject | (2) keep as person
+6. Is there a separate, correctly boxed person at [0, 130, 25, 180]?  (1) reject | (2) keep as person
+7. Is there a separate, correctly boxed chair at [293, 322, 366, 370]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed chair at [568, 333, 634, 460]?  (1) reject | (2) keep as chair
+9. Is there a separate, correctly boxed chair at [620, 308, 660, 390]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed plate at [793, 532, 845, 556]?  (1) keep as plate | (2) reject
+11. Is there a separate, correctly boxed plate at [775, 497, 832, 532]?  (1) keep as plate | (2) reject
+12. Is there a separate, correctly boxed person at [1018, 222, 1052, 256]?  (1) reject | (2) keep as person
+13. Is there a separate, correctly boxed chair at [17, 134, 75, 215]?  (1) keep as chair | (2) reject
+14. Is there a separate, correctly boxed chair at [258, 193, 338, 285]?  (1) reject | (2) keep as chair
+15. Is there a separate, correctly boxed chair at [410, 175, 465, 262]?  (1) keep as chair | (2) reject
+16. Is there a separate, correctly boxed chair at [598, 320, 640, 460]?  (1) reject | (2) keep as chair
+17. Is there a separate, correctly boxed counter at [960, 183, 1170, 268]?  (1) reject | (2) keep as counter
+18. Is there a separate, correctly boxed dining_table at [1140, 340, 1200, 410]?  (1) reject | (2) keep as dining_table
+19. Is there a separate, correctly boxed cup at [1171, 337, 1195, 357]?  (1) keep as cup | (2) reject
+20. Is there a separate, correctly boxed plate at [799, 525, 850, 547]?  (1) keep as plate | (2) reject
+21. Is there a separate, correctly boxed bowl at [787, 494, 830, 519]?  (1) keep as bowl | (2) reject
+22. Is there a separate, correctly boxed plate at [788, 505, 845, 528]?  (1) keep as plate | (2) reject
+23. Posture of the person at [1194, 173, 1230, 240]?  (1) unknown | (2) standing
+24. Posture of the person at [1138, 173, 1182, 262]?  (1) standing | (2) unknown
+25. View field 'occlusion'?  (1) high | (2) medium

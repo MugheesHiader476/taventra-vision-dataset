@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed glass at [843, 811, 903, 852]?  (1) keep as glass | (2) reject
+2. Is there a separate, correctly boxed cutlery at [749, 781, 785, 790]?  (1) reject | (2) keep as cutlery
+3. State and seated people of the table at [169, 374, 383, 434]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+4. State and seated people of the table at [99, 315, 271, 350]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+5. State and seated people of the table at [237, 290, 428, 318]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

@@ -1,0 +1,20 @@
+1. Is there a separate, correctly boxed chair at [55, 545, 107, 606]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed chair at [173, 527, 214, 606]?  (1) reject | (2) keep as chair
+3. Is there a separate, correctly boxed chair at [243, 520, 280, 560]?  (1) keep as chair | (2) reject
+4. Is there a separate, correctly boxed chair at [342, 512, 378, 606]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed chair at [297, 523, 335, 600]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed chair at [218, 555, 252, 610]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed chair at [430, 548, 472, 830]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed chair at [495, 530, 528, 556]?  (1) reject | (2) keep as chair
+9. Is there a separate, correctly boxed chair at [712, 612, 776, 655]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed chair at [1035, 528, 1070, 582]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [905, 537, 946, 610]?  (1) keep as chair | (2) reject
+12. Is there a separate, correctly boxed chair at [944, 552, 980, 652]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed chair at [1148, 552, 1192, 620]?  (1) keep as chair | (2) reject
+14. Is there a separate, correctly boxed chair at [948, 520, 988, 550]?  (1) reject | (2) keep as chair
+15. Is there a separate, correctly boxed cutlery at [1137, 710, 1215, 724]?  (1) reject | (2) keep as cutlery
+16. Is there a separate, correctly boxed cutlery at [1160, 702, 1220, 712]?  (1) reject | (2) keep as cutlery
+17. Is there a separate, correctly boxed cutlery at [1050, 662, 1085, 671]?  (1) keep as cutlery | (2) reject
+18. Is there a separate, correctly boxed chair at [431, 548, 470, 694]?  (1) reject | (2) keep as chair
+19. Is there a separate, correctly boxed chair at [873, 605, 942, 655]?  (1) keep as chair | (2) reject
+20. View field 'venue'?  (1) bar | (2) restaurant

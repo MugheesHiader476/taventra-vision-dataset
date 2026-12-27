@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed tray at [540, 322, 612, 348]?  (1) reject | (2) keep as tray
+2. Which box fits the visible object better?  (1) [1205, 430, 1280, 611] | (2) [1205, 457, 1274, 611]
+3. Which box fits the visible object better?  (1) [405, 483, 506, 730] | (2) [431, 483, 506, 569]
+4. Class of the object at [880, 727, 934, 767]?  (1) cup | (2) bowl
+5. Class of the object at [1077, 778, 1137, 820]?  (1) cup | (2) bowl
+6. Is there a separate, correctly boxed tray at [540, 322, 612, 348]?  (1) reject | (2) keep as tray
+7. State and seated people of the table at [283, 688, 1279, 955]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P12", "P15", "P18", "P2", "P3"]} | (2) {"state": "occupied", "people": ["P1", "P12", "P15", "P2", "P3"]}
+8. State and seated people of the table at [55, 315, 215, 380]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P8"]}

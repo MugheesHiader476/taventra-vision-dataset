@@ -1,0 +1,15 @@
+1. Is there a separate, correctly boxed cutlery at [683, 840, 722, 870]?  (1) reject | (2) keep as cutlery
+2. Class of the object at [373, 724, 502, 764]?  (1) tray | (2) plate
+3. Is there a separate, correctly boxed chair at [235, 590, 290, 700]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed plate at [540, 925, 640, 960]?  (1) reject | (2) keep as plate
+5. Is there a separate, correctly boxed cup at [290, 677, 312, 705]?  (1) reject | (2) keep as cup
+6. Is there a separate, correctly boxed glass at [380, 760, 400, 800]?  (1) keep as glass | (2) reject
+7. Is there a separate, correctly boxed cutlery at [360, 850, 420, 862]?  (1) keep as cutlery | (2) reject
+8. Is there a separate, correctly boxed cutlery at [630, 817, 680, 825]?  (1) keep as cutlery | (2) reject
+9. Is there a separate, correctly boxed person at [655, 386, 745, 550]?  (1) keep as person | (2) reject
+10. Is there a separate, correctly boxed person at [270, 410, 330, 510]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed person at [470, 480, 530, 590]?  (1) keep as person | (2) reject
+12. Is there a separate, correctly boxed person at [640, 440, 668, 480]?  (1) keep as person | (2) reject
+13. Is there a separate, correctly boxed food_item at [497, 705, 540, 725]?  (1) keep as food_item | (2) reject
+14. State and seated people of the table at [140, 540, 268, 612]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P12", "P19"]} | (2) {"state": "occupied", "people": ["P12"]}
+15. View field 'venue'?  (1) restaurant | (2) banquet

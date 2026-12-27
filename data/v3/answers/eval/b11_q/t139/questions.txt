@@ -1,0 +1,10 @@
+1. Is there a separate, correctly boxed chair at [366, 618, 446, 724]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed chair at [366, 618, 448, 790]?  (1) keep as chair | (2) reject
+3. Class of the object at [736, 583, 1012, 896]?  (1) sofa | (2) chair
+4. Is there a separate, correctly boxed dining_table at [98, 526, 222, 748]?  (1) keep as dining_table | (2) reject
+5. Is there a separate, correctly boxed chair at [480, 660, 528, 702]?  (1) keep as chair | (2) reject
+6. Is there a separate, correctly boxed chair at [302, 668, 348, 730]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed chair at [1140, 622, 1205, 765]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed chair at [300, 668, 360, 796]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed dining_table at [98, 528, 226, 548]?  (1) keep as dining_table | (2) reject
+10. View field 'occlusion'?  (1) high | (2) medium

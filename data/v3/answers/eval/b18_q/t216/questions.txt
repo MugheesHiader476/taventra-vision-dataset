@@ -1,0 +1,3 @@
+1. Is there a separate, correctly boxed chair at [1041, 575, 1066, 625]?  (1) keep as chair | (2) reject
+2. Posture of the person at [432, 424, 463, 504]?  (1) standing | (2) walking
+3. Posture of the person at [340, 429, 362, 478]?  (1) standing | (2) walking

@@ -1,0 +1,7 @@
+1. Is there a separate, correctly boxed chair at [168, 648, 277, 684]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed chair at [167, 648, 231, 684]?  (1) reject | (2) keep as chair
+3. Is there a separate, correctly boxed person at [0, 575, 38, 690]?  (1) keep as person | (2) reject
+4. Is there a separate, correctly boxed chair at [858, 585, 912, 648]?  (1) keep as chair | (2) reject
+5. State and seated people of the table at [756, 636, 1062, 849]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P5", "P7"]} | (2) {"state": "occupied", "people": ["P2", "P5", "P7", "P8"]}
+6. State and seated people of the table at [814, 588, 849, 648]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2"]} | (2) {"state": "unknown", "people": []}
+7. View field 'light'?  (1) low | (2) backlit

@@ -1,0 +1,1 @@
+1. State and seated people of the table at [326, 748, 1277, 955]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P15", "P2", "P8"]} | (2) {"state": "occupied", "people": ["P1", "P2", "P8"]}

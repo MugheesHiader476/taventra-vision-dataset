@@ -1,0 +1,17 @@
+1. Which box fits the visible object better?  (1) [174, 572, 232, 682] | (2) [174, 572, 335, 680]
+2. Class of the object at [823, 528, 1030, 643]?  (1) counter | (2) dining_table
+3. Is there a separate, correctly boxed dining_table at [304, 572, 334, 606]?  (1) reject | (2) keep as dining_table
+4. Is there a separate, correctly boxed chair at [811, 537, 832, 584]?  (1) reject | (2) keep as chair
+5. Is there a separate, correctly boxed food_container at [317, 616, 376, 642]?  (1) keep as food_container | (2) reject
+6. Is there a separate, correctly boxed food_container at [517, 622, 585, 649]?  (1) keep as food_container | (2) reject
+7. Is there a separate, correctly boxed person at [65, 500, 105, 585]?  (1) keep as person | (2) reject
+8. Is there a separate, correctly boxed person at [1196, 482, 1228, 528]?  (1) keep as person | (2) reject
+9. Is there a separate, correctly boxed person at [1230, 482, 1280, 550]?  (1) reject | (2) keep as person
+10. Is there a separate, correctly boxed person at [841, 491, 870, 532]?  (1) reject | (2) keep as person
+11. Is there a separate, correctly boxed person at [874, 491, 899, 532]?  (1) reject | (2) keep as person
+12. Is there a separate, correctly boxed person at [903, 489, 933, 524]?  (1) reject | (2) keep as person
+13. Is there a separate, correctly boxed bottle at [658, 661, 760, 707]?  (1) reject | (2) keep as bottle
+14. Is there a separate, correctly boxed bottle at [590, 688, 712, 728]?  (1) reject | (2) keep as bottle
+15. Is there a separate, correctly boxed bottle at [815, 725, 858, 772]?  (1) keep as bottle | (2) reject
+16. State and seated people of the table at [640, 557, 717, 660]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P12", "P2", "P14"]} | (2) {"state": "occupied", "people": ["P12", "P2"]}
+17. State and seated people of the table at [1156, 525, 1226, 553]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P13", "P16", "P17"]} | (2) {"state": "unknown", "people": []}

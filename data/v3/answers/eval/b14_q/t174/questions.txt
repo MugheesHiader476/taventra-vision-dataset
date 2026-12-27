@@ -1,0 +1,14 @@
+1. Which box fits the visible object better?  (1) [950, 760, 1079, 857] | (2) [988, 760, 1079, 857]
+2. Class of the object at [489, 812, 602, 847]?  (1) tray | (2) dining_table
+3. Is there a separate, correctly boxed chair at [1127, 819, 1173, 844]?  (1) reject | (2) keep as chair
+4. Which box fits the visible object better?  (1) [538, 866, 618, 960] | (2) [495, 858, 616, 960]
+5. Is there a separate, correctly boxed cup at [649, 872, 666, 903]?  (1) keep as cup | (2) reject
+6. Is there a separate, correctly boxed food_item at [685, 810, 705, 824]?  (1) keep as food_item | (2) reject
+7. Is there a separate, correctly boxed person at [355, 680, 395, 770]?  (1) reject | (2) keep as person
+8. Is there a separate, correctly boxed tray at [480, 855, 580, 885]?  (1) reject | (2) keep as tray
+9. Is there a separate, correctly boxed food_item at [495, 818, 598, 843]?  (1) reject | (2) keep as food_item
+10. Is there a separate, correctly boxed person at [950, 753, 985, 815]?  (1) keep as person | (2) reject
+11. Is there a separate, correctly boxed person at [1110, 745, 1145, 800]?  (1) keep as person | (2) reject
+12. State and seated people of the table at [904, 796, 949, 815]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P22"]}
+13. State and seated people of the table at [619, 784, 716, 806]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P8"]}
+14. State and seated people of the table at [823, 777, 878, 798]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P9", "P21"]}

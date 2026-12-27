@@ -1,0 +1,13 @@
+1. Which box fits the visible object better?  (1) [1123, 441, 1176, 505] | (2) [1123, 441, 1167, 487]
+2. Which box fits the visible object better?  (1) [604, 354, 712, 692] | (2) [604, 354, 710, 629]
+3. Which box fits the visible object better?  (1) [212, 626, 546, 669] | (2) [210, 614, 548, 672]
+4. Which box fits the visible object better?  (1) [770, 586, 1085, 665] | (2) [770, 586, 1087, 633]
+5. Is there a separate, correctly boxed glass at [376, 573, 410, 644]?  (1) keep as glass | (2) reject
+6. Is there a separate, correctly boxed glass at [308, 573, 334, 632]?  (1) keep as glass | (2) reject
+7. Is there a separate, correctly boxed cutlery at [430, 744, 484, 766]?  (1) reject | (2) keep as cutlery
+8. Is there a separate, correctly boxed person at [1165, 490, 1212, 545]?  (1) reject | (2) keep as person
+9. Is there a separate, correctly boxed glass at [375, 572, 402, 615]?  (1) reject | (2) keep as glass
+10. Posture of the person at [284, 476, 345, 568]?  (1) seated | (2) unknown
+11. State and seated people of the table at [865, 648, 1206, 848]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P5"]} | (2) {"state": "occupied", "people": ["P2", "P5"]}
+12. State and seated people of the table at [218, 553, 296, 572]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P9"]}
+13. State and seated people of the table at [770, 586, 1087, 633]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "occupied", "people": ["P2"]}

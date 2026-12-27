@@ -1,0 +1,10 @@
+1. Which box fits the visible object better?  (1) [311, 464, 548, 561] | (2) [311, 464, 548, 640]
+2. Which box fits the visible object better?  (1) [590, 580, 740, 703] | (2) [590, 580, 812, 703]
+3. Which box fits the visible object better?  (1) [411, 427, 471, 471] | (2) [400, 427, 471, 535]
+4. Which box fits the visible object better?  (1) [943, 389, 995, 497] | (2) [913, 389, 995, 497]
+5. Which box fits the visible object better?  (1) [850, 531, 1010, 715] | (2) [885, 531, 1010, 715]
+6. Is there a separate, correctly boxed chair at [702, 456, 813, 616]?  (1) reject | (2) keep as chair
+7. Which box fits the visible object better?  (1) [886, 458, 968, 514] | (2) [848, 458, 968, 615]
+8. Is there a separate, correctly boxed chair at [728, 457, 812, 505]?  (1) keep as chair | (2) reject
+9. Is there a separate, correctly boxed chair at [688, 402, 777, 510]?  (1) reject | (2) keep as chair
+10. Is there a separate, correctly boxed chair at [745, 403, 785, 443]?  (1) keep as chair | (2) reject

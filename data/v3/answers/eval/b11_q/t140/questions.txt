@@ -1,0 +1,15 @@
+1. Which box fits the visible object better?  (1) [356, 574, 448, 654] | (2) [165, 572, 445, 650]
+2. Is there a separate, correctly boxed booth at [1022, 578, 1142, 713]?  (1) keep as booth | (2) reject
+3. Is there a separate, correctly boxed booth at [794, 596, 837, 677]?  (1) keep as booth | (2) reject
+4. Which box fits the visible object better?  (1) [840, 905, 865, 948] | (2) [832, 904, 866, 955]
+5. Is there a separate, correctly boxed bottle at [148, 728, 187, 770]?  (1) reject | (2) keep as bottle
+6. Is there a separate, correctly boxed bottle at [640, 806, 682, 862]?  (1) reject | (2) keep as bottle
+7. Is there a separate, correctly boxed dining_table at [598, 605, 800, 682]?  (1) reject | (2) keep as dining_table
+8. Is there a separate, correctly boxed booth at [90, 625, 470, 770]?  (1) reject | (2) keep as booth
+9. Is there a separate, correctly boxed booth at [470, 640, 860, 850]?  (1) reject | (2) keep as booth
+10. Is there a separate, correctly boxed booth at [900, 700, 1187, 960]?  (1) reject | (2) keep as booth
+11. Is there a separate, correctly boxed cutlery at [165, 800, 208, 817]?  (1) reject | (2) keep as cutlery
+12. Is there a separate, correctly boxed cutlery at [54, 774, 110, 795]?  (1) keep as cutlery | (2) reject
+13. Is there a separate, correctly boxed dining_table at [590, 625, 690, 668]?  (1) keep as dining_table | (2) reject
+14. Is there a separate, correctly boxed dining_table at [0, 645, 90, 672]?  (1) reject | (2) keep as dining_table
+15. Posture of the person at [512, 532, 550, 566]?  (1) seated | (2) unknown

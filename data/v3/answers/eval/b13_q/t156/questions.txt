@@ -1,0 +1,4 @@
+1. Which box fits the visible object better?  (1) [97, 525, 256, 702] | (2) [97, 525, 216, 700]
+2. Is there a separate, correctly boxed chair at [990, 783, 1036, 851]?  (1) reject | (2) keep as chair
+3. Is there a separate, correctly boxed chair at [134, 452, 190, 560]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [150, 468, 270, 560]?  (1) keep as chair | (2) reject

@@ -1,0 +1,11 @@
+1. Is there a separate, correctly boxed person at [712, 385, 757, 443]?  (1) reject | (2) keep as person
+2. Is there a separate, correctly boxed person at [590, 368, 644, 451]?  (1) reject | (2) keep as person
+3. Which box fits the visible object better?  (1) [445, 481, 529, 570] | (2) [445, 481, 529, 542]
+4. Is there a separate, correctly boxed person at [784, 388, 812, 416]?  (1) keep as person | (2) reject
+5. Is there a separate, correctly boxed chair at [690, 540, 717, 612]?  (1) reject | (2) keep as chair
+6. Is there a separate, correctly boxed chair at [772, 565, 838, 640]?  (1) keep as chair | (2) reject
+7. Posture of the person at [297, 377, 329, 420]?  (1) standing | (2) unknown
+8. State and seated people of the table at [121, 472, 242, 503]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P4", "P13"]} | (2) {"state": "occupied", "people": ["P4", "P5", "P13"]}
+9. Posture of the person at [971, 426, 1003, 484]?  (1) unknown | (2) seated
+10. State and seated people of the table at [215, 490, 387, 640]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2", "P3", "P5"]} | (2) {"state": "occupied", "people": ["P2", "P3"]}
+11. View field 'light'?  (1) normal | (2) mixed

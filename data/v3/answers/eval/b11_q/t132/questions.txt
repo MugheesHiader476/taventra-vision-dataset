@@ -1,0 +1,5 @@
+1. Which box fits the visible object better?  (1) [656, 598, 936, 730] | (2) [845, 628, 1200, 960]
+2. Is there a separate, correctly boxed counter at [1108, 646, 1197, 685]?  (1) keep as counter | (2) reject
+3. Is there a separate, correctly boxed counter at [884, 684, 1280, 960]?  (1) keep as counter | (2) reject
+4. Is there a separate, correctly boxed counter at [655, 598, 850, 728]?  (1) keep as counter | (2) reject
+5. Posture of the person at [702, 564, 745, 602]?  (1) standing | (2) unknown

@@ -1,0 +1,9 @@
+1. Is there a separate, correctly boxed dining_table at [473, 520, 674, 757]?  (1) reject | (2) keep as dining_table
+2. Is there a separate, correctly boxed dining_table at [474, 521, 634, 550]?  (1) keep as dining_table | (2) reject
+3. Is there a separate, correctly boxed chair at [457, 451, 537, 538]?  (1) reject | (2) keep as chair
+4. Which box fits the visible object better?  (1) [880, 419, 1035, 951] | (2) [880, 419, 1102, 951]
+5. Is there a separate, correctly boxed chair at [458, 451, 536, 614]?  (1) reject | (2) keep as chair
+6. Which box fits the visible object better?  (1) [992, 600, 1262, 960] | (2) [992, 515, 1280, 955]
+7. Is there a separate, correctly boxed bowl at [1068, 465, 1103, 490]?  (1) reject | (2) keep as bowl
+8. Is there a separate, correctly boxed counter at [1158, 515, 1280, 612]?  (1) reject | (2) keep as counter
+9. View field 'venue'?  (1) restaurant | (2) cafe

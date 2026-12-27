@@ -1,0 +1,24 @@
+1. Is there a separate, correctly boxed person at [271, 491, 296, 549]?  (1) keep as person | (2) reject
+2. Is there a separate, correctly boxed person at [56, 476, 124, 532]?  (1) reject | (2) keep as person
+3. Which box fits the visible object better?  (1) [878, 456, 1008, 590] | (2) [878, 456, 976, 582]
+4. Is there a separate, correctly boxed person at [604, 414, 645, 470]?  (1) reject | (2) keep as person
+5. Is there a separate, correctly boxed person at [57, 477, 114, 526]?  (1) reject | (2) keep as person
+6. Which box fits the visible object better?  (1) [1163, 558, 1228, 618] | (2) [1167, 561, 1225, 601]
+7. Is there a separate, correctly boxed dining_table at [948, 525, 1032, 665]?  (1) reject | (2) keep as dining_table
+8. Is there a separate, correctly boxed chair at [203, 555, 255, 583]?  (1) keep as chair | (2) reject
+9. Which box fits the visible object better?  (1) [522, 528, 592, 562] | (2) [520, 528, 606, 705]
+10. Which box fits the visible object better?  (1) [1128, 507, 1210, 560] | (2) [1128, 507, 1210, 528]
+11. Is there a separate, correctly boxed cup at [165, 576, 182, 602]?  (1) reject | (2) keep as cup
+12. Class of the object at [996, 531, 1009, 554]?  (1) cup | (2) glass
+13. Is there a separate, correctly boxed dining_table at [628, 532, 684, 650]?  (1) reject | (2) keep as dining_table
+14. Is there a separate, correctly boxed chair at [670, 510, 696, 650]?  (1) keep as chair | (2) reject
+15. Is there a separate, correctly boxed cup at [179, 576, 196, 602]?  (1) keep as cup | (2) reject
+16. Is there a separate, correctly boxed cup at [193, 576, 210, 602]?  (1) reject | (2) keep as cup
+17. Is there a separate, correctly boxed cup at [207, 576, 224, 602]?  (1) reject | (2) keep as cup
+18. Is there a separate, correctly boxed cup at [221, 576, 238, 602]?  (1) reject | (2) keep as cup
+19. Is there a separate, correctly boxed cup at [234, 576, 251, 602]?  (1) reject | (2) keep as cup
+20. Is there a separate, correctly boxed dining_table at [620, 530, 690, 568]?  (1) reject | (2) keep as dining_table
+21. Is there a separate, correctly boxed chair at [652, 510, 690, 650]?  (1) reject | (2) keep as chair
+22. Is there a separate, correctly boxed dining_table at [958, 546, 1030, 600]?  (1) keep as dining_table | (2) reject
+23. State and seated people of the table at [136, 524, 241, 559]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P2", "P15"]} | (2) {"state": "occupied", "people": ["P2", "P8", "P15"]}
+24. Posture of the person at [237, 464, 272, 511]?  (1) unknown | (2) seated

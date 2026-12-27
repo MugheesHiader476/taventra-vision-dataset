@@ -1,0 +1,5 @@
+1. Which box fits the visible object better?  (1) [0, 440, 108, 851] | (2) [0, 538, 56, 851]
+2. Is there a separate, correctly boxed glass at [658, 495, 699, 533]?  (1) reject | (2) keep as glass
+3. State and seated people of the table at [526, 485, 1058, 849]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P1", "P10", "P3", "P5", "P6"]} | (2) {"state": "occupied", "people": ["P1", "P2", "P3", "P5", "P6"]}
+4. State and seated people of the table at [288, 359, 687, 474]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10", "P4", "P8"]} | (2) {"state": "occupied", "people": ["P4", "P8"]}
+5. View field 'light'?  (1) normal | (2) mixed

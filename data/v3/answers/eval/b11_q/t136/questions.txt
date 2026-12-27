@@ -1,0 +1,4 @@
+1. Is there a separate, correctly boxed chair at [140, 255, 184, 358]?  (1) keep as chair | (2) reject
+2. Is there a separate, correctly boxed dining_table at [123, 262, 178, 330]?  (1) reject | (2) keep as dining_table
+3. Is there a separate, correctly boxed chair at [140, 300, 190, 368]?  (1) reject | (2) keep as chair
+4. Posture of the person at [0, 101, 40, 166]?  (1) standing | (2) walking
