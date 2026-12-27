@@ -1,0 +1,13 @@
+1. Which box fits the visible object better?  (1) [425, 722, 496, 844] | (2) [430, 722, 496, 812]
+2. Is there a separate, correctly boxed person at [327, 693, 407, 803]?  (1) keep as person | (2) reject
+3. Is there a separate, correctly boxed person at [327, 693, 382, 784]?  (1) reject | (2) keep as person
+4. Which box fits the visible object better?  (1) [558, 862, 752, 960] | (2) [561, 862, 853, 959]
+5. Is there a separate, correctly boxed plate at [722, 886, 751, 899]?  (1) keep as plate | (2) reject
+6. Is there a separate, correctly boxed food_item at [266, 668, 283, 680]?  (1) keep as food_item | (2) reject
+7. Is there a separate, correctly boxed chair at [757, 770, 800, 812]?  (1) keep as chair | (2) reject
+8. Is there a separate, correctly boxed bowl at [536, 668, 573, 694]?  (1) reject | (2) keep as bowl
+9. Is there a separate, correctly boxed plate at [1120, 832, 1150, 848]?  (1) reject | (2) keep as plate
+10. Is there a separate, correctly boxed bottle at [110, 606, 126, 643]?  (1) reject | (2) keep as bottle
+11. Is there a separate, correctly boxed bowl at [542, 678, 571, 694]?  (1) keep as bowl | (2) reject
+12. State and seated people of the table at [387, 726, 535, 862]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P14", "P8"]} | (2) {"state": "occupied", "people": ["P13", "P8"]}
+13. State and seated people of the table at [228, 810, 364, 924]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}

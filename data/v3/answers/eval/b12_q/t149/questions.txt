@@ -1,0 +1,17 @@
+1. Which box fits the visible object better?  (1) [55, 560, 276, 823] | (2) [60, 560, 215, 790]
+2. Is there a separate, correctly boxed person at [768, 530, 808, 630]?  (1) keep as person | (2) reject
+3. Is there a separate, correctly boxed person at [769, 499, 792, 540]?  (1) keep as person | (2) reject
+4. Is there a separate, correctly boxed dining_table at [1123, 628, 1230, 800]?  (1) keep as dining_table | (2) reject
+5. Which box fits the visible object better?  (1) [140, 700, 280, 900] | (2) [58, 703, 278, 1036]
+6. Is there a separate, correctly boxed plate at [851, 874, 931, 915]?  (1) keep as plate | (2) reject
+7. Class of the object at [807, 830, 847, 877]?  (1) bottle | (2) cup
+8. Is there a separate, correctly boxed tray at [1122, 628, 1205, 650]?  (1) keep as tray | (2) reject
+9. Is there a separate, correctly boxed chair at [343, 618, 388, 660]?  (1) keep as chair | (2) reject
+10. Is there a separate, correctly boxed chair at [52, 695, 165, 840]?  (1) keep as chair | (2) reject
+11. Is there a separate, correctly boxed glass at [262, 655, 277, 688]?  (1) keep as glass | (2) reject
+12. Is there a separate, correctly boxed glass at [277, 655, 291, 688]?  (1) reject | (2) keep as glass
+13. Is there a separate, correctly boxed chair at [55, 860, 300, 1039]?  (1) keep as chair | (2) reject
+14. Is there a separate, correctly boxed cup at [270, 660, 288, 684]?  (1) reject | (2) keep as cup
+15. Is there a separate, correctly boxed cup at [872, 853, 928, 888]?  (1) keep as cup | (2) reject
+16. Posture of the person at [913, 491, 974, 562]?  (1) standing | (2) unknown
+17. State and seated people of the table at [49, 741, 157, 896]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

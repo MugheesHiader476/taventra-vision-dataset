@@ -1,0 +1,8 @@
+1. Is there a separate, correctly boxed person at [348, 633, 377, 668]?  (1) keep as person | (2) reject
+2. Which box fits the visible object better?  (1) [786, 657, 835, 779] | (2) [786, 657, 835, 816]
+3. Is there a separate, correctly boxed chair at [606, 658, 660, 714]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed chair at [198, 688, 262, 760]?  (1) keep as chair | (2) reject
+5. Is there a separate, correctly boxed person at [376, 628, 398, 648]?  (1) keep as person | (2) reject
+6. Posture of the person at [689, 556, 794, 797]?  (1) walking | (2) standing
+7. Posture of the person at [457, 602, 481, 629]?  (1) unknown | (2) standing
+8. State and seated people of the table at [300, 666, 412, 699]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P9", "P12", "P4"]} | (2) {"state": "occupied", "people": ["P9", "P4", "P13"]}

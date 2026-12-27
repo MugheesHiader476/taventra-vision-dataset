@@ -1,0 +1,12 @@
+1. Is there a separate, correctly boxed bowl at [17, 736, 108, 776]?  (1) reject | (2) keep as bowl
+2. Is there a separate, correctly boxed bowl at [244, 821, 310, 882]?  (1) reject | (2) keep as bowl
+3. Is there a separate, correctly boxed bowl at [405, 488, 456, 515]?  (1) reject | (2) keep as bowl
+4. Is there a separate, correctly boxed bowl at [791, 799, 889, 857]?  (1) reject | (2) keep as bowl
+5. Is there a separate, correctly boxed bowl at [350, 495, 397, 515]?  (1) keep as bowl | (2) reject
+6. Is there a separate, correctly boxed cutlery at [795, 820, 846, 838]?  (1) keep as cutlery | (2) reject
+7. Is there a separate, correctly boxed cutlery at [168, 750, 242, 768]?  (1) keep as cutlery | (2) reject
+8. Is there a separate, correctly boxed counter at [398, 268, 838, 400]?  (1) keep as counter | (2) reject
+9. Is there a separate, correctly boxed dining_table at [990, 330, 1280, 560]?  (1) keep as dining_table | (2) reject
+10. Is there a separate, correctly boxed counter at [718, 283, 838, 402]?  (1) reject | (2) keep as counter
+11. State and seated people of the table at [1, 482, 502, 578]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P6", "P8", "P29", "P23"]} | (2) {"state": "occupied", "people": ["P15", "P17", "P6", "P8", "P29", "P23"]}
+12. Posture of the person at [1058, 224, 1136, 351]?  (1) walking | (2) unknown

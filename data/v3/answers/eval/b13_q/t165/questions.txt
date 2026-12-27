@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed bottle at [1058, 312, 1076, 375]?  (1) reject | (2) keep as bottle
+2. Is there a separate, correctly boxed plate at [1100, 592, 1182, 618]?  (1) keep as plate | (2) reject
+3. Is there a separate, correctly boxed chair at [388, 408, 414, 450]?  (1) reject | (2) keep as chair
+4. Is there a separate, correctly boxed plate at [545, 522, 598, 544]?  (1) reject | (2) keep as plate
+5. State and seated people of the table at [782, 412, 880, 460]? (people are P-numbers)  (1) {"state": "unknown", "people": []} | (2) {"state": "empty", "people": []}

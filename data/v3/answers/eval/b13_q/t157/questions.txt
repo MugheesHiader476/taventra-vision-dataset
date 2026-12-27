@@ -1,0 +1,15 @@
+1. Which box fits the visible object better?  (1) [518, 323, 600, 447] | (2) [500, 322, 600, 478]
+2. Which box fits the visible object better?  (1) [372, 363, 427, 417] | (2) [374, 344, 446, 420]
+3. Which box fits the visible object better?  (1) [93, 301, 238, 700] | (2) [93, 301, 238, 572]
+4. Is there a separate, correctly boxed person at [1187, 357, 1242, 412]?  (1) keep as person | (2) reject
+5. Is there a separate, correctly boxed dining_table at [894, 436, 1273, 580]?  (1) reject | (2) keep as dining_table
+6. Is there a separate, correctly boxed dining_table at [892, 437, 986, 580]?  (1) keep as dining_table | (2) reject
+7. Is there a separate, correctly boxed dining_table at [1124, 421, 1278, 664]?  (1) reject | (2) keep as dining_table
+8. Is there a separate, correctly boxed chair at [734, 409, 875, 686]?  (1) keep as chair | (2) reject
+9. Which box fits the visible object better?  (1) [298, 417, 341, 585] | (2) [258, 416, 303, 600]
+10. Is there a separate, correctly boxed chair at [259, 416, 303, 592]?  (1) keep as chair | (2) reject
+11. Is there a separate, correctly boxed person at [1040, 389, 1066, 432]?  (1) reject | (2) keep as person
+12. Is there a separate, correctly boxed chair at [298, 418, 340, 590]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed person at [1030, 388, 1066, 505]?  (1) reject | (2) keep as person
+14. State and seated people of the table at [258, 438, 372, 618]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P10"]} | (2) {"state": "empty", "people": []}
+15. View field 'occlusion'?  (1) medium | (2) high

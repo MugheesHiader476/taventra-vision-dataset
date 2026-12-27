@@ -1,0 +1,14 @@
+1. Is there a separate, correctly boxed person at [1222, 613, 1280, 716]?  (1) reject | (2) keep as person
+2. Which box fits the visible object better?  (1) [795, 676, 962, 798] | (2) [791, 735, 937, 796]
+3. Is there a separate, correctly boxed person at [1255, 640, 1280, 725]?  (1) keep as person | (2) reject
+4. Is there a separate, correctly boxed dining_table at [785, 592, 885, 620]?  (1) reject | (2) keep as dining_table
+5. Is there a separate, correctly boxed dining_table at [815, 672, 965, 735]?  (1) keep as dining_table | (2) reject
+6. Is there a separate, correctly boxed chair at [445, 668, 516, 700]?  (1) reject | (2) keep as chair
+7. Is there a separate, correctly boxed chair at [1185, 672, 1240, 790]?  (1) reject | (2) keep as chair
+8. Is there a separate, correctly boxed dining_table at [815, 596, 925, 628]?  (1) keep as dining_table | (2) reject
+9. Is there a separate, correctly boxed dining_table at [1078, 618, 1160, 645]?  (1) keep as dining_table | (2) reject
+10. Is there a separate, correctly boxed chair at [444, 668, 522, 780]?  (1) reject | (2) keep as chair
+11. Is there a separate, correctly boxed chair at [312, 724, 362, 760]?  (1) reject | (2) keep as chair
+12. Is there a separate, correctly boxed chair at [822, 645, 862, 680]?  (1) keep as chair | (2) reject
+13. Is there a separate, correctly boxed bottle at [472, 530, 488, 574]?  (1) reject | (2) keep as bottle
+14. State and seated people of the table at [1127, 636, 1236, 671]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P12", "P9"]} | (2) {"state": "unknown", "people": []}

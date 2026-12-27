@@ -1,0 +1,5 @@
+1. Is there a separate, correctly boxed person at [551, 90, 598, 200]?  (1) keep as person | (2) reject
+2. Is there a separate, correctly boxed cup at [845, 480, 888, 537]?  (1) reject | (2) keep as cup
+3. Is there a separate, correctly boxed chair at [762, 880, 1280, 960]?  (1) reject | (2) keep as chair
+4. Posture of the person at [860, 72, 913, 206]?  (1) unknown | (2) seated
+5. View field 'crowding'?  (1) low | (2) medium

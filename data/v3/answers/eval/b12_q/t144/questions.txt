@@ -1,0 +1,16 @@
+1. Which box fits the visible object better?  (1) [1057, 416, 1135, 528] | (2) [1057, 388, 1135, 528]
+2. Which box fits the visible object better?  (1) [120, 400, 318, 500] | (2) [148, 412, 319, 455]
+3. Which box fits the visible object better?  (1) [1203, 468, 1263, 554] | (2) [1170, 467, 1263, 554]
+4. Is there a separate, correctly boxed glass at [469, 588, 498, 626]?  (1) keep as glass | (2) reject
+5. Is there a separate, correctly boxed glass at [325, 582, 351, 642]?  (1) reject | (2) keep as glass
+6. Class of the object at [0, 436, 78, 463]?  (1) tray | (2) plate
+7. Which box fits the visible object better?  (1) [39, 438, 68, 457] | (2) [40, 424, 70, 458]
+8. Is there a separate, correctly boxed person at [1222, 378, 1268, 440]?  (1) reject | (2) keep as person
+9. Is there a separate, correctly boxed dining_table at [1062, 443, 1215, 480]?  (1) keep as dining_table | (2) reject
+10. Is there a separate, correctly boxed person at [598, 380, 668, 450]?  (1) keep as person | (2) reject
+11. Is there a separate, correctly boxed dining_table at [785, 450, 875, 530]?  (1) reject | (2) keep as dining_table
+12. Is there a separate, correctly boxed cutlery at [356, 700, 388, 720]?  (1) reject | (2) keep as cutlery
+13. Posture of the person at [175, 362, 225, 419]?  (1) unknown | (2) seated
+14. Posture of the person at [923, 364, 978, 454]?  (1) unknown | (2) seated
+15. Posture of the person at [1029, 351, 1078, 400]?  (1) seated | (2) unknown
+16. Posture of the person at [876, 359, 914, 410]?  (1) unknown | (2) seated

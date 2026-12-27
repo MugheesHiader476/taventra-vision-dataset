@@ -1,0 +1,10 @@
+1. Which box fits the visible object better?  (1) [790, 760, 940, 851] | (2) [719, 758, 940, 850]
+2. Which box fits the visible object better?  (1) [565, 525, 876, 718] | (2) [565, 525, 876, 775]
+3. Class of the object at [622, 525, 642, 578]?  (1) bottle | (2) cup
+4. Which box fits the visible object better?  (1) [624, 549, 640, 577] | (2) [622, 525, 642, 578]
+5. Is there a separate, correctly boxed cutlery at [827, 624, 856, 642]?  (1) keep as cutlery | (2) reject
+6. Is there a separate, correctly boxed food_container at [1045, 546, 1158, 588]?  (1) keep as food_container | (2) reject
+7. Is there a separate, correctly boxed food_container at [1065, 532, 1150, 560]?  (1) keep as food_container | (2) reject
+8. Is there a separate, correctly boxed tray at [565, 608, 648, 650]?  (1) reject | (2) keep as tray
+9. Posture of the person at [955, 433, 1062, 787]?  (1) unknown | (2) seated
+10. View field 'occlusion'?  (1) high | (2) medium

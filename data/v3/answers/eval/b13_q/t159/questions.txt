@@ -1,0 +1,19 @@
+1. Which box fits the visible object better?  (1) [598, 122, 1052, 334] | (2) [595, 177, 1052, 334]
+2. Class of the object at [590, 232, 623, 264]?  (1) plate | (2) cup
+3. Which box fits the visible object better?  (1) [443, 386, 516, 418] | (2) [440, 385, 546, 418]
+4. Is there a separate, correctly boxed food_container at [525, 72, 598, 110]?  (1) keep as food_container | (2) reject
+5. Is there a separate, correctly boxed food_container at [528, 74, 600, 109]?  (1) reject | (2) keep as food_container
+6. Is there a separate, correctly boxed food_container at [376, 52, 446, 80]?  (1) keep as food_container | (2) reject
+7. Is there a separate, correctly boxed cup at [607, 172, 623, 195]?  (1) reject | (2) keep as cup
+8. Is there a separate, correctly boxed person at [0, 288, 105, 420]?  (1) reject | (2) keep as person
+9. Is there a separate, correctly boxed food_container at [440, 70, 526, 106]?  (1) reject | (2) keep as food_container
+10. Is there a separate, correctly boxed cutlery at [293, 370, 340, 392]?  (1) keep as cutlery | (2) reject
+11. Is there a separate, correctly boxed cutlery at [806, 464, 858, 486]?  (1) keep as cutlery | (2) reject
+12. Is there a separate, correctly boxed cup at [776, 230, 803, 256]?  (1) keep as cup | (2) reject
+13. Is there a separate, correctly boxed cup at [957, 190, 979, 211]?  (1) keep as cup | (2) reject
+14. Is there a separate, correctly boxed cup at [52, 192, 78, 211]?  (1) keep as cup | (2) reject
+15. Is there a separate, correctly boxed cup at [119, 168, 138, 200]?  (1) keep as cup | (2) reject
+16. State and seated people of the table at [0, 167, 136, 294]? (people are P-numbers)  (1) {"state": "occupied", "people": ["P13", "P14", "P9"]} | (2) {"state": "occupied", "people": ["P13", "P14", "P9", "P21"]}
+17. Posture of the person at [0, 0, 29, 169]?  (1) standing | (2) unknown
+18. View field 'crowding'?  (1) high | (2) medium
+19. View field 'occlusion'?  (1) high | (2) medium

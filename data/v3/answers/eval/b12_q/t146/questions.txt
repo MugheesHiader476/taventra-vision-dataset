@@ -1,0 +1,2 @@
+1. Which box fits the visible object better?  (1) [0, 170, 262, 352] | (2) [0, 190, 262, 450]
+2. View field 'height'?  (1) eye | (2) high
