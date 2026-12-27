@@ -1,0 +1,4 @@
+1. Which box fits the visible object better?  (1) [1127, 550, 1280, 858] | (2) [1194, 550, 1280, 711]
+2. Is there a separate, correctly boxed glass at [255, 668, 279, 717]?  (1) reject | (2) keep as glass
+3. Is there a separate, correctly boxed person at [1120, 675, 1280, 858]?  (1) reject | (2) keep as person
+4. Is there a separate, correctly boxed glass at [530, 511, 553, 543]?  (1) keep as glass | (2) reject

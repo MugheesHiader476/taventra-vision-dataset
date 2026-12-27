@@ -26,13 +26,13 @@ It must beat `ssds-0.2.0` on a locked test. **There are no accuracy results yet.
 | Set | Settled | Open |
 |---|---|---|
 | Validation | 109 of 109 | none: `data/v3/truth/val.jsonl` written (5,220 objects) |
-| Test | 176 of 320 | see the line on b11 to b25 below |
+| Test | 200 of 320 | see the line on b11 to b25 below |
 | CCTV | 1 of 39 | see the line on b36 to b39 below |
 
 - Settled batches: pilot, b01 to b10, b26 to b35.
 - b09 and b10: settled on 26 Dec 2026 by a third agent (b09R: 178 questions, b10R: 104 questions).
 - b26 (t310 to t319, v000, v001): settled on 26 Dec 2026 (b26K, b26M, 157 questions, b26R); `tools/truth3.py` then wrote the validation file.
-- b11 to b25 and b36 to b39 (updated 27 Dec 2026 05:24 UTC): settled: b11, b12, b13; both reviews done, third agent next: b14, b15; review K done: b16; not started: b17, b18, b19, b20, b21, b22, b23, b24, b25, b36, b37, b38, b39.
+- b11 to b25 and b36 to b39 (updated 27 Dec 2026 05:46 UTC): settled: b11, b12, b13, b14, b15; both reviews done, third agent next: b16; review K done: b17; not started: b18, b19, b20, b21, b22, b23, b24, b25, b36, b37, b38, b39.
 - Raw model proposals reached 80 % precision and 68 % recall against the settled labels of the pilot, so every evaluation image needs the review.
 - Exceptions to the procedure are listed in `data/v3/answers/eval/NOTES.md`.
 

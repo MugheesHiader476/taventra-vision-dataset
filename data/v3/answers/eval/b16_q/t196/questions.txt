@@ -1,0 +1,13 @@
+1. Class of the object at [1076, 312, 1267, 595]?  (1) chair | (2) bench
+2. Class of the object at [384, 296, 527, 399]?  (1) bench | (2) chair
+3. Class of the object at [520, 252, 712, 416]?  (1) bench | (2) chair
+4. Which box fits the visible object better?  (1) [520, 252, 712, 416] | (2) [520, 252, 558, 411]
+5. Class of the object at [578, 321, 831, 432]?  (1) chair | (2) bench
+6. Which box fits the visible object better?  (1) [944, 835, 1222, 898] | (2) [936, 818, 1259, 902]
+7. Is there a separate, correctly boxed bench at [553, 385, 742, 780]?  (1) keep as bench | (2) reject
+8. Is there a separate, correctly boxed cutlery at [944, 836, 1165, 885]?  (1) reject | (2) keep as cutlery
+9. Is there a separate, correctly boxed dining_table at [1085, 405, 1280, 500]?  (1) keep as dining_table | (2) reject
+10. Is there a separate, correctly boxed dining_table at [584, 428, 712, 525]?  (1) keep as dining_table | (2) reject
+11. Is there a separate, correctly boxed chair at [552, 384, 738, 760]?  (1) keep as chair | (2) reject
+12. State and seated people of the table at [662, 272, 843, 315]? (people are P-numbers)  (1) {"state": "empty", "people": []} | (2) {"state": "unknown", "people": []}
+13. View field 'occlusion'?  (1) high | (2) medium
